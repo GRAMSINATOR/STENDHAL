@@ -15,7 +15,9 @@ Three kinds of evidence matter here. A **change** is an insertion or deletion re
 
 **Reading.** The phrase that once came before the shaking desk now arrives after the desk, a cigarette, Trevor’s irritation and the scans he cannot explain. On a first encounter with “the anger of the underground” I have to invent what might be angry and where I am. At its later position I have felt the tremor and spent time in a mind that is itself getting rattled. I can try the anger on both. “Again” has already told me the disturbance is familiar.
 
-There is a second change worth isolating. In the later opening Trevor wonders whether the tremors are growing stronger or getting on his nerves. The old account of intensity survives as one side of a doubt. One possible explanation now belongs to the room, the other to the person in it. The early observations alone could never tell us that a moved phrase would eventually do this work.
+There is a second change worth isolating. In the later opening Trevor wonders whether the tremors are growing stronger or getting on his nerves. The old account of intensity survives as one side of a doubt. One possible explanation now belongs to the room, the other to the person in it. The intervening rows make that evolution visible. M005 brings in “wondered”, M008 introduces “a light but insistent vibration”, M011 changes “increasing in intensity” to “getting stronger” and “he was simply more annoyed each day” to “they were getting on his nerves”. M012 supplies the scans. M016 already contains the changes “swirled over the” and “, calming his mind.” A reading based on M002 and M381 alone would make this sound like a single substitution.
+
+**Another return.** M020 adds “All this felt like a gigantic dead end.” M021 removes the same sentence in the same displayed minute. At M023 the question concerns how such a mind could have a 46-0 dueling record with 28 instant deaths. The first formulation tells us the investigator is stuck. The later question gives us the discrepancy he has to solve. The sequence is observable. The possibility that writing the discarded sentence helped identify the discrepancy is a hypothesis.
 
 ## The water · how the same ending acquires a different meaning
 
@@ -27,7 +29,22 @@ There is a second change worth isolating. In the later opening Trevor wonders wh
 
 > And the hands pushed him back to memory land, the line between memory and madness blurred. The freezing water now smelled of flowers. Cradled by ocean waves. When he woke up to shore, mouth full of sand, the scent of wisterias had been his first breath. Now likely his last.
 
-**What changed between these readings.** The question about duration drops away. Flowers enter the water before the remembered awakening. The phrase “the scent of wisterias” takes a verb and claims “his first breath” as its complement. The closing fragment stays in place. These two witnesses bracket the change. They cannot establish its precise minute or the order of its parts.
+**What changed between these readings.** The question about duration drops away. Flowers enter the water before the remembered awakening. The phrase “the scent of wisterias” takes a verb and claims “his first breath” as its complement. The closing fragment stays in place. The intermediate changes reveal an order the two endpoints conceal.
+
+| Chapter entry | A selection from the change navigator, in time order |
+|---|---|
+| C029 · 12:55 | “breathe” → “breath”. The deleted material includes “To Selin, death might have been welcomed at that time.” |
+| C031 · 12:57 | “, confusion started blurring the line between memory and madness.” |
+| C032 · 12:57 | “confusion started blurring the line between” contracts to “the line between”. “blurred” enters. |
+| C033 · 12:57 | The break before “His” is replaced with “had been h…”. The later witness shows the resulting sentence. |
+| C034 · 12:58 | “The freezing water smelled of flowers.” enters. |
+| C036 · 13:02 | “now” enters. The duration question is cut back, leaving the awkward trace “The had felt like years”. |
+| C037 · 13:02 | “The” gives way to “Cradled by the waves, it”. |
+| C038 · 13:03 | “, it had felt like years” goes. |
+| C039 · 13:03 | The navigator records the loss of “the”. |
+| C040 · 13:04 | “ocean” enters. |
+
+The most telling line is unfinished. “Cradled by the waves, it” still allows the duration claim to remain. In the following minute the words that had needed a grammatical subject are gone. The new phrase can stand alone. Treating every intermediate state as a failed final sentence would have erased the evidence of this possibility.
 
 **Reading.** In the first passage the reader can arrange three perceptions side by side. Sand, scent, breath. In the second the scent has become the breath. The smell of flowers can now be an immediate physical impossibility, a sign of where his mind has gone and the first indication of what will happen to him, all while the hands are still pushing. The cut between one drowning and another gets harder to locate. The reader has more help recognising what connects them.
 
@@ -39,13 +56,15 @@ A possible cost is that “the line between memory and madness blurred” announ
 
 > The man had lit his own light, given how sharp it was, something Pretorian probably. Squinting painfully, Olarc couldn’t help but grin, if they came from this far, this meant he’d be able to charge extra.
 
-**C028 · 21 October 2025, 12:54** · the viewer reports this deletion, including the leading comma
+**C027 · 21 October 2025, 12:52** · the viewer reports this deletion, including the leading comma
 
 ```diff
 -, if they came from this far
 ```
 
-The change follows a substantial Olarc insertion in the two 12:51 entries and a punctuation change at 12:52. The short unnumbered extract agrees with the wording removed. This comparison does not date the extract or establish that a later occurrence in another copy is a deliberate restoration.
+C025, the first 12:51 entry, adds the Olarc passage with the distance clause in place. C026 is the other 12:51 row. At C028, 12:54, the change navigator shows a working note about where to end the scene. The supplied extract agrees with the wording removed. This comparison does not date the extract or establish that a later occurrence in another copy is a deliberate restoration.
+
+**Correction.** The first transcription attributed the deletion to C028. The navigator can announce the changes after the selection has advanced. Checking C027 alone with its dated heading and deletion visible together, then reading the neighbouring rows in the opposite order, fixes the attribution.
 
 **Reading.** The original offers two inferences. The brilliance suggests where the light comes from. Olarc treats the light as evidence of how far its owner has travelled. Then he sees a margin. The word “if” allows Olarc to make a rather interested guess. It is perfectly possible to buy a foreign lamp locally. And there is more than one reason a man with an expensive lamp might be charged extra.
 

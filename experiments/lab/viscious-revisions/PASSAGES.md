@@ -82,7 +82,14 @@ A reader of the shorter version could follow the transaction smoothly and think 
 
 > The alcohol poured.
 
-The shorter ending also appears at C165, C173 and C174. At these readings another section follows the pour. The available endpoints bound the alteration. They do not prove an uninterrupted run of identical endings.
+The change navigator resolves this interval into two entries at **10:59 on 22 October 2025**.
+
+| Entry | Recorded change | Consequence for the wording |
+|---|---|---|
+| C059 | The comma and “he gestured lazily at Olarc.” disappear with the working note. A full stop is supplied. | “As the alcohol poured.” is the implied intermediate form. |
+| C060 | “As t” → “T”, with a line break also recorded. | “The alcohol poured.” can stand alone. |
+
+The intermediate wording is reconstructed from the two changes. It need never have been intended as a finished sentence. The shorter ending also appears at C165, C173 and C174. At those readings another section follows the pour. They do not prove an uninterrupted run of identical endings.
 
 **Extract** continues through the gesture and Olarc’s answer, “Gasoline fighters…” This is a third textual state. Its order relative to the two dated witnesses is open.
 

@@ -56,7 +56,7 @@ The accessible readout sometimes trails a selection. Suspected overlaps were che
 | C040 | 13:04 | 1 | + ocean |
 | C041 | 13:04 | 1 | + Breaks |
 | C042 | 13:05 | 1 | + Section separator |
-| C043 | 13:06 | 2 | + In a street · section breaks (navigation incomplete) |
+| C043 | 13:06 | 2 | + In a street · section separator (edit numbers overlapped) |
 | C044 | 13:06 | 2 | space → urbanized |
 | C045 | 13:07 | 2 | + slum |
 | C046 | 13:08 · head | 2 | + nastiness. · + Bounty planning note |
@@ -103,14 +103,14 @@ The accessible readout sometimes trails a selection. Suspected overlaps were che
 | C082 | 11:31 | 2 | horseshoe moustache making him look like some mean biker → bloodied |
 | C083 | 11:32 | 1 | + metal arm he carried in his hand |
 | C084 | 11:32 | 1 | − he carried in his hand |
-| C085 | 11:33 | 5 | his biker-looking horseshoe moustache · mechanical arm in his right hand |
+| C085 | 11:33 | 5 | the → his biker-looking horseshoe moustache · left eye · tal arm → chanical arm in his right hand |
 | C086 | 11:33 | 2 | biker-looking → just as platinum |
 | C087 | 11:34 | 5 | comma → or · or → comma · it was |
 | C088 | 11:36 | 2 | just as platinum → biker-looking |
 | C089 | 11:37 | 2 | but people were naturally parting away from his path. |
 | C090 | 11:38 | 4 | no matter how chaotic was the crowd, people · naturally → instinctively |
 | C091 | 11:39 | 3 | + No matter how chaotic that evening was, people were instinctively parting away from his path. |
-| C092 | 11:40 | 6 | Working heading and crowd passage |
+| C092 | 11:40 | 6 | Working heading repeated · + and − Maybe it was his heavy leather coat or his biker-looking horseshoe moustache … |
 | C093 | 11:46 | 1 | + long hair and |
 | C094 | 11:46 · head | 2 | or his → , the |
 | C095 | 12:34 | 2 | + Planning notes for the street, arm and bounty |
@@ -122,13 +122,13 @@ The accessible readout sometimes trails a selection. Suspected overlaps were che
 | C101 | 12:39 | 2 | in front of the → on the desk. · breaks |
 | C102 | 12:39 | 1 | + Space |
 | C103 | 12:40 | 1 | + — The machine does say its his. |
-| C104 | 12:40 | 3 | its → it's |
-| C105 | 12:41 | 3 | its → it's · + How do you want it? Stacks? |
-| C106 | 12:42 | 1 | Dust? — Creds, answered Gilroy. |
-| C107 | 12:42 | 1 | + The Cashier winced, visibly upset. |
-| C108 | 12:43 | 2 | Spacing |
-| C109 | 12:44 | 3 | but still typed away at his screen, |
-| C110 | 12:45 | 6 | Creds → Do I look like the stupid kind? |
+| C104 | 12:40 | 3 | its → it's · + How do you want it? Stacks? |
+| C105 | 12:41 | 3 | Dash repeated · + Dust? — Creds, answered Gilroy. |
+| C106 | 12:42 | 1 | + The Cashier winced, visibly upset. |
+| C107 | 12:42 | 1 | + Space |
+| C108 | 12:43 | 2 | full stop → but still typed away at his screen, |
+| C109 | 12:44 | 3 | Creds → Do I look like the stupid kind? · comma |
+| C110 | 12:45 | 6 | still → after a bitter pause started · ed → ing · + . Finally after a few moments he handed Gilroy a |
 | C111 | 12:46 | 1 | + thick cable with a port. |
 | C112 | 12:46 | 4 | thick cable → lousy cable · port |
 | C113 | 12:49 | 2 | e handed Gilroy a lousy cable with a port. → e grumbled. “Put your wrist on that” |

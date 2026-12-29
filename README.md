@@ -1,10 +1,25 @@
 # STENDHAL
 
+How do writers acquire the judgement to hear what a sentence is doing, discover what else it could do and make the change work on the page?
+
+**[Start with the research map](RESEARCH.md)** or read [one scene by three writers](experiments/lab/december-2026/olarc/README.md). For the editorial system, go straight to [writing an article](STENDHAL.md).
+
+| In this checkout | What you can inspect |
+|---|---|
+| [The December writing lab](experiments/lab/december-2026/README.md) | The actual drafts, five offline editions, the [author’s objections](experiments/lab/december-2026/CORRECTIONS.md) and [what changed in our understanding of judgement](experiments/lab/december-2026/JUDGEMENT.md). |
+| [Viscious revision history](experiments/lab/viscious-revisions/README.md) | Two overlapping histories, 555 dated entries, passage studies and comparisons with model drafts. |
+| [The October workbench](design/OCTOBER-WORKBENCH.md) | [Design hypotheses](design/00-commitments.md), [writers and critics](vault/README.md), [research](research/00-reading-map.md), [experiments](experiments) and the [recovered full programs and prose](experiments/lab/october-2026/README.md). |
+| [Reproduction and new evidence](experiments/lab/README.md) | Run `python3 -B experiments/lab/verify.py` from the repository root. No paid calls. |
+
+The blind competition has a [separate protocol](experiments/019-blind-competition/README.md). The [gallery proposal](experiments/lab/december-2026/PROPOSAL-020.md) has yet to be run. Neither supplies a finding about which model writes better.
+
+## Article writing · v0.1
+
 **A second brain for serious article writing.**
 
 STENDHAL is a Markdown-first editorial system for agents. It helps a model build a defensible story, choose the right article structure, switch between recognizable publication characters, and then edit aggressively for evidence, rhythm, cohesion, comprehension and AI-slop patterns.
 
-There is deliberately almost no code.
+This editorial workflow runs from Markdown. The research programs live separately under `experiments/`.
 
 ## What it is
 

@@ -1,0 +1,4 @@
+# Preserve byte comparisons of imported research material across checkout settings.
+experiments/lab/october-2026/** text eol=lf
+experiments/lab/december-2026/** text eol=lf
+experiments/013-directional-process-prototype/mini.py text eol=lf

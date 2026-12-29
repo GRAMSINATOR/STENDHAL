@@ -91,7 +91,8 @@ def main():
             check(json.loads(out) == json.loads((cwd / expected).read_bytes()), "Changed replay", script)
         for folder, title in [("study", "STENDHAL-01.html"), ("second", "STENDHAL-02.html")]:
             run(dec / folder, "studio/edition.py", title)
-            check((dec / folder / title).read_bytes() == (dec / "reading" / title).read_bytes(),
+            rendered = (dec / folder / title).read_bytes().replace(b"\r\n", b"\n")
+            check(rendered == (dec / "reading" / title).read_bytes(),
                   "Reading edition differs", title)
         print(total, "tests passed. Six replays and two offline editions match.")
 

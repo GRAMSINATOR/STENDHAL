@@ -1,0 +1,222 @@
+{
+  "study": "P0.2: same surprising string under conflicting regimes",
+  "before": "Her hands raced over the keys. The piano trembled beneath them.",
+  "raw_primitive_output": "Her hands trembled beneath them. The piano raced over the keys.",
+  "spatially_repaired_alternative": "Her hands trembled over the keys. The piano raced beneath them.",
+  "cases": [
+    {
+      "context": "literal_documentary",
+      "regime": "An instrument physically rests in front of a performing pianist; conventional reporting",
+      "generative_intention": "Describe where each physical thing actually moved, without inventing events",
+      "physical_contract": "Piano did not move across the keys",
+      "preparation": [
+        "reader expects material geometry and accurate attribution"
+      ],
+      "version_diff": [
+        {
+          "operation": "insert",
+          "before": [],
+          "after": [
+            "trembled",
+            "beneath",
+            "them.",
+            "The",
+            "piano"
+          ]
+        },
+        {
+          "operation": "delete",
+          "before": [
+            "The",
+            "piano",
+            "trembled",
+            "beneath",
+            "them."
+          ],
+          "after": []
+        }
+      ],
+      "candidate": "Her hands trembled beneath them. The piano raced over the keys.",
+      "possible_effects": [
+        {
+          "witness": "piano raced over the keys",
+          "possible_effect": "Seemingly asserts impossible instrument motion for the stated physical scene",
+          "precondition": "Only when taken literally as a physical description",
+          "counterreading": "May be figurative even in a factual account, but then its warrant differs",
+          "epistemic_status": "researcher_hypothesis_not_reader_measured"
+        }
+      ],
+      "evidence_warnings": [],
+      "next_acts": [
+        "PRESERVE_ALTERNATIVE",
+        "TRY_WITH_MORE_CONTEXT",
+        "TEST_READER_RESPONSE",
+        "CHECK_IMPLIED_PHYSICAL_EVENTS",
+        "TRY_NO_INTERVENTION"
+      ],
+      "verdict": "undetermined; real consequences require situated judgment",
+      "limitations": "Possible effects are explicitly authored hypotheses, not independently detected or reader-confirmed."
+    },
+    {
+      "context": "absurdist_comedy",
+      "regime": "Earlier furniture acts, objects pursue each other, narration stays dry",
+      "generative_intention": "Use unlikely action assignments to produce a comically coherent impossible world",
+      "physical_contract": "Objects are permitted to behave impossibly",
+      "preparation": [
+        "physical impossibility is an established possibility in this world",
+        "deadpan voice is already established"
+      ],
+      "version_diff": [
+        {
+          "operation": "insert",
+          "before": [],
+          "after": [
+            "trembled",
+            "beneath",
+            "them.",
+            "The",
+            "piano"
+          ]
+        },
+        {
+          "operation": "delete",
+          "before": [
+            "The",
+            "piano",
+            "trembled",
+            "beneath",
+            "them."
+          ],
+          "after": []
+        }
+      ],
+      "candidate": "Her hands trembled beneath them. The piano raced over the keys.",
+      "possible_effects": [
+        {
+          "witness": "piano raced over the keys",
+          "possible_effect": "Piano appears to become an autonomous virtuoso or an absurdly mobile performer",
+          "precondition": "Comedy of inverted actor/instrument and an available deadpan register",
+          "counterreading": "Without enough prior context it may merely read as a mistake",
+          "epistemic_status": "researcher_hypothesis_not_reader_measured"
+        }
+      ],
+      "evidence_warnings": [],
+      "next_acts": [
+        "PRESERVE_ALTERNATIVE",
+        "TRY_WITH_MORE_CONTEXT",
+        "TEST_READER_RESPONSE",
+        "CHECK_IMPLIED_PHYSICAL_EVENTS",
+        "TRY_NO_INTERVENTION"
+      ],
+      "verdict": "undetermined; real consequences require situated judgment",
+      "limitations": "Possible effects are explicitly authored hypotheses, not independently detected or reader-confirmed."
+    },
+    {
+      "context": "psychological_uncanny",
+      "regime": "A pianist is under severe stress; bodily perception has begun to distort",
+      "generative_intention": "Make the instrument seem to seize control without explanatory clinical labels",
+      "physical_contract": "Physical movements may be filtered through altered subjective perception",
+      "preparation": [
+        "earlier emotional stakes are legible",
+        "viewpoint access is sufficiently established"
+      ],
+      "version_diff": [
+        {
+          "operation": "insert",
+          "before": [],
+          "after": [
+            "trembled",
+            "beneath",
+            "them.",
+            "The",
+            "piano"
+          ]
+        },
+        {
+          "operation": "delete",
+          "before": [
+            "The",
+            "piano",
+            "trembled",
+            "beneath",
+            "them."
+          ],
+          "after": []
+        }
+      ],
+      "candidate": "Her hands trembled beneath them. The piano raced over the keys.",
+      "possible_effects": [
+        {
+          "witness": "piano raced over the keys",
+          "possible_effect": "Apparent loss of agency: the performer experiences the instrument as moving on its own",
+          "precondition": "Reader recognises stress or an unstable perception as a relevant frame",
+          "counterreading": "Could be too far removed from sensory footholds, becoming slapstick",
+          "epistemic_status": "researcher_hypothesis_not_reader_measured"
+        }
+      ],
+      "evidence_warnings": [],
+      "next_acts": [
+        "PRESERVE_ALTERNATIVE",
+        "TRY_WITH_MORE_CONTEXT",
+        "TEST_READER_RESPONSE",
+        "CHECK_IMPLIED_PHYSICAL_EVENTS",
+        "TRY_NO_INTERVENTION"
+      ],
+      "verdict": "undetermined; real consequences require situated judgment",
+      "limitations": "Possible effects are explicitly authored hypotheses, not independently detected or reader-confirmed."
+    },
+    {
+      "context": "cold_tragic_rupture",
+      "regime": "Previously grave precision; minimal or no absurdism has appeared",
+      "generative_intention": "Attempt a sudden absurd intrusion whose consequences cannot be immediately settled",
+      "physical_contract": "A normal-world physical scene, but a break in expression may be intentional",
+      "preparation": [
+        "possibility of dramatic violation, not a proven payoff"
+      ],
+      "version_diff": [
+        {
+          "operation": "insert",
+          "before": [],
+          "after": [
+            "trembled",
+            "beneath",
+            "them.",
+            "The",
+            "piano"
+          ]
+        },
+        {
+          "operation": "delete",
+          "before": [
+            "The",
+            "piano",
+            "trembled",
+            "beneath",
+            "them."
+          ],
+          "after": []
+        }
+      ],
+      "candidate": "Her hands trembled beneath them. The piano raced over the keys.",
+      "possible_effects": [
+        {
+          "witness": "piano raced over the keys",
+          "possible_effect": "Violent tonal fracture may expose a new psychological or metaphysical layer",
+          "precondition": "Only if surrounding narrative gives that fracture a productive relationship",
+          "counterreading": "May simply puncture tension and dissolve reader trust",
+          "epistemic_status": "researcher_hypothesis_not_reader_measured"
+        }
+      ],
+      "evidence_warnings": [],
+      "next_acts": [
+        "PRESERVE_ALTERNATIVE",
+        "TRY_WITH_MORE_CONTEXT",
+        "TEST_READER_RESPONSE",
+        "CHECK_IMPLIED_PHYSICAL_EVENTS",
+        "TRY_NO_INTERVENTION"
+      ],
+      "verdict": "undetermined; real consequences require situated judgment",
+      "limitations": "Possible effects are explicitly authored hypotheses, not independently detected or reader-confirmed."
+    }
+  ]
+}

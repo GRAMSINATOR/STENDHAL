@@ -1,0 +1,17 @@
+test_3_distinct_transformations_and_abstention (__main__.Protocol.test_3_distinct_transformations_and_abstention) ... ok
+test_4_cases (__main__.Protocol.test_4_cases) ... ok
+test_both_versions_exist (__main__.Protocol.test_both_versions_exist) ... ok
+test_each_2_to_4_sentences (__main__.Protocol.test_each_2_to_4_sentences) ... ok
+test_explicit_decision_and_caveats (__main__.Protocol.test_explicit_decision_and_caveats) ... ok
+test_factual_numerical_values (__main__.Protocol.test_factual_numerical_values) ... ok
+test_failed_intermediates_kept (__main__.Protocol.test_failed_intermediates_kept) ... ok
+test_flight_is_schedule_not_arrival (__main__.Protocol.test_flight_is_schedule_not_arrival) ... ok
+test_no_long_fiction (__main__.Protocol.test_no_long_fiction) ... ok
+test_pool_no_edit_indeed (__main__.Protocol.test_pool_no_edit_indeed) ... ok
+test_social_warning (__main__.Protocol.test_social_warning) ... ok
+test_useful_derived_percentage_retained_after_review (__main__.Protocol.test_useful_derived_percentage_retained_after_review) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK

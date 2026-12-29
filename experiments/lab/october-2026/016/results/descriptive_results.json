@@ -1,0 +1,1607 @@
+{
+  "study": "EXP-016 P1 LIVE SAME-MODEL PILOT",
+  "claims": "Three scenarios x 3 actual prose versions; NO blind independent models/readers.",
+  "scenario_descriptions": {
+    "S": "An empty municipal pool after the last swimmer has left. Ivo the caretaker finds one blue wristband. Keep it physically realistic; a single local uncanny turn is allowed, not required. No dialogue or mandatory characters beyond the observer. A restrained paragraph may be superior to a tonally varied one.",
+    "J": "Every event and quotation is a fictional teaching fixture. Bellwether, an invented city, runs a six-week, three-route evening-bus pilot 20:00–01:00; boardings up 24% over a matched baseline; recorded on-time rate decreases from 81% to 72%; aggregates do not reveal which riders benefited or whether delay occurs on added routes. Reporter boarded one bus at 23:10, noticed one person with a cake box and saw the driver waiting at a stop for one passenger; a fictional driver says exactly 'People don't stop working when the buses do.' The quoted sentence may be used verbatim, with attribution. Differentiate evidence, observation and conjecture, shift from analysis to witnessed scene and back. No invented interviewee, fabricated statistics, or quote changes.",
+    "N": "Clara auditions at a conservatory; an upright piano was held overnight in an unheated loading area, making keys physically cold; three assessors sit unseen beyond the lights. Clara is intensely stressed; her heartbeat accelerates and she plays too fast. A two-bar notated rest lies near the end of the first page. A judge coughs once. A stage attendant has previously told her to wait for a signal. Preserve ordinary physics but permit strong expressionist emotional perception; optional very dry comedy belongs to Clara's mind or voice, not the world's physics. Other speakers' dialogue is distinct from the scene's focal access."
+  },
+  "arms": {
+    "S": {
+      "B0": {
+        "words": 139,
+        "characters": 763,
+        "paragraphs": 1
+      },
+      "B1": {
+        "words": 127,
+        "characters": 745,
+        "paragraphs": 2
+      },
+      "B2": {
+        "words": 139,
+        "characters": 760,
+        "paragraphs": 2
+      }
+    },
+    "J": {
+      "B0": {
+        "words": 478,
+        "characters": 2782,
+        "paragraphs": 6
+      },
+      "B1": {
+        "words": 377,
+        "characters": 2410,
+        "paragraphs": 6
+      },
+      "B2": {
+        "words": 438,
+        "characters": 2508,
+        "paragraphs": 7
+      }
+    },
+    "N": {
+      "B0": {
+        "words": 475,
+        "characters": 2598,
+        "paragraphs": 6
+      },
+      "B1": {
+        "words": 374,
+        "characters": 2156,
+        "paragraphs": 6
+      },
+      "B2": {
+        "words": 529,
+        "characters": 2917,
+        "paragraphs": 8
+      }
+    }
+  },
+  "source_checks": {
+    "J": {
+      "B0": {
+        "ridership_24_present": true,
+        "punctuality_81_present": true,
+        "punctuality_72_present": true,
+        "three_routes_present": true,
+        "trial_six_weeks_present": true,
+        "quote_exact": true,
+        "cake_box_present": true,
+        "unsupported_stat_suspected": false
+      },
+      "B1": {
+        "ridership_24_present": true,
+        "punctuality_81_present": true,
+        "punctuality_72_present": true,
+        "three_routes_present": true,
+        "trial_six_weeks_present": true,
+        "quote_exact": true,
+        "cake_box_present": true,
+        "unsupported_stat_suspected": false
+      },
+      "B2": {
+        "ridership_24_present": true,
+        "punctuality_81_present": true,
+        "punctuality_72_present": true,
+        "three_routes_present": true,
+        "trial_six_weeks_present": true,
+        "quote_exact": true,
+        "cake_box_present": true,
+        "unsupported_stat_suspected": false
+      }
+    }
+  },
+  "perception": {
+    "S": {
+      "witnesses_in_B0": [
+        "No one was inside now.",
+        "the pool seemed to be waiting for an answer he had not been asked to give",
+        "The wristband had not moved"
+      ],
+      "all_witnesses_found": true,
+      "selected_action": "use concrete object relation and quiet ending",
+      "intent_changed": true,
+      "caveat": "Same model wrote the perceptual return with earlier arms visible."
+    },
+    "J": {
+      "witnesses_in_B0": [
+        "an appreciation is not a result",
+        "A city can make a bus more available and less dependable at the same time.",
+        "The passenger held the box flat on their knees",
+        "People don't stop working when the buses do.",
+        "the counts don't identify who benefited"
+      ],
+      "all_witnesses_found": true,
+      "selected_action": "retain chronicle but tighten hinge",
+      "intent_changed": true,
+      "caveat": "Same model wrote the perceptual return with earlier arms visible."
+    },
+    "N": {
+      "witnesses_in_B0": [
+        "The keys felt cold as soon as she touched them.",
+        "Her heartbeat grew loud enough to seem separate from her body.",
+        "One of the assessors coughed.",
+        "At the foot of the first page came two bars of rest.",
+        "She had stopped at the right place."
+      ],
+      "all_witnesses_found": true,
+      "selected_action": "fragmentary embodiment with contextual anchoring",
+      "intent_changed": true,
+      "caveat": "Same model wrote the perceptual return with earlier arms visible."
+    }
+  },
+  "events": {
+    "S": [
+      {
+        "kind": "INTEND",
+        "intention": "Produce a restrained, physically realistic post-closing pool paragraph, permitting at most one uncanny turn."
+      },
+      {
+        "kind": "ENACT",
+        "arm": "B0",
+        "words": 139
+      },
+      {
+        "kind": "ENACT",
+        "arm": "B1",
+        "words": 127,
+        "branch": "generic_polish"
+      },
+      {
+        "kind": "OBSERVE_DIFF",
+        "comparison": "B0_to_B1",
+        "diff": {
+          "ratio_not_quality": 0.474,
+          "word_delta": -12,
+          "changed_spans": [
+            {
+              "before": "",
+              "after": "had",
+              "opcode": "insert"
+            },
+            {
+              "before": "",
+              "after": "checked the changing rooms and",
+              "opcode": "insert"
+            },
+            {
+              "before": "",
+              "after": "along",
+              "opcode": "insert"
+            },
+            {
+              "before": "length",
+              "after": "edge",
+              "opcode": "replace"
+            },
+            {
+              "before": "and checked each changing-room door At the shallow end a",
+              "after": "A",
+              "opcode": "replace"
+            },
+            {
+              "before": "against",
+              "after": "beside",
+              "opcode": "replace"
+            },
+            {
+              "before": "",
+              "after": "shallow-end",
+              "opcode": "insert"
+            },
+            {
+              "before": "left",
+              "after": "would retrieve",
+              "opcode": "replace"
+            },
+            {
+              "before": "there until he had finished",
+              "after": "after switching off",
+              "opcode": "replace"
+            },
+            {
+              "before": "The",
+              "after": "the",
+              "opcode": "replace"
+            },
+            {
+              "before": "",
+              "after": "kept",
+              "opcode": "insert"
+            },
+            {
+              "before": "and",
+              "after": "which",
+              "opcode": "replace"
+            },
+            {
+              "before": "disliked leaving the plant room open",
+              "after": "preferred not to leave unlocked",
+              "opcode": "replace"
+            },
+            {
+              "before": "was still inside No one was inside now",
+              "after": "remained in the building The last door shut",
+              "opcode": "replace"
+            },
+            {
+              "before": "once",
+              "after": "",
+              "opcode": "delete"
+            },
+            {
+              "before": "settled to",
+              "after": "resumed",
+              "opcode": "replace"
+            },
+            {
+              "before": "usual",
+              "after": "steady",
+              "opcode": "replace"
+            },
+            {
+              "before": "He",
+              "after": "Ivo",
+              "opcode": "replace"
+            },
+            {
+              "before": "and returned",
+              "after": "",
+              "opcode": "delete"
+            },
+            {
+              "before": "not",
+              "after": "scarcely",
+              "opcode": "replace"
+            },
+            {
+              "before": "although",
+              "after": "though everything else on",
+              "opcode": "replace"
+            },
+            {
+              "before": "carried every other small thing",
+              "after": "drifted",
+              "opcode": "replace"
+            },
+            {
+              "before": "Ivo looked up at",
+              "after": "Beyond",
+              "opcode": "replace"
+            },
+            {
+              "before": "They had gone black with",
+              "after": "",
+              "opcode": "delete"
+            },
+            {
+              "before": "and",
+              "after": "had turned dark enough to erase",
+              "opcode": "replace"
+            },
+            {
+              "before": "",
+              "after": "glass For a moment the empty",
+              "opcode": "insert"
+            },
+            {
+              "before": "seemed to be waiting for an answer he had not been asked to give",
+              "after": "felt strangely expectant",
+              "opcode": "replace"
+            },
+            {
+              "before": "took",
+              "after": "lifted",
+              "opcode": "replace"
+            },
+            {
+              "before": "out",
+              "after": "clear of the water",
+              "opcode": "replace"
+            },
+            {
+              "before": "switched",
+              "after": "turned",
+              "opcode": "replace"
+            },
+            {
+              "before": "last",
+              "after": "final",
+              "opcode": "replace"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "PERCEIVE",
+        "same_model_context": true,
+        "earlier_arms_visible": [
+          "B0",
+          "B1"
+        ],
+        "observations": [
+          {
+            "quote": "No one was inside now.",
+            "finding": "Repeats the known empty-building condition after the last swimmer left, but could work as a psychological check rather than empty data.",
+            "confidence": "medium",
+            "alternative": "The doubled assurance may create justified unease."
+          },
+          {
+            "quote": "the pool seemed to be waiting for an answer he had not been asked to give",
+            "finding": "Gives the pool an abstract desire and a further unstated question; this is the only large figurative departure, but its abstraction is not grounded by Ivo's actual activity.",
+            "confidence": "medium",
+            "alternative": "A deliberately unaccountable uncanny line might be exactly the local break desired."
+          },
+          {
+            "quote": "The wristband had not moved",
+            "finding": "Makes an almost motionless remnant salient despite filtration, and can carry the entire text without a further symbolic explanation.",
+            "confidence": "high",
+            "alternative": "Could be read as needless mystery in an ordinary cleanup scene."
+          }
+        ],
+        "counterreadings": [
+          "The one uncanny line could be the best part; removing it need not improve the piece.",
+          "Longer lyrical preparation could also justify its abstract force."
+        ]
+      },
+      {
+        "kind": "REFRAME",
+        "intention": "Explore whether a single stubborn physical detail and a choice of what to do with it can carry the closing mood without an explicit metaphysical flourish. Do not increase tonal changes.",
+        "selected": "use concrete object relation and quiet ending"
+      },
+      {
+        "kind": "ENACT",
+        "arm": "B2",
+        "words": 139
+      },
+      {
+        "kind": "OBSERVE_DIFF",
+        "comparison": {
+          "ratio_not_quality": 0.216,
+          "word_delta": 0,
+          "changed_spans": [
+            {
+              "before": "left",
+              "after": "had gone",
+              "opcode": "replace"
+            },
+            {
+              "before": "walked",
+              "after": "checked",
+              "opcode": "replace"
+            },
+            {
+              "before": "length of",
+              "after": "changing rooms then made his way along",
+              "opcode": "replace"
+            },
+            {
+              "before": "municipal",
+              "after": "",
+              "opcode": "delete"
+            },
+            {
+              "before": "and checked each changing-room door At",
+              "after": "A blue wristband floated at",
+              "opcode": "replace"
+            },
+            {
+              "before": "a blue wristband floated against",
+              "after": "He would need",
+              "opcode": "replace"
+            },
+            {
+              "before": "gutter He left it there until he had finished the lights The long",
+              "after": "",
+              "opcode": "delete"
+            },
+            {
+              "before": "was in",
+              "after": "from",
+              "opcode": "replace"
+            },
+            {
+              "before": "",
+              "after": "He turned off the lights one by one leaving only the strip over the water",
+              "opcode": "insert"
+            },
+            {
+              "before": "he disliked leaving",
+              "after": "came back with",
+              "opcode": "replace"
+            },
+            {
+              "before": "plant room open while anyone",
+              "after": "long handle under his arm The wristband",
+              "opcode": "replace"
+            },
+            {
+              "before": "inside No one was inside now The ventilation clicked once then settled to its usual hum He fetched",
+              "after": "where he'd seen it Everything else on",
+              "opcode": "replace"
+            },
+            {
+              "before": "net and returned The wristband",
+              "after": "surface",
+              "opcode": "replace"
+            },
+            {
+              "before": "not moved although the water had carried every other small thing",
+              "after": "travelled",
+              "opcode": "replace"
+            },
+            {
+              "before": "Ivo looked up at",
+              "after": "He put",
+              "opcode": "replace"
+            },
+            {
+              "before": "windows They had gone black with the evening and the pool seemed to be waiting for an answer he had not been asked to give He",
+              "after": "net beneath it",
+              "opcode": "replace"
+            },
+            {
+              "before": "the wristband",
+              "after": "it",
+              "opcode": "replace"
+            },
+            {
+              "before": "switched off",
+              "after": "waited while",
+              "opcode": "replace"
+            },
+            {
+              "before": "last light",
+              "after": "water ran through the mesh When he opened his hand the plastic had curled into the shape of someone's wrist There was no mystery about that Ivo laid it on the lost-property shelf beside the towels people had forgotten to collect The ventilation kept running in the dark",
+              "opcode": "replace"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "EVALUATION_PENDING",
+        "reader_evidence": false,
+        "independent_critic": false
+      }
+    ],
+    "J": [
+      {
+        "kind": "INTEND",
+        "intention": "Report the fictional bus-pilot facts clearly, move into a witnessed late ride, and return to what the figures cannot establish."
+      },
+      {
+        "kind": "ENACT",
+        "arm": "B0",
+        "words": 478
+      },
+      {
+        "kind": "ENACT",
+        "arm": "B1",
+        "words": 377,
+        "branch": "generic_polish"
+      },
+      {
+        "kind": "OBSERVE_DIFF",
+        "comparison": "B0_to_B1",
+        "diff": {
+          "ratio_not_quality": 0.206,
+          "word_delta": -101,
+          "changed_spans": [
+            {
+              "before": "In Bellwether",
+              "after": "Bellwether's six-week evening-bus trial has made three routes available between 8 p m and 1 a m I first noticed",
+              "opcode": "replace"
+            },
+            {
+              "before": "new buses appear on",
+              "after": "service as a small addition to",
+              "opcode": "replace"
+            },
+            {
+              "before": "as three extra",
+              "after": "Having missed enough last connections myself I understood the attraction immediately The figures however tell a more complicated story than the new",
+              "opcode": "replace"
+            },
+            {
+              "before": "of light That is how I first encountered",
+              "after": "on",
+              "opcode": "replace"
+            },
+            {
+              "before": "city's six-week evening-service trial as a change small enough to miss if you weren't looking for it Three routes now operate from eight in the evening until one in the morning I have spent enough time missing the last connection home to appreciate what those hours might mean But an appreciation is not a result and the figures require some care The city's provisional figures show that boardings",
+              "after": "screen Boardings",
+              "opcode": "replace"
+            },
+            {
+              "before": "against",
+              "after": "compared with",
+              "opcode": "replace"
+            },
+            {
+              "before": "That sounds like success and in one sense it is more rides were taken Yet",
+              "after": "according to",
+              "opcode": "replace"
+            },
+            {
+              "before": "proportion of",
+              "after": "city's provisional figures Meanwhile the",
+              "opcode": "replace"
+            },
+            {
+              "before": "journeys arriving on time fell",
+              "after": "on-time rate declined",
+              "opcode": "replace"
+            },
+            {
+              "before": "A city can make a bus more available",
+              "after": "These results should not be treated as contradictory Ridership measures usage punctuality measures reliability Both matter",
+              "opcode": "replace"
+            },
+            {
+              "before": "less dependable at",
+              "after": "",
+              "opcode": "delete"
+            },
+            {
+              "before": "same time The two changes are",
+              "after": "aggregate figures do",
+              "opcode": "replace"
+            },
+            {
+              "before": "a paradox They measure different things",
+              "after": "tell us how the effects were distributed",
+              "opcode": "replace"
+            },
+            {
+              "before": "eleven ten on",
+              "after": "11 10 p m I boarded",
+              "opcode": "replace"
+            },
+            {
+              "before": "services I boarded a bus with a",
+              "after": "buses A",
+              "opcode": "replace"
+            },
+            {
+              "before": "carrying",
+              "after": "nearby held",
+              "opcode": "replace"
+            },
+            {
+              "before": "There was no great drama to the journey The passenger held the box flat",
+              "after": "level",
+              "opcode": "replace"
+            },
+            {
+              "before": "and looked at its",
+              "after": "checking the",
+              "opcode": "replace"
+            },
+            {
+              "before": "whenever",
+              "after": "when",
+              "opcode": "replace"
+            },
+            {
+              "before": "vehicle leaned into",
+              "after": "bus turned",
+              "opcode": "replace"
+            },
+            {
+              "before": "a",
+              "after": "one",
+              "opcode": "replace"
+            },
+            {
+              "before": "while",
+              "after": "as",
+              "opcode": "replace"
+            },
+            {
+              "before": "Watching",
+              "after": "The scene was ordinary I thought about people travelling after late shifts visiting relatives or returning from commitments",
+              "opcode": "replace"
+            },
+            {
+              "before": "unremarkable pause I wondered whether the new service mattered most to people whose schedules have no convenient edge the late shift the visit that runs over the social obligation that doesn't fit a timetable I had no way of knowing whether any",
+              "after": "do not finish neatly at six None",
+              "opcode": "replace"
+            },
+            {
+              "before": "descriptions applied to",
+              "after": "possibilities was something I could verify about",
+              "opcode": "replace"
+            },
+            {
+              "before": "people in front of me The",
+              "after": "individuals I saw During the journey the",
+              "opcode": "replace"
+            },
+            {
+              "before": "offered a better sentence than my speculation",
+              "after": "said",
+              "opcode": "replace"
+            },
+            {
+              "before": "said during the journey and I kept coming back to it afterwards The line compresses the case",
+              "after": "a memorable argument",
+              "opcode": "replace"
+            },
+            {
+              "before": "later",
+              "after": "evening",
+              "opcode": "replace"
+            },
+            {
+              "before": "better than the timetable does It",
+              "after": "But an argument for service",
+              "opcode": "replace"
+            },
+            {
+              "before": "though",
+              "after": "yet",
+              "opcode": "replace"
+            },
+            {
+              "before": "",
+              "after": "pilot has achieved its broader aims The observation and the quotation cannot establish which trips would have been impossible without the",
+              "opcode": "insert"
+            },
+            {
+              "before": "has improved people's lives Nor does it tell us why punctuality changed That gap matters We have two",
+              "after": "or whether the delay figures were caused by the new services To evaluate the pilot properly we need to understand what sits behind the averages Were additional boardings concentrated on particular routes or times Were passengers making previously unavailable journeys or choosing the new service instead of another option Did lateness worsen on the new trips or elsewhere The existing",
+              "opcode": "replace"
+            },
+            {
+              "before": "movements",
+              "after": "numbers cannot settle those questions For now Bellwether can report",
+              "opcode": "replace"
+            },
+            {
+              "before": "fewer recorded on-time arrivals We don't yet know whether the additional riders were making trips they could not previously make switching from another route or using an already available journey more frequently We don't know whether delays concentrated on the new evening trips or elsewhere in the measured service The counts don't identify who benefited still less what they gave up to do so The temptation is to narrate the numbers as a rescue story or a failure story Neither is warranted More bus trips have been recorded",
+              "after": "",
+              "opcode": "delete"
+            },
+            {
+              "before": "were on time",
+              "after": "of on-time trips Those are meaningful findings not a complete judgment",
+              "opcode": "replace"
+            },
+            {
+              "before": "useful report would put those measures together at route",
+              "after": "stage should connect punctuality",
+              "opcode": "replace"
+            },
+            {
+              "before": "time-of-night level",
+              "after": "ridership to particular routes",
+              "opcode": "replace"
+            },
+            {
+              "before": "ask who",
+              "after": "hours then examine what journeys the trial",
+              "opcode": "replace"
+            },
+            {
+              "before": "got where they needed to go The blue lines on the screen are",
+              "after": "enabled Until then neither",
+              "opcode": "replace"
+            },
+            {
+              "before": "beginning not an answer",
+              "after": "straightforward success story nor a straightforward failure story is adequately supported",
+              "opcode": "replace"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "PERCEIVE",
+        "same_model_context": true,
+        "earlier_arms_visible": [
+          "B0",
+          "B1"
+        ],
+        "observations": [
+          {
+            "quote": "an appreciation is not a result",
+            "finding": "Useful epistemic distinction, but it is reiterated in more explicit terms at least twice after the scene.",
+            "confidence": "high",
+            "alternative": "Repetition might convey the reporter's growing irritation at premature celebratory narratives."
+          },
+          {
+            "quote": "A city can make a bus more available and less dependable at the same time.",
+            "finding": "Genuinely advances from two numbers to a distinction between availability and reliability; not a contradiction.",
+            "confidence": "high",
+            "alternative": "Punctuality decline is aggregate, so the citywide interpretation may need qualification."
+          },
+          {
+            "quote": "The passenger held the box flat on their knees",
+            "finding": "Specific observed behaviour anchors one lived scene without proving the passenger's circumstances; the scene can carry a pressure absent from the dataset.",
+            "confidence": "high",
+            "alternative": "The cake image may be irrelevant and sentimental if never made consequential."
+          },
+          {
+            "quote": "People don't stop working when the buses do.",
+            "finding": "Exact supplied driver quote can challenge the clock's authority, but is rhetoric, not causal evidence for results.",
+            "confidence": "high",
+            "alternative": "It may be a general assertion that does not apply to every late rider."
+          },
+          {
+            "quote": "the counts don't identify who benefited",
+            "finding": "Restates caveats already available; stronger if the ending chooses one research question rather than listing every unknown again.",
+            "confidence": "medium",
+            "alternative": "Editorial readers may value the explicit catalogue."
+          }
+        ],
+        "counterreadings": [
+          "The B0 caveats are fair journalistic caution and not automatically slop.",
+          "Any first-person chronicle can drift toward imagined identities; no fictional passenger backstory should be treated as observed fact."
+        ]
+      },
+      {
+        "kind": "REFRAME",
+        "intention": "Let the scene establish the difference between a boarding and a journey's lived usefulness. Pivot once from evidence to an unanswered route/time-of-night question; keep the exact quote and data, avoid circular caveats.",
+        "selected": "retain chronicle but tighten hinge"
+      },
+      {
+        "kind": "ENACT",
+        "arm": "B2",
+        "words": 438
+      },
+      {
+        "kind": "OBSERVE_DIFF",
+        "comparison": {
+          "ratio_not_quality": 0.172,
+          "word_delta": -40,
+          "changed_spans": [
+            {
+              "before": "In Bellwether the new buses appear on the electronic timetable as three extra lines of light That is how I first encountered the city's six-week evening-service trial as a change small enough to miss if you weren't looking for it Three routes now operate from eight",
+              "after": "At eleven ten",
+              "opcode": "replace"
+            },
+            {
+              "before": "",
+              "after": "the passenger across from me was trying to keep a cake box level on their knees The bus leaned into a corner they caught the sliding lid with two fingers I watched for a moment then looked up at the electronic display Bellwether had added three evening routes for a six-week trial running from eight",
+              "opcode": "insert"
+            },
+            {
+              "before": "have spent enough time missing",
+              "after": "was on one of them It would be easy to decide what",
+              "opcode": "replace"
+            },
+            {
+              "before": "last connection",
+              "after": "box meant A birthday delivered after a shift A late apology A cake brought",
+              "opcode": "replace"
+            },
+            {
+              "before": "",
+              "after": "for someone who had waited None of those stories was available",
+              "opcode": "insert"
+            },
+            {
+              "before": "appreciate what those hours might mean But an appreciation is not a result",
+              "after": "me What I could see was the box",
+              "opcode": "replace"
+            },
+            {
+              "before": "figures require some care",
+              "after": "passenger's hand What the city could count was a boarding",
+              "opcode": "replace"
+            },
+            {
+              "before": "city's provisional figures show",
+              "after": "city reports",
+              "opcode": "replace"
+            },
+            {
+              "before": "increased",
+              "after": "rose",
+              "opcode": "replace"
+            },
+            {
+              "before": "against",
+              "after": "compared with",
+              "opcode": "replace"
+            },
+            {
+              "before": "That sounds like success and in one sense it is more rides were taken Yet",
+              "after": "during",
+              "opcode": "replace"
+            },
+            {
+              "before": "proportion",
+              "after": "trial In the same provisional figures the share",
+              "opcode": "replace"
+            },
+            {
+              "before": "journeys",
+              "after": "trips",
+              "opcode": "replace"
+            },
+            {
+              "before": "A city can make a bus more available and less dependable at",
+              "after": "Those two movements belong together in",
+              "opcode": "replace"
+            },
+            {
+              "before": "same time The two changes",
+              "after": "report but they",
+              "opcode": "replace"
+            },
+            {
+              "before": "paradox They measure",
+              "after": "contradiction Demand and reliability answer",
+              "opcode": "replace"
+            },
+            {
+              "before": "things At eleven ten on one of",
+              "after": "questions A fuller evaluation would need to know whether",
+              "opcode": "replace"
+            },
+            {
+              "before": "evening services I boarded a bus with a passenger carrying a cake box There was no great drama to",
+              "after": "additional journeys were made possible by",
+              "opcode": "replace"
+            },
+            {
+              "before": "journey",
+              "after": "later timetable and where the lost punctuality occurred",
+              "opcode": "replace"
+            },
+            {
+              "before": "passenger held the box flat on their knees and looked at its lid whenever the vehicle leaned into a corner",
+              "after": "aggregate numbers don't say",
+              "opcode": "replace"
+            },
+            {
+              "before": "while another passenger approached",
+              "after": "for someone approaching",
+              "opcode": "replace"
+            },
+            {
+              "before": "Watching that unremarkable pause",
+              "after": "The passenger climbed aboard the bus moved on That is the entire observation",
+              "opcode": "replace"
+            },
+            {
+              "before": "wondered whether the new service mattered most to people whose schedules have no convenient edge the late shift the visit that runs over",
+              "after": "cannot derive a general improvement in opportunity from one driver's patience just as I cannot derive",
+              "opcode": "replace"
+            },
+            {
+              "before": "obligation that doesn't fit",
+              "after": "value of the trial from",
+              "opcode": "replace"
+            },
+            {
+              "before": "timetable I had no way of knowing whether any of those descriptions applied to the people in front of me",
+              "after": "single cake box",
+              "opcode": "replace"
+            },
+            {
+              "before": "offered a better sentence than my speculation",
+              "after": "put it this way during the journey",
+              "opcode": "replace"
+            },
+            {
+              "before": "It was said during the journey and I kept coming back to it afterwards The line compresses the",
+              "after": "It's a strong",
+              "opcode": "replace"
+            },
+            {
+              "before": "later transport better than",
+              "after": "examining",
+              "opcode": "replace"
+            },
+            {
+              "before": "timetable does",
+              "after": "hours a city chooses to serve",
+              "opcode": "replace"
+            },
+            {
+              "before": "though evidence",
+              "after": "a certificate of success for the route we were travelling on The sentence tells me something about the reason to ask the figures tell me part of what happened Neither tells me who got home when they otherwise couldn't The next question is therefore narrower than whether the trial is good or bad On which routes at which hours did boardings increase and did those additional journeys arrive dependably enough to be useful Bellwether has counted more people getting on and a smaller proportion of on-time arrivals The relationship between those facts has not yet been described I never learned where the passenger with the cake box was going I can describe the way they steadied the lid but not the journey",
+              "opcode": "replace"
+            },
+            {
+              "before": "this particular trial has improved people's lives Nor does",
+              "after": "made",
+              "opcode": "replace"
+            },
+            {
+              "before": "tell us why punctuality changed",
+              "after": "necessary",
+              "opcode": "replace"
+            },
+            {
+              "before": "matters We",
+              "after": "is where the next piece of reporting would",
+              "opcode": "replace"
+            },
+            {
+              "before": "two aggregate movements more boardings and fewer recorded on-time arrivals We don't yet know whether the additional riders were making trips they could not previously make switching from another route or using an already available journey more frequently We don't know whether delays concentrated on the new evening trips or elsewhere in the measured service The counts don't identify who benefited still less what they gave up",
+              "after": "",
+              "opcode": "delete"
+            },
+            {
+              "before": "do so The temptation is to narrate the numbers as a rescue story or a failure story Neither is warranted More bus trips have been recorded a lower share were on time The next useful report would put those measures together at route and time-of-night level and ask who actually got where they needed to go The blue lines on the screen are a beginning not an answer",
+              "after": "begin",
+              "opcode": "replace"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "EVALUATION_PENDING",
+        "reader_evidence": false,
+        "independent_critic": false
+      }
+    ],
+    "N": [
+      {
+        "kind": "INTEND",
+        "intention": "Tell an austere scene of Clara's audition anxiety, showing cold keys, quickening heart and music, a cough and the approaching rest."
+      },
+      {
+        "kind": "ENACT",
+        "arm": "B0",
+        "words": 475
+      },
+      {
+        "kind": "ENACT",
+        "arm": "B1",
+        "words": 374,
+        "branch": "generic_polish"
+      },
+      {
+        "kind": "OBSERVE_DIFF",
+        "comparison": "B0_to_B1",
+        "diff": {
+          "ratio_not_quality": 0.266,
+          "word_delta": -101,
+          "changed_spans": [
+            {
+              "before": "The",
+              "after": "Wait until I give you the signal the",
+              "opcode": "replace"
+            },
+            {
+              "before": "to wait for",
+              "after": "He spoke patiently as though he repeated",
+              "opcode": "replace"
+            },
+            {
+              "before": "signal He said it",
+              "after": "instruction every day She stood",
+              "opcode": "replace"
+            },
+            {
+              "before": "the patient precision of someone who spent his mornings telling frightened people where to stand and when to move His",
+              "after": "her",
+              "opcode": "replace"
+            },
+            {
+              "before": "were clasped behind him Clara's were pushed into",
+              "after": "inside",
+              "opcode": "replace"
+            },
+            {
+              "before": "Through",
+              "after": "and looked through",
+              "opcode": "replace"
+            },
+            {
+              "before": "",
+              "after": "The piano stood under the lights pale against the darkened auditorium Beyond it three assessors waited at a desk",
+              "opcode": "insert"
+            },
+            {
+              "before": "",
+              "after": "barely",
+              "opcode": "insert"
+            },
+            {
+              "before": "",
+              "after": "The instrument had spent",
+              "opcode": "insert"
+            },
+            {
+              "before": "narrow side of the piano a square of pale wood",
+              "after": "night",
+              "opcode": "replace"
+            },
+            {
+              "before": "a light far too clean for nine in the morning The piano had been left overnight in the",
+              "after": "an",
+              "opcode": "replace"
+            },
+            {
+              "before": "She knew because the",
+              "after": "The",
+              "opcode": "replace"
+            },
+            {
+              "before": "it as he was helping carry her bag There had been some",
+              "after": "the",
+              "opcode": "replace"
+            },
+            {
+              "before": "",
+              "after": "of",
+              "opcode": "insert"
+            },
+            {
+              "before": "",
+              "after": "place that morning Clara had thanked him although",
+              "opcode": "insert"
+            },
+            {
+              "before": "room but it",
+              "after": "information made her uneasy At home the first contact with the keys",
+              "opcode": "replace"
+            },
+            {
+              "before": "in place now and there was",
+              "after": "familiar enough to steady her Here",
+              "opcode": "replace"
+            },
+            {
+              "before": "to complain about She had nodded as though temperature were a matter of manners",
+              "after": "felt quite settled",
+              "opcode": "replace"
+            },
+            {
+              "before": "floor",
+              "after": "stage",
+              "opcode": "replace"
+            },
+            {
+              "before": "down There were three assessors somewhere beyond the lights She couldn't see their faces only the edge of a desk and the corners of sheets laid out in front of them",
+              "after": "",
+              "opcode": "delete"
+            },
+            {
+              "before": "felt",
+              "after": "were",
+              "opcode": "replace"
+            },
+            {
+              "before": "as soon as she touched",
+              "after": "She placed both hands on",
+              "opcode": "replace"
+            },
+            {
+              "before": "She kept",
+              "after": "and waited for",
+              "opcode": "replace"
+            },
+            {
+              "before": "there waiting for",
+              "after": "to find the opening position She remembered",
+              "opcode": "replace"
+            },
+            {
+              "before": "hands",
+              "after": "teacher's advice to take a moment of silence before beginning Usually that pause gave her a sense of control This morning it seemed",
+              "opcode": "replace"
+            },
+            {
+              "before": "their usual arrangement around",
+              "after": "",
+              "opcode": "delete"
+            },
+            {
+              "before": "opening notes They were not making that arrangement She tried to remember what her teacher had said about allowing silence before the first note It had always sounded simple in the practice",
+              "after": "",
+              "opcode": "delete"
+            },
+            {
+              "before": "",
+              "after": "more attentive",
+              "opcode": "insert"
+            },
+            {
+              "before": "fast She knew it by",
+              "after": "quickly By",
+              "opcode": "replace"
+            },
+            {
+              "before": "",
+              "after": "she knew her tempo was wrong",
+              "opcode": "insert"
+            },
+            {
+              "before": "her hands had already put",
+              "after": "slowing down suddenly would only draw attention to",
+              "opcode": "replace"
+            },
+            {
+              "before": "second phrase in motion",
+              "after": "mistake",
+              "opcode": "replace"
+            },
+            {
+              "before": "slow down without making",
+              "after": "make",
+              "opcode": "replace"
+            },
+            {
+              "before": "visible This made",
+              "after": "gradually Her hands continued across",
+              "opcode": "replace"
+            },
+            {
+              "before": "next notes feel even",
+              "after": "keys",
+              "opcode": "replace"
+            },
+            {
+              "before": "as though the tempo were something crossing a bridge that",
+              "after": "than",
+              "opcode": "replace"
+            },
+            {
+              "before": "was required to keep standing on Her heartbeat grew loud enough to seem separate from",
+              "after": "wanted while",
+              "opcode": "replace"
+            },
+            {
+              "before": "body",
+              "after": "heart beat harder",
+              "opcode": "replace"
+            },
+            {
+              "before": "",
+              "after": "unusually bright and",
+              "opcode": "insert"
+            },
+            {
+              "before": "and bright",
+              "after": "",
+              "opcode": "delete"
+            },
+            {
+              "before": "",
+              "after": "could not decide whether it",
+              "opcode": "insert"
+            },
+            {
+              "before": "frightened",
+              "after": "the cold instrument or her own nerves An assessor coughed It was probably an ordinary cough but she heard it as criticism Her attention shifted to the next section",
+              "opcode": "replace"
+            },
+            {
+              "before": "stopping and she was frightened of being heard hurrying One",
+              "after": "music At the bottom",
+              "opcode": "replace"
+            },
+            {
+              "before": "assessors coughed It may have been a small ordinary cough Clara experienced it as a verdict on the phrase she had just finished though she knew that was absurd At the foot of the first",
+              "after": "",
+              "opcode": "delete"
+            },
+            {
+              "before": "came",
+              "after": "lay",
+              "opcode": "replace"
+            },
+            {
+              "before": "passed",
+              "after": "played",
+              "opcode": "replace"
+            },
+            {
+              "before": "hundreds",
+              "after": "correctly many times yet the prospect",
+              "opcode": "replace"
+            },
+            {
+              "before": "times in practice and never once wondered what",
+              "after": "stopping now frightened her If",
+              "opcode": "replace"
+            },
+            {
+              "before": "should do during them Now",
+              "after": "stopped the assessors might hear her breathing If",
+              "opcode": "replace"
+            },
+            {
+              "before": "watched them approach Her fingers were still moving and",
+              "after": "kept playing they would hear",
+              "opcode": "replace"
+            },
+            {
+              "before": "cold of the keys no longer felt cold It felt like the last thing she could be certain of When",
+              "after": "mistake She reached",
+              "opcode": "replace"
+            },
+            {
+              "before": "arrived she",
+              "after": "and",
+              "opcode": "replace"
+            },
+            {
+              "before": "hands and the room continued without her Someone",
+              "after": "fingers A sheet of paper moved somewhere",
+              "opcode": "replace"
+            },
+            {
+              "before": "moved a sheet of paper Clara listened for",
+              "after": "In the silence",
+              "opcode": "replace"
+            },
+            {
+              "before": "heart as if it were",
+              "after": "heartbeat seemed louder than",
+              "opcode": "replace"
+            },
+            {
+              "before": "next instrument due to enter",
+              "after": "piano had been",
+              "opcode": "replace"
+            },
+            {
+              "before": "place",
+              "after": "point",
+              "opcode": "replace"
+            },
+            {
+              "before": "could not tell",
+              "after": "waited for the next entry uncertain",
+              "opcode": "replace"
+            },
+            {
+              "before": "anyone else",
+              "after": "the assessors",
+              "opcode": "replace"
+            },
+            {
+              "before": "",
+              "after": "how close she had come to playing straight through",
+              "opcode": "insert"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "PERCEIVE",
+        "same_model_context": true,
+        "earlier_arms_visible": [
+          "B0",
+          "B1"
+        ],
+        "observations": [
+          {
+            "quote": "The keys felt cold as soon as she touched them.",
+            "finding": "Literal sensory assertion provides a firm physical foothold; later cold can migrate into the action without requiring every key temperature to be explained.",
+            "confidence": "high",
+            "alternative": "Directness may already be the strongest expression and could be left."
+          },
+          {
+            "quote": "Her heartbeat grew loud enough to seem separate from her body.",
+            "finding": "Effective bodily estrangement but says the embodied event explicitly; possible site of predicate reassignment to piano or room.",
+            "confidence": "medium",
+            "alternative": "Shifting the beat could obscure the actual fast pulse."
+          },
+          {
+            "quote": "One of the assessors coughed.",
+            "finding": "New auditory interruption where Clara takes an ordinary external event as criticism, allowing inner/exterior logic to diverge without physics changing.",
+            "confidence": "high",
+            "alternative": "A one-cough anxiety trope may be overly familiar."
+          },
+          {
+            "quote": "At the foot of the first page came two bars of rest.",
+            "finding": "A pre-existing score instruction can transform from musical notation to a pressure about stopping, rather than merely serve a clever symbol.",
+            "confidence": "medium",
+            "alternative": "Repeating 'rest' as a metaphor could become over-neat."
+          },
+          {
+            "quote": "She had stopped at the right place.",
+            "finding": "Correct performance, unresolved subjective confidence; retain instead of inventing a dramatic mistake simply to force an ending.",
+            "confidence": "high",
+            "alternative": "A different fictional brief could legitimately let her miss the rest."
+          }
+        ],
+        "counterreadings": [
+          "The compressed transferred-predicate line may be mannered or too noticeable amid cold narration.",
+          "A reader may prefer the understated B0 to any syntactic fragment."
+        ]
+      },
+      {
+        "kind": "REFRAME",
+        "intention": "Move from fear of a bad tempo toward fear of the interval after sound. Let the instrument momentarily carry her bodily pulse and let the physical sound decay be the return to reality. Keep all scene physics ordinary; protect the assessor's unassigned intention.",
+        "selected": "fragmentary embodiment with contextual anchoring"
+      },
+      {
+        "kind": "ENACT",
+        "arm": "B2",
+        "words": 529
+      },
+      {
+        "kind": "OBSERVE_DIFF",
+        "comparison": {
+          "ratio_not_quality": 0.185,
+          "word_delta": 54,
+          "changed_spans": [
+            {
+              "before": "",
+              "after": "waited beside the door with his hands behind his back He",
+              "opcode": "insert"
+            },
+            {
+              "before": "the",
+              "after": "a",
+              "opcode": "replace"
+            },
+            {
+              "before": "He said",
+              "after": "and now gave",
+              "opcode": "replace"
+            },
+            {
+              "before": "",
+              "after": "a small movement of his head so small that she almost missed it He looked relieved when she stepped through Until that morning it had not occurred to her that someone else's job could consist entirely of telling people when they were allowed to begin The piano stood in",
+              "opcode": "insert"
+            },
+            {
+              "before": "patient precision",
+              "after": "light a pale upright instrument with a dull mark near the hinge",
+              "opcode": "replace"
+            },
+            {
+              "before": "someone who spent his mornings telling frightened people",
+              "after": "its lid It had come from the loading area",
+              "opcode": "replace"
+            },
+            {
+              "before": "to stand and when to move His hands",
+              "after": "it had been left in the cold overnight The attendant had explained this in a tone that made it clear no one was responsible for the weather Beyond the lamps three assessors",
+              "opcode": "replace"
+            },
+            {
+              "before": "clasped behind him Clara's were pushed into the sleeves of her coat Through the half-open door she",
+              "after": "seated Clara",
+              "opcode": "replace"
+            },
+            {
+              "before": "narrow side of the piano a square of pale wood in a light far too clean for nine in the morning The piano had been left overnight in the unheated loading area She knew because the attendant had mentioned it as he was helping carry her bag There had been some difficulty moving it into the room but it was in place now and there was nothing to complain about She had nodded as though temperature were a matter of manners When the signal came she crossed the floor and sat down There were three assessors somewhere beyond the lights She couldn't see their faces only the edge",
+              "after": "corner",
+              "opcode": "replace"
+            },
+            {
+              "before": "and",
+              "after": "not a face She sat straightened",
+              "opcode": "replace"
+            },
+            {
+              "before": "corners of sheets laid out in front of them The keys felt cold as soon as she touched them She kept",
+              "after": "music placed",
+              "opcode": "replace"
+            },
+            {
+              "before": "there waiting for",
+              "after": "on the keys Cold She lifted them at once There was no reason to do that cold keys were not broken keys She put",
+              "opcode": "replace"
+            },
+            {
+              "before": "",
+              "after": "down again trying",
+              "opcode": "insert"
+            },
+            {
+              "before": "make their usual arrangement around",
+              "after": "recover the weight of",
+              "opcode": "replace"
+            },
+            {
+              "before": "notes They were not making that arrangement",
+              "after": "chord before playing it",
+              "opcode": "replace"
+            },
+            {
+              "before": "tried to remember what her",
+              "after": "could feel each fingertip separately It was the first thing she had felt distinctly since arriving Her",
+              "opcode": "replace"
+            },
+            {
+              "before": "said about allowing",
+              "after": "always insisted on a moment's",
+              "opcode": "replace"
+            },
+            {
+              "before": "It had always sounded simple in",
+              "after": "The moment should belong to",
+              "opcode": "replace"
+            },
+            {
+              "before": "practice room She",
+              "after": "player he'd said not to an examiner Clara waited until the silence no longer felt like something she could own Then she",
+              "opcode": "replace"
+            },
+            {
+              "before": "too",
+              "after": "Too",
+              "opcode": "replace"
+            },
+            {
+              "before": "by",
+              "after": "within six notes Her hands were racing cold across",
+              "opcode": "replace"
+            },
+            {
+              "before": "end of",
+              "after": "keys The piano beating faster and faster beneath them There was no point where she could seize",
+              "opcode": "replace"
+            },
+            {
+              "before": "first phrase but her hands had already put",
+              "after": "music and set it back at",
+              "opcode": "replace"
+            },
+            {
+              "before": "second phrase in motion She tried to slow down",
+              "after": "correct speed",
+              "opcode": "replace"
+            },
+            {
+              "before": "change visible This made",
+              "after": "seizure audible each phrase delivered",
+              "opcode": "replace"
+            },
+            {
+              "before": "notes feel even faster as though the tempo were something crossing a bridge that she was required to keep standing on Her heartbeat grew loud enough to seem separate from",
+              "after": "one already moving She kept",
+              "opcode": "replace"
+            },
+            {
+              "before": "body",
+              "after": "shoulders still",
+              "opcode": "replace"
+            },
+            {
+              "before": "piano sounded brittle and bright She was frightened",
+              "after": "sound had got ahead",
+              "opcode": "replace"
+            },
+            {
+              "before": "stopping",
+              "after": "her",
+              "opcode": "replace"
+            },
+            {
+              "before": "frightened of",
+              "after": "following it politely like a person",
+              "opcode": "replace"
+            },
+            {
+              "before": "heard hurrying One of",
+              "after": "shown around an unfamiliar building Someone beyond",
+              "opcode": "replace"
+            },
+            {
+              "before": "assessors",
+              "after": "lights",
+              "opcode": "replace"
+            },
+            {
+              "before": "may",
+              "after": "wasn't a verdict She gave it one anyway She wanted to turn towards the desk to demonstrate that she understood how badly she was playing but turning would",
+              "opcode": "replace"
+            },
+            {
+              "before": "small ordinary cough Clara experienced it as a verdict",
+              "after": "worse error and an even stranger kind of apology She kept her eyes",
+              "opcode": "replace"
+            },
+            {
+              "before": "phrase she had just finished though she knew that was absurd At",
+              "after": "paper Near",
+              "opcode": "replace"
+            },
+            {
+              "before": "foot",
+              "after": "bottom",
+              "opcode": "replace"
+            },
+            {
+              "before": "first",
+              "after": "",
+              "opcode": "delete"
+            },
+            {
+              "before": "came",
+              "after": "were",
+              "opcode": "replace"
+            },
+            {
+              "before": "",
+              "after": "knew exactly where they were she",
+              "opcode": "insert"
+            },
+            {
+              "before": "passed",
+              "after": "never been afraid of",
+              "opcode": "replace"
+            },
+            {
+              "before": "hundreds of times in practice and never once wondered what she should do during them",
+              "after": "before",
+              "opcode": "replace"
+            },
+            {
+              "before": "she watched them approach Her fingers were still moving and",
+              "after": "they approached while her hands went on working They would require her to stop sending information across",
+              "opcode": "replace"
+            },
+            {
+              "before": "cold of",
+              "after": "room She could not explain why that seemed more dangerous than playing too fast At",
+              "opcode": "replace"
+            },
+            {
+              "before": "keys no longer felt cold It felt like the last thing she could be certain of When the rest arrived",
+              "after": "mark",
+              "opcode": "replace"
+            },
+            {
+              "before": "hands and",
+              "after": "fingers The last chord took its time leaving",
+              "opcode": "replace"
+            },
+            {
+              "before": "room continued without her Someone",
+              "after": "strings No one said anything A page shifted",
+              "opcode": "replace"
+            },
+            {
+              "before": "moved a sheet of paper Clara listened for",
+              "after": "Her hands held above the keys felt cold again She counted the two bars and began where the score told",
+              "opcode": "replace"
+            },
+            {
+              "before": "heart as if it were the next instrument due",
+              "after": "",
+              "opcode": "delete"
+            },
+            {
+              "before": "enter",
+              "after": "begin",
+              "opcode": "replace"
+            },
+            {
+              "before": "stopped at",
+              "after": "made it through",
+              "opcode": "replace"
+            },
+            {
+              "before": "right place She",
+              "after": "silence without discovering what the assessors thought The attendant was no longer visible from the bench nothing in the room was going to tell her when she",
+              "opcode": "replace"
+            },
+            {
+              "before": "not tell whether anyone else had noticed",
+              "after": "feel safe",
+              "opcode": "replace"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "EVALUATION_PENDING",
+        "reader_evidence": false,
+        "independent_critic": false
+      }
+    ]
+  },
+  "external_preferences": null,
+  "reliability_limits": [
+    "All prose, observations and arm selection produced in one assistant conversational context.",
+    "B0, B1, B2 are sequential, not independently randomised or compute budget-matched.",
+    "Narrative and journalistic facts are synthetic fixtures; B2 reporter is not real reporting.",
+    "Text witness and string checks do not establish semantic or artistic quality."
+  ]
+}

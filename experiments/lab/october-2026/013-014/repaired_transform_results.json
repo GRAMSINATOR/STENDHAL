@@ -1,0 +1,20 @@
+[
+  {
+    "case": "piano",
+    "before": "Her hands raced over the keys. The piano trembled beneath them.",
+    "after": "Her hands trembled over the keys. The piano raced beneath them.",
+    "method": "swap core predicate only; retain actor-specific agreement/spatial complement"
+  },
+  {
+    "case": "leaves",
+    "before": "The wind was blowing. The leaves were rustling.",
+    "after": "The wind was rustling. The leaves were blowing.",
+    "method": "swap core predicate only; retain actor-specific agreement/spatial complement"
+  },
+  {
+    "case": "engine",
+    "before": "The engine coughed. The old man wheezed.",
+    "after": "The engine wheezed. The old man coughed.",
+    "method": "swap core predicate only; retain actor-specific agreement/spatial complement"
+  }
+]

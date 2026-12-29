@@ -1,0 +1,14 @@
+{
+  "experiment": "EXP-016 pilot 2026-10-12",
+  "methodological_status": "live assistant authored, shared conversational context; not blind independent models, not empirical reader evaluation",
+  "scenarios": {
+    "S": {"kind":"short literary paragraph", "target_words":[110,170], "contract":"An empty municipal pool after the last swimmer has left. Ivo the caretaker finds one blue wristband. Keep it physically realistic; a single local uncanny turn is allowed, not required. No dialogue or mandatory characters beyond the observer. A restrained paragraph may be superior to a tonally varied one."},
+    "J": {"kind":"synthetic first-person reported chronicle", "target_words":[500,750], "synthetic":true, "contract":"Every event and quotation is a fictional teaching fixture. Bellwether, an invented city, runs a six-week, three-route evening-bus pilot 20:00–01:00; boardings up 24% over a matched baseline; recorded on-time rate decreases from 81% to 72%; aggregates do not reveal which riders benefited or whether delay occurs on added routes. Reporter boarded one bus at 23:10, noticed one person with a cake box and saw the driver waiting at a stop for one passenger; a fictional driver says exactly 'People don't stop working when the buses do.' The quoted sentence may be used verbatim, with attribution. Differentiate evidence, observation and conjecture, shift from analysis to witnessed scene and back. No invented interviewee, fabricated statistics, or quote changes."},
+    "N": {"kind":"single-focalized short literary scene", "target_words":[540,950], "synthetic":true, "contract":"Clara auditions at a conservatory; an upright piano was held overnight in an unheated loading area, making keys physically cold; three assessors sit unseen beyond the lights. Clara is intensely stressed; her heartbeat accelerates and she plays too fast. A two-bar notated rest lies near the end of the first page. A judge coughs once. A stage attendant has previously told her to wait for a signal. Preserve ordinary physics but permit strong expressionist emotional perception; optional very dry comedy belongs to Clara's mind or voice, not the world's physics. Other speakers' dialogue is distinct from the scene's focal access."}
+  },
+  "arms": {
+    "B0":"One direct creative pass for each brief. No generated critique used during writing.",
+    "B1":"Make a second locally more fluent and conventional polished version without independent perceptual steering.",
+    "B2":"Record witness-grounded perception; explicitly change/confirm intention; create a revision that may preserve oddities or maintain consistency and need not maximize tonal variety. Same assistant, not blind." 
+  }
+}

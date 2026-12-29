@@ -1,0 +1,321 @@
+[
+  {
+    "archive": "STENDHAL_P0_directional_process_studio.zip",
+    "sha256": "2509ad0a78a01c6360f6fb69d70f8426ee9f53fd075583aa0ba463c39d68369b",
+    "members": [
+      {
+        "source": "stendhal_process_proto/cases.json",
+        "file": "013-014/cases.json",
+        "bytes": 18084,
+        "sha256": "13f59f77928e412b795678dc79e327eedb4f460f0efa476f529b4b8c9ba8606b"
+      },
+      {
+        "source": "stendhal_process_proto/test_prototype.py",
+        "file": "013-014/test_prototype.py",
+        "bytes": 4277,
+        "sha256": "1935ff28fa1b9d4e2a0058317f5e2d6197bef15624f65ec7b20e89d7ec19eb46"
+      },
+      {
+        "source": "stendhal_process_proto/results.json",
+        "file": "013-014/results.json",
+        "bytes": 54479,
+        "sha256": "42dbe8f7a19897cd02aa3b018ab1e83d33c4aa511e56f5862eb03e367d860d74"
+      },
+      {
+        "source": "stendhal_process_proto/transforms.py",
+        "file": "013-014/transforms.py",
+        "bytes": 4278,
+        "sha256": "ca8293e403bc192516148d4d22f1c48a61e3d965353074e5ba0b17dcfc423ac9"
+      },
+      {
+        "source": "stendhal_process_proto/transform_results.json",
+        "file": "013-014/transform_results.json",
+        "bytes": 1393,
+        "sha256": "76d412d4a57204d6ce82e60171d3ead17d3e696b93cbd51652c72989121296a9"
+      },
+      {
+        "source": "stendhal_process_proto/README.md",
+        "file": "013-014/README.md",
+        "bytes": 5442,
+        "sha256": "b42567426aee3b45ad6a6589c26ec5dee62684969256d9aae5cfc6d0c36e01ef",
+        "prefix": true
+      },
+      {
+        "source": "stendhal_process_proto/repaired_transform_results.json",
+        "file": "013-014/repaired_transform_results.json",
+        "bytes": 779,
+        "sha256": "2d307686404ab36a4853bed78da4a23ca7fe037fc5b40f07592b7ae99508445f"
+      },
+      {
+        "source": "stendhal_process_proto/make_cases.py",
+        "file": "013-014/make_cases.py.txt",
+        "bytes": 10229,
+        "sha256": "031e407fded4ebc9ee85f8e3c12cb3f81736969ad613a1e1fd32c125d5968b6c"
+      },
+      {
+        "source": "stendhal_process_proto/prototype.py",
+        "file": "013-014/prototype.py",
+        "bytes": 9092,
+        "sha256": "e4633368caa6366af2f4592ef973d18c057cefa5f13db2d0189a29499e5c2779"
+      }
+    ]
+  },
+  {
+    "archive": "STENDHAL_P0_2_consequence_lab.zip",
+    "sha256": "80c74945400cd689d11397d59ae98ce7b5d199932205dbde3a3daa870fe48af1",
+    "members": [
+      {
+        "source": "stendhal_process_proto/cases.json",
+        "file": "013-014/cases.json",
+        "bytes": 18084,
+        "sha256": "13f59f77928e412b795678dc79e327eedb4f460f0efa476f529b4b8c9ba8606b"
+      },
+      {
+        "source": "stendhal_process_proto/test_prototype.py",
+        "file": "013-014/test_prototype.py",
+        "bytes": 4277,
+        "sha256": "1935ff28fa1b9d4e2a0058317f5e2d6197bef15624f65ec7b20e89d7ec19eb46"
+      },
+      {
+        "source": "stendhal_process_proto/consequence_lab/results.json",
+        "file": "013-014/consequence_lab/results.json",
+        "bytes": 8111,
+        "sha256": "a46f3975a4be8e54c0c9edb9eb289a9551646991be076a4b1ac23e433a946b6a"
+      },
+      {
+        "source": "stendhal_process_proto/consequence_lab/test_consequence_lab.py",
+        "file": "013-014/consequence_lab/test_consequence_lab.py",
+        "bytes": 1674,
+        "sha256": "e3217c838e8401538a5c720d7cc28c834a515c476d16c61f25ae1613d8b9294e"
+      },
+      {
+        "source": "stendhal_process_proto/consequence_lab/consequence_lab.py",
+        "file": "013-014/consequence_lab/consequence_lab.py",
+        "bytes": 5919,
+        "sha256": "d03689b0d25262665687ba81365173012cd3e8e5dfae7c9c79536b27c41a83de"
+      },
+      {
+        "source": "stendhal_process_proto/results.json",
+        "file": "013-014/results.json",
+        "bytes": 54479,
+        "sha256": "42dbe8f7a19897cd02aa3b018ab1e83d33c4aa511e56f5862eb03e367d860d74"
+      },
+      {
+        "source": "stendhal_process_proto/transforms.py",
+        "file": "013-014/transforms.py",
+        "bytes": 4278,
+        "sha256": "ca8293e403bc192516148d4d22f1c48a61e3d965353074e5ba0b17dcfc423ac9"
+      },
+      {
+        "source": "stendhal_process_proto/transform_results.json",
+        "file": "013-014/transform_results.json",
+        "bytes": 1393,
+        "sha256": "76d412d4a57204d6ce82e60171d3ead17d3e696b93cbd51652c72989121296a9"
+      },
+      {
+        "source": "stendhal_process_proto/README.md",
+        "file": "013-014/README.md",
+        "bytes": 7171,
+        "sha256": "e6aab0758c03fc786728c24382868e1e4a5eca3320c70b02bf7fa07403678481"
+      },
+      {
+        "source": "stendhal_process_proto/repaired_transform_results.json",
+        "file": "013-014/repaired_transform_results.json",
+        "bytes": 779,
+        "sha256": "2d307686404ab36a4853bed78da4a23ca7fe037fc5b40f07592b7ae99508445f"
+      },
+      {
+        "source": "stendhal_process_proto/make_cases.py",
+        "file": "013-014/make_cases.py.txt",
+        "bytes": 10229,
+        "sha256": "031e407fded4ebc9ee85f8e3c12cb3f81736969ad613a1e1fd32c125d5968b6c"
+      },
+      {
+        "source": "stendhal_process_proto/prototype.py",
+        "file": "013-014/prototype.py",
+        "bytes": 9092,
+        "sha256": "e4633368caa6366af2f4592ef973d18c057cefa5f13db2d0189a29499e5c2779"
+      }
+    ]
+  },
+  {
+    "archive": "STENDHAL_EXP015_decision_harness_P03.zip",
+    "sha256": "df19010400570a731ad16f56546b4dbabf2f6f2c63dac61714fbbba4c4b453d0",
+    "members": [
+      {
+        "source": "README.md",
+        "file": "015/README.md",
+        "bytes": 2945,
+        "sha256": "b041319850928fb2f84de15b2d29d13942c66339f65fdebcb5072881097d46b2"
+      },
+      {
+        "source": "decision_tree.json",
+        "file": "015/decision_tree.json",
+        "bytes": 3246,
+        "sha256": "afa71434f686a9b4b0c1f6e4889a18dc0b298c75da2085b29a5da231e6e67d99"
+      },
+      {
+        "source": "studio.py",
+        "file": "015/studio.py",
+        "bytes": 7537,
+        "sha256": "f6a60e42d465e24f18517a6a1714cfc52d167a38c7da3543ab0470bd1be701e1"
+      },
+      {
+        "source": "scenarios.json",
+        "file": "015/scenarios.json",
+        "bytes": 2880,
+        "sha256": "4d50042ec03ed112fef164c6be30e62200b4248f3922632bb9144788dffd523f"
+      },
+      {
+        "source": "test_studio.py",
+        "file": "015/test_studio.py",
+        "bytes": 4651,
+        "sha256": "e4e9a53ed2bf506c5b424e31f5973f806843bbdbbd5fb421750bfd4e50cb3968"
+      },
+      {
+        "source": "results.json",
+        "file": "015/results.json",
+        "bytes": 12945,
+        "sha256": "0b5dabdd324f10a7e33cd910d568fd4c0bdaca385f4c5f8b717f8a6eb30567a1"
+      },
+      {
+        "source": "test_output.txt",
+        "file": "015/test_output.txt",
+        "bytes": 2487,
+        "sha256": "2930696912946b450a3bf59deaee3e8affb70e7b48196a95c3b0d4fa8108978c"
+      }
+    ]
+  },
+  {
+    "archive": "STENDHAL_EXP016_P1_LivePilot_2026-10-12.zip",
+    "sha256": "f21fb17d1151771fafc597ada2f7c238b9888718da9aa58a8265e653662c6774",
+    "members": [
+      {
+        "source": "STENDHAL_EXP016_P1/README.md",
+        "file": "016/README.md",
+        "bytes": 6344,
+        "sha256": "65383414f88bfc6707ca7eb49aee5a393db56f1a5e48453be6f5535e663eee3b"
+      },
+      {
+        "source": "STENDHAL_EXP016_P1/arms/B0_one_shot/J.md",
+        "file": "016/arms/B0_one_shot/J.md",
+        "bytes": 2787,
+        "sha256": "712fea56b9402526e97000da3925240b0aab541e768914fbf3c7d552ac984b78"
+      },
+      {
+        "source": "STENDHAL_EXP016_P1/arms/B0_one_shot/N.md",
+        "file": "016/arms/B0_one_shot/N.md",
+        "bytes": 2599,
+        "sha256": "d59b37d8b03e15b300cd001884c21177d4a4bcaf1bc01eed1881653a0cc702f5"
+      },
+      {
+        "source": "STENDHAL_EXP016_P1/arms/B0_one_shot/S.md",
+        "file": "016/arms/B0_one_shot/S.md",
+        "bytes": 764,
+        "sha256": "7f49ed6dc8b3f76e9ccf7d54c852481083a1f686936e4a84863f5f1d4fa52826"
+      },
+      {
+        "source": "STENDHAL_EXP016_P1/arms/B1_generic_polish/J.md",
+        "file": "016/arms/B1_generic_polish/J.md",
+        "bytes": 2415,
+        "sha256": "058a376b581fa3167c71e3a22c961d2c4f63c1054cf4583b61aa9b2a93d5cfa6"
+      },
+      {
+        "source": "STENDHAL_EXP016_P1/arms/B1_generic_polish/N.md",
+        "file": "016/arms/B1_generic_polish/N.md",
+        "bytes": 2161,
+        "sha256": "25a4ac9603ef77c32417ae031f87d4e45d358d6ec21cd3691a99593d7cf02ac3"
+      },
+      {
+        "source": "STENDHAL_EXP016_P1/arms/B1_generic_polish/S.md",
+        "file": "016/arms/B1_generic_polish/S.md",
+        "bytes": 746,
+        "sha256": "26d265d4cc4ef092545d8b53bd5ea8c6a99f2bdbda1f8151447d97127c3d7205"
+      },
+      {
+        "source": "STENDHAL_EXP016_P1/arms/B2_perceptual/J.md",
+        "file": "016/arms/B2_perceptual/J.md",
+        "bytes": 2515,
+        "sha256": "e43ea2faa77830393cc5cc7364c58dfd1af5f5d09d28271f6e2e9535eeb0215d"
+      },
+      {
+        "source": "STENDHAL_EXP016_P1/arms/B2_perceptual/N.md",
+        "file": "016/arms/B2_perceptual/N.md",
+        "bytes": 2918,
+        "sha256": "36f746e953f5c429746d0ff14c9ef2bf028071699d58fbeeeab5ced99c3acbd3"
+      },
+      {
+        "source": "STENDHAL_EXP016_P1/arms/B2_perceptual/S.md",
+        "file": "016/arms/B2_perceptual/S.md",
+        "bytes": 761,
+        "sha256": "6628f0713cdba1328781dc47623460cdbd4d5ba27362c99878410e20be102b13"
+      },
+      {
+        "source": "STENDHAL_EXP016_P1/briefs/contracts.json",
+        "file": "016/briefs/contracts.json",
+        "bytes": 2692,
+        "sha256": "469dd7a483ac9d3379fe14b6e12b75564eb1ea9b3f06542849f03f9202074e15"
+      },
+      {
+        "source": "STENDHAL_EXP016_P1/code/audit.py",
+        "file": "016/code/audit.py",
+        "bytes": 7905,
+        "sha256": "d6f9924e7b0e79f8d36d20c79b2b575dd5091b78677f577cf7eb550d2c23ee57"
+      },
+      {
+        "source": "STENDHAL_EXP016_P1/perception/B2_perceptual_returns.json",
+        "file": "016/perception/B2_perceptual_returns.json",
+        "bytes": 6876,
+        "sha256": "b0446c00a1c036b83b9a35b675f1d0350392eb061d7d060b13cbdb5f3800931b"
+      },
+      {
+        "source": "STENDHAL_EXP016_P1/results/descriptive_results.json",
+        "file": "016/results/descriptive_results.json",
+        "bytes": 62521,
+        "sha256": "9ef00ec432e3b9fd7ed98d8dca19e877c2323ec0edcda8432e44dcc8bd84e16e"
+      },
+      {
+        "source": "STENDHAL_EXP016_P1/results/interpretive_review.md",
+        "file": "016/results/interpretive_review.md",
+        "bytes": 5522,
+        "sha256": "5ea01e804c3ce147c2b275acdaf5092d899a7a54393dd2a416fdd96253f872a3"
+      },
+      {
+        "source": "STENDHAL_EXP016_P1/results/test_run.txt",
+        "file": "016/results/test_run.txt",
+        "bytes": 1771,
+        "sha256": "6d7832f79658635098735870c5bbe9737bcf7453155b385641bd52e599b877fa"
+      }
+    ]
+  },
+  {
+    "archive": "STENDHAL_EXP018_TR01_microrehearsal.zip",
+    "sha256": "ef5eff2e1c1dd8450fdebce7965744d7d1c9308a261100339ea6c286450d46b9",
+    "members": [
+      {
+        "source": "trials.json",
+        "file": "018/trials.json",
+        "bytes": 7398,
+        "sha256": "2566a63d0df0568eb2aeedda60e5e8dd0cabbc2ea2719579dea4b90cde9b205a"
+      },
+      {
+        "source": "audit.py",
+        "file": "018/audit.py",
+        "bytes": 2691,
+        "sha256": "87f00d09cc0ca5299971aecc2b717fb2997af9b979b4f4455262fe2f895d6e5e"
+      },
+      {
+        "source": "test_stdout.txt",
+        "file": "018/test_stdout.txt",
+        "bytes": 1149,
+        "sha256": "a6a32ddcff7a2eb883ed7ab44cb3af3c2e0d5b0b23ed0c6c9ce4f0430c50fae1"
+      },
+      {
+        "source": "README.md",
+        "file": "018/README.md",
+        "bytes": 7420,
+        "sha256": "643a706f6c7cc9249400e61e0e6bb5efc3764a4577931515b9bab32a6dfaff0b"
+      }
+    ]
+  }
+]

@@ -1,0 +1,501 @@
+[
+  {
+    "scenario": "hard_sf_expressionist_perception",
+    "workflow": "constraints_first",
+    "version": "M04-P0.3",
+    "question_trace": [
+      {
+        "node": "constrain",
+        "state": "answered",
+        "choice": "yes"
+      },
+      {
+        "node": "scope",
+        "state": "answered",
+        "choice": "layered"
+      },
+      {
+        "node": "world_rules",
+        "state": "answered",
+        "choice": "strict"
+      },
+      {
+        "node": "stylistic_colouring",
+        "state": "answered",
+        "choice": "yes"
+      },
+      {
+        "node": "expressive_layer",
+        "state": "answered",
+        "choice": "multiple"
+      },
+      {
+        "node": "claim_status",
+        "state": "answered",
+        "choice": "character_perception"
+      },
+      {
+        "node": "operator",
+        "state": "answered",
+        "choice": "INVERT"
+      },
+      {
+        "node": "realization",
+        "state": "answered",
+        "choice": "raw"
+      },
+      {
+        "node": "response",
+        "state": "answered",
+        "choice": "reframe_intention"
+      }
+    ],
+    "layered_world_model": {
+      "world.physics": "strict",
+      "world.engineering": "high_realism",
+      "emotion.expression": "metaphorical",
+      "character.Jax.voice": "absurd_deadpan"
+    },
+    "intention_before": "Preserve physics; let an overwhelmed musician perceive an impossible piano motion",
+    "source": "Her hands raced over the keys. The piano trembled beneath them.",
+    "operation": "INVERT",
+    "output": "Her hands trembled beneath them. The piano raced over the keys.",
+    "material_diff": [
+      {
+        "operation": "insert",
+        "removed": "",
+        "introduced": "trembled beneath them. The piano"
+      },
+      {
+        "operation": "delete",
+        "removed": "The piano trembled beneath them.",
+        "introduced": ""
+      }
+    ],
+    "perceptual_return": [
+      {
+        "type": "world_contract_not_automatically_breached",
+        "span": "piano raced over the keys",
+        "claim_status": "character_perception",
+        "status": "interpretive possibility; independently unverified"
+      },
+      {
+        "type": "stylistic_intention",
+        "layer": "multiple",
+        "status": "declared external decision, not a detected property"
+      },
+      {
+        "type": "character_voice_permission",
+        "status": "scoped, not global reality"
+      }
+    ],
+    "response": "reframe_intention",
+    "intention_after": "Use the impossible motion to embody distress, without asserting new machine physics",
+    "choices_available": [
+      "preserve",
+      "reframe_intention",
+      "prepare_context",
+      "branch",
+      "stop"
+    ],
+    "aesthetic_verdict": null,
+    "limitation": "All decisions and interpretive premises supplied in source fixtures."
+  },
+  {
+    "scenario": "strict_reportage_collision",
+    "workflow": "constraints_first",
+    "version": "M04-P0.3",
+    "question_trace": [
+      {
+        "node": "constrain",
+        "state": "answered",
+        "choice": "yes"
+      },
+      {
+        "node": "scope",
+        "state": "answered",
+        "choice": "global"
+      },
+      {
+        "node": "world_rules",
+        "state": "answered",
+        "choice": "strict"
+      },
+      {
+        "node": "stylistic_colouring",
+        "state": "answered",
+        "choice": "no"
+      },
+      {
+        "node": "expressive_layer",
+        "state": "skipped",
+        "why": {
+          "stylistic_colouring": [
+            "yes"
+          ]
+        }
+      },
+      {
+        "node": "claim_status",
+        "state": "answered",
+        "choice": "literal"
+      },
+      {
+        "node": "operator",
+        "state": "answered",
+        "choice": "INVERT"
+      },
+      {
+        "node": "realization",
+        "state": "answered",
+        "choice": "raw"
+      },
+      {
+        "node": "response",
+        "state": "answered",
+        "choice": "branch"
+      }
+    ],
+    "layered_world_model": {
+      "world.physics": "strict",
+      "voice.register": "factual"
+    },
+    "intention_before": "State ordinary instrument geometry without inventing an event",
+    "source": "Her hands raced over the keys. The piano trembled beneath them.",
+    "operation": "INVERT",
+    "output": "Her hands trembled beneath them. The piano raced over the keys.",
+    "material_diff": [
+      {
+        "operation": "insert",
+        "removed": "",
+        "introduced": "trembled beneath them. The piano"
+      },
+      {
+        "operation": "delete",
+        "removed": "The piano trembled beneath them.",
+        "introduced": ""
+      }
+    ],
+    "perceptual_return": [
+      {
+        "type": "world_contract_collision",
+        "span": "piano raced over the keys",
+        "scope": "literal physical event",
+        "status": "conditional_on_annotated_world_rules"
+      }
+    ],
+    "response": "branch",
+    "intention_after": "State ordinary instrument geometry without inventing an event",
+    "choices_available": [
+      "preserve",
+      "reframe_intention",
+      "prepare_context",
+      "branch",
+      "stop"
+    ],
+    "aesthetic_verdict": null,
+    "limitation": "All decisions and interpretive premises supplied in source fixtures."
+  },
+  {
+    "scenario": "absurd_world_literal",
+    "workflow": "voice_first",
+    "version": "M04-P0.3",
+    "question_trace": [
+      {
+        "node": "stylistic_colouring",
+        "state": "answered",
+        "choice": "yes"
+      },
+      {
+        "node": "expressive_layer",
+        "state": "answered",
+        "choice": "world"
+      },
+      {
+        "node": "constrain",
+        "state": "answered",
+        "choice": "yes"
+      },
+      {
+        "node": "scope",
+        "state": "answered",
+        "choice": "scene"
+      },
+      {
+        "node": "world_rules",
+        "state": "answered",
+        "choice": "permissive"
+      },
+      {
+        "node": "claim_status",
+        "state": "answered",
+        "choice": "literal"
+      },
+      {
+        "node": "operator",
+        "state": "answered",
+        "choice": "INVERT"
+      },
+      {
+        "node": "realization",
+        "state": "answered",
+        "choice": "raw"
+      },
+      {
+        "node": "response",
+        "state": "answered",
+        "choice": "preserve"
+      }
+    ],
+    "layered_world_model": {
+      "world.physics": "permissive",
+      "character.Jax.voice": "absurd_deadpan"
+    },
+    "intention_before": "Let objects behave autonomously and let comedy remain deadpan",
+    "source": "Her hands raced over the keys. The piano trembled beneath them.",
+    "operation": "INVERT",
+    "output": "Her hands trembled beneath them. The piano raced over the keys.",
+    "material_diff": [
+      {
+        "operation": "insert",
+        "removed": "",
+        "introduced": "trembled beneath them. The piano"
+      },
+      {
+        "operation": "delete",
+        "removed": "The piano trembled beneath them.",
+        "introduced": ""
+      }
+    ],
+    "perceptual_return": [
+      {
+        "type": "world_contract_not_automatically_breached",
+        "span": "piano raced over the keys",
+        "claim_status": "literal",
+        "status": "interpretive possibility; independently unverified"
+      },
+      {
+        "type": "stylistic_intention",
+        "layer": "world",
+        "status": "declared external decision, not a detected property"
+      },
+      {
+        "type": "character_voice_permission",
+        "status": "scoped, not global reality"
+      }
+    ],
+    "response": "preserve",
+    "intention_after": "Let objects behave autonomously and let comedy remain deadpan",
+    "choices_available": [
+      "preserve",
+      "reframe_intention",
+      "prepare_context",
+      "branch",
+      "stop"
+    ],
+    "aesthetic_verdict": null,
+    "limitation": "All decisions and interpretive premises supplied in source fixtures."
+  },
+  {
+    "scenario": "serious_rupture_unprepared",
+    "workflow": "voice_first",
+    "version": "M04-P0.3",
+    "question_trace": [
+      {
+        "node": "stylistic_colouring",
+        "state": "answered",
+        "choice": "yes"
+      },
+      {
+        "node": "expressive_layer",
+        "state": "answered",
+        "choice": "voice"
+      },
+      {
+        "node": "constrain",
+        "state": "answered",
+        "choice": "yes"
+      },
+      {
+        "node": "scope",
+        "state": "answered",
+        "choice": "global"
+      },
+      {
+        "node": "world_rules",
+        "state": "answered",
+        "choice": "strict"
+      },
+      {
+        "node": "claim_status",
+        "state": "answered",
+        "choice": "unresolved"
+      },
+      {
+        "node": "operator",
+        "state": "answered",
+        "choice": "INVERT"
+      },
+      {
+        "node": "realization",
+        "state": "answered",
+        "choice": "raw"
+      },
+      {
+        "node": "response",
+        "state": "answered",
+        "choice": "prepare_context"
+      }
+    ],
+    "layered_world_model": {
+      "world.physics": "strict",
+      "narrator.register": "austere",
+      "scene.prior_absurdism": "none"
+    },
+    "intention_before": "Test a sudden tonal rupture without compulsory foreshadowing",
+    "source": "Her hands raced over the keys. The piano trembled beneath them.",
+    "operation": "INVERT",
+    "output": "Her hands trembled beneath them. The piano raced over the keys.",
+    "material_diff": [
+      {
+        "operation": "insert",
+        "removed": "",
+        "introduced": "trembled beneath them. The piano"
+      },
+      {
+        "operation": "delete",
+        "removed": "The piano trembled beneath them.",
+        "introduced": ""
+      }
+    ],
+    "perceptual_return": [
+      {
+        "type": "world_contract_not_automatically_breached",
+        "span": "piano raced over the keys",
+        "claim_status": "unresolved",
+        "status": "interpretive possibility; independently unverified"
+      },
+      {
+        "type": "stylistic_intention",
+        "layer": "voice",
+        "status": "declared external decision, not a detected property"
+      }
+    ],
+    "response": "prepare_context",
+    "intention_after": "Test a sudden tonal rupture without compulsory foreshadowing",
+    "choices_available": [
+      "preserve",
+      "reframe_intention",
+      "prepare_context",
+      "branch",
+      "stop"
+    ],
+    "aesthetic_verdict": null,
+    "limitation": "All decisions and interpretive premises supplied in source fixtures."
+  },
+  {
+    "scenario": "no_constraint_explore",
+    "workflow": "constraints_first",
+    "version": "M04-P0.3",
+    "question_trace": [
+      {
+        "node": "constrain",
+        "state": "answered",
+        "choice": "no"
+      },
+      {
+        "node": "scope",
+        "state": "skipped",
+        "why": {
+          "constrain": [
+            "yes"
+          ]
+        }
+      },
+      {
+        "node": "world_rules",
+        "state": "skipped",
+        "why": {
+          "constrain": [
+            "yes"
+          ]
+        }
+      },
+      {
+        "node": "stylistic_colouring",
+        "state": "answered",
+        "choice": "defer"
+      },
+      {
+        "node": "expressive_layer",
+        "state": "skipped",
+        "why": {
+          "stylistic_colouring": [
+            "yes"
+          ]
+        }
+      },
+      {
+        "node": "claim_status",
+        "state": "answered",
+        "choice": "unresolved"
+      },
+      {
+        "node": "operator",
+        "state": "answered",
+        "choice": "TRANSFER"
+      },
+      {
+        "node": "realization",
+        "state": "skipped",
+        "why": {
+          "operator": [
+            "INVERT"
+          ]
+        }
+      },
+      {
+        "node": "response",
+        "state": "answered",
+        "choice": "branch"
+      }
+    ],
+    "layered_world_model": {
+      "world.physics": "undetermined"
+    },
+    "intention_before": "Make one local variation without committing to final tone",
+    "source": "Her hands raced over the keys. The piano trembled beneath them.",
+    "operation": "TRANSFER",
+    "output": "Her hands raced cold across the keys. The piano beating faster beneath them.",
+    "material_diff": [
+      {
+        "operation": "replace",
+        "removed": "over",
+        "introduced": "cold across"
+      },
+      {
+        "operation": "replace",
+        "removed": "trembled",
+        "introduced": "beating faster"
+      }
+    ],
+    "perceptual_return": [
+      {
+        "type": "candidate_noticed",
+        "span": "Her hands raced cold",
+        "kind": "transferred_temperature"
+      }
+    ],
+    "response": "branch",
+    "intention_after": "Make one local variation without committing to final tone",
+    "choices_available": [
+      "preserve",
+      "reframe_intention",
+      "prepare_context",
+      "branch",
+      "stop"
+    ],
+    "aesthetic_verdict": null,
+    "limitation": "All decisions and interpretive premises supplied in source fixtures."
+  }
+]

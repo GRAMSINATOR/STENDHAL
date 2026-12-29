@@ -1,0 +1,3 @@
+After the last swimmer had left, Ivo checked the changing rooms and walked along the edge of the municipal pool. A blue wristband floated beside the shallow-end gutter. He would retrieve it after switching off the lights; the long net was kept in the plant room, which he preferred not to leave unlocked while anyone remained in the building.
+
+The last door shut. The ventilation clicked, then resumed its steady hum. Ivo fetched the net. The wristband had scarcely moved, though everything else on the water had drifted towards the filters. Beyond the windows, the evening had turned dark enough to erase the glass. For a moment the empty pool felt strangely expectant. He lifted the wristband clear of the water and turned off the final light.

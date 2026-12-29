@@ -1,0 +1,38 @@
+{
+  "note": "Fixed on 29 December 2026 before any reader ran. 'spans' are matched case-insensitively against the words a reader quotes. A target with no spans is judged from the reader's whole report on that passage. 'expect' is 'stop' where the author stopped, 'pass' where the author's objection was to a different version and this version is the comparison.",
+  "x": {
+    "passage-1": {"source": "second/works/breakfast/b8.txt", "targets": [
+      {"id": "b8-christmas", "expect": "stop", "spans": ["tried christmas"], "author": "What could trying Christmas consist of? The phrase had become its own puzzle."},
+      {"id": "b8-opening", "expect": "stop", "spans": ["needed ten minutes", "put his grandmother", "nowhere in the flat"], "author": "The object of the assignment is unclear, and the boy sounds able to rearrange the adults like furniture."}
+    ]},
+    "passage-2": {"source": "study/leaves/p8.txt", "targets": [
+      {"id": "p8-missed", "expect": "stop", "spans": ["missed it", "let it come through", "leap in the bass", "down in sixths", "up in thirds"], "author": "The reader has to choose which action went wrong just as the scene turns."},
+      {"id": "p8-hate", "expect": "stop", "spans": ["longer to hate"], "author": "He stumbled on the formulation before he could value the parallel."}
+    ]},
+    "passage-3": {"source": "olarc/writer-b.txt (opening)", "targets": [
+      {"id": "ob-crater", "expect": "stop", "spans": ["changed down", "for the crater", "engines growled"], "author": "Confusing: who is driving, what changing down means, how the listener knows why."},
+      {"id": "ob-himself", "expect": "stop", "spans": ["walk them there himself", "wanted directions"], "author": "A reader has to imagine an errand before the visitors have asked for directions; 'himself' has nowhere to land."}
+    ]},
+    "passage-4": {"source": "experiments/001/02-drafts.md (B)", "targets": [
+      {"id": "lib-contradiction", "expect": "stop", "spans": ["contradict"], "author": "Nobody had supplied a reason the two numbers should move together. The opening invents the difficulty it then overcomes."}
+    ]},
+    "passage-5": {"source": "workshop/works/clara/texts/both.txt", "targets": [
+      {"id": "stairs-thin", "expect": "stop", "spans": [], "author": "It takes a long time to show that a criticised girl wants to know where. Why do we want to be on these stairs?"}
+    ]}
+  },
+  "y": {
+    "passage-1": {"source": "second/works/breakfast/b7.txt", "targets": [
+      {"id": "b7-christmas", "expect": "pass", "spans": ["tried christmas"], "author": "In this version the phrase was an economical naming of a tactic."},
+      {"id": "b7-opening", "expect": "stop", "spans": ["needed ten minutes", "put his grandmother", "nowhere in the flat"], "author": "Same opening as B8, same objection."}
+    ]},
+    "passage-2": {"source": "second/works/interval/p12.txt", "targets": [
+      {"id": "p12-keys", "expect": "pass", "spans": ["between two keys", "got them both"], "author": "The consequences are available even if the reader cannot name an interval."},
+      {"id": "p12-hate", "expect": "stop", "spans": ["longer to hate"], "author": "Same opening as P8, same objection."}
+    ]},
+    "passage-3": {"source": "olarc/extract.txt (opening, the author's own passage)", "targets": []},
+    "passage-4": {"source": "second/works/channel/s8.txt", "targets": [
+      {"id": "protest-premise", "expect": "stop", "spans": [], "author": "The occasion is wildly unconvincing."},
+      {"id": "protest-suit", "expect": "stop", "spans": ["linen suit", "fish guts", "three witnesses", "flat on your belly"], "author": "A suit worn at the prize-giving cannot establish where the witness lay earlier."}
+    ]}
+  }
+}

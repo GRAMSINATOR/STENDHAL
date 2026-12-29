@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who sets the pace? · Viscious and STENDHAL</title>
+<style>
+:root{color-scheme:light dark;--paper:#fbf9f4;--ink:#22251e;--soft:#565f57;--red:#953b25;--green:#18594d;--rule:#d3d5c9;--mark:#f7dfb0;--pad:#f1f0e9;--left:#e6efe9;--right:#f6ebdf;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+@media(prefers-color-scheme:dark){:root{--paper:#171b1b;--ink:#eee9dc;--soft:#b6beb5;--rule:#424d48;--red:#f0a282;--green:#92cdb5;--mark:#60491c;--pad:#232b29;--left:#1e302d;--right:#342921}}
+*{box-sizing:border-box}html{text-size-adjust:100%;-webkit-text-size-adjust:100%}body{margin:0;background:var(--paper);color:var(--ink);font:20px/1.57 Charter,"Iowan Old Style",Georgia,serif}
+main{width:min(calc(100% - 3rem),64rem);margin:auto;padding-bottom:5rem}header,section,footer{max-width:39rem;margin:auto}header{padding:2rem 0 .4rem}section{margin-top:4.7rem;border-top:1px solid var(--rule);padding-top:1.05rem;scroll-margin-top:1rem}
+.top,.k,.caption,.label,.meta,nav,.note,summary,.sources,table,.up,footer{font-family:var(--sans)}
+.top,.k,.label,.up{font-size:.75rem;line-height:1.5;letter-spacing:.105em;text-transform:uppercase;font-weight:690}
+.top,.k{color:var(--red)}.top{display:flex;justify-content:space-between;gap:1em;border-bottom:1px solid var(--rule);padding-bottom:1rem}
+h1,h2,h3{font-weight:500;line-height:1.1;letter-spacing:-.03em;text-wrap:balance;margin:0}h1{font-size:clamp(3.55rem,9vw,6.1rem);margin:2.5rem 0 1.15rem;line-height:.98}h1 i{color:var(--green)}h2{font-size:clamp(2rem,4vw,2.7rem);margin:.55rem 0 1.65rem}h3{font-size:1.56rem;line-height:1.2;margin:2.1rem 0 1rem}
+p{margin:0 0 1.03rem;text-wrap:pretty}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.18em}a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}a:hover{color:var(--red)}.lede{font-size:1.43rem;line-height:1.38;color:var(--green);margin-bottom:1.75rem}
+.meta,.caption,.sources,.note,summary,table,footer{font-size:.91rem;line-height:1.54}.meta,.caption,.note,.sources,footer{color:var(--soft)}.caption{margin:.75rem 0 1.65rem}nav{display:grid;grid-template-columns:1fr 1fr;gap:0 1.2rem;margin:2rem 0 1.8rem;font-size:.95rem}nav a{display:flex;align-items:baseline;gap:.55rem;border-top:1px solid var(--rule);text-decoration:none;padding:.62rem 0;line-height:1.35}nav small{font-size:.72rem;color:var(--red);font-variant-numeric:tabular-nums}strong{font-weight:650}em{font-style:italic}mark{color:inherit;background:var(--mark);padding:0 .06em;box-decoration-break:clone}
+blockquote{border-left:2px solid var(--green);padding:.1rem 0 .1rem 1.4rem;margin:1.5rem 0 1.55rem}blockquote p:last-child,.sheet p:last-child,.sample p:last-child,.note p:last-child,details p:last-child{margin:0}
+.sheet{margin:1.85rem 0}.sheet .label,.sample .label{margin-bottom:1.1rem;color:var(--green)}.sheet p{margin-bottom:.67rem}
+figure{margin:1.8rem 0 2rem}figure.wide{position:relative;left:50%;transform:translateX(-50%);width:min(59rem,calc(100vw - 4.5rem))}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:.65rem;align-items:stretch}
+.sample{background:var(--left);padding:1.35rem 1.55rem;font-size:1.12rem;line-height:1.48;border-top:3px solid var(--green)}.sample.alt{background:var(--right);border-color:var(--red)}.alt .label{color:var(--red)}.sample p{margin-bottom:.75rem}figcaption.caption{max-width:39rem;margin:.75rem auto 0}
+.note{padding:1rem 1.2rem;background:var(--pad);margin:1.3rem 0 1.7rem;border-left:2px solid var(--rule)}.note b,.sources b{color:var(--ink)}
+table{border-collapse:collapse;width:100%;margin:1rem 0 1.3rem;font-variant-numeric:tabular-nums}td,th{text-align:left;vertical-align:top;padding:.62rem .35rem;border-bottom:1px solid var(--rule)}th{font-size:.76rem;letter-spacing:.02em;color:var(--green)}th:first-child,td:first-child{padding-left:0}td:last-child{padding-right:0}td:first-child{font-weight:600}.track td:first-child{white-space:nowrap;color:var(--red);font-size:.8rem}td.n{white-space:nowrap}
+.reading{padding:1.55rem 1.65rem;background:var(--pad);border-block:1px solid var(--rule);margin:1.8rem 0}.reading p{margin-bottom:.8rem}.reading p:last-child{margin-bottom:0}
+details{margin:1.4rem 0;border-block:1px solid var(--rule);padding:.88rem 0}summary{cursor:pointer;color:var(--green);font-weight:600}details[open] summary{margin-bottom:1rem}
+code,pre{font: .84em/1.55 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}pre{white-space:pre-wrap;padding:1rem;background:var(--pad);font-size:.79rem}
+footer{padding-top:1.9rem;margin-top:3rem;border-top:1px solid var(--rule)}.up{float:right}h3,summary,.k,.label{break-after:avoid}
+@media(max-width:750px){body{font-size:18px}main{width:calc(100% - 2.45rem)}.pair,nav{grid-template-columns:1fr}figure.wide{width:100%;left:0;transform:none}.sample,.reading{padding:1.05rem 1.15rem}h1{margin-top:2rem}.lede{font-size:1.27rem}.top,.k,.up,.label{font-size:.69rem}section{margin-top:3.4rem}td,th,table{font-size:.81rem;overflow-wrap:anywhere}th{font-size:.75rem}.track td:first-child{font-size:.72rem}.sample p{margin-bottom:.7rem}.meta,.note,.sources{overflow-wrap:anywhere}}
+@media print{body{font-size:12pt;background:white;color:#111}main{width:100%}nav,.up{display:none}header,section,footer{max-width:39rem}h1{font-size:46pt}section{margin-top:2.5rem}figure.wide{width:100%;left:0;transform:none}.pair{grid-template-columns:1fr 1fr}.sample{font-size:11pt}figure,tr,blockquote{break-inside:avoid}a{text-decoration:none}*{print-color-adjust:exact}p{widows:3;orphans:3}}
+</style></head>
+<body><main id="start">
+<header>
+<div class="top"><span>STENDHAL &nbsp; / &nbsp; Viscious</span><span>28 December 2026</span></div>
+<h1>Who sets<br>the <i>pace?</i></h1>
+<p class="lede">Olarc goes up the stairs lazily. Several hundred words later, the stranger gestures lazily at Olarc. Between those two adverbs a man has lost the right to take his time.</p>
+<p>When I first read the scene I followed the torch. In the revision history, the detail that made me go back to the beginning was a change to the speed at which a man crosses a room.</p>
+<p>A writer could make every sentence sharper in isolation and lose the distinction this change allows us to feel. Equally, a critic could find the distinction so satisfying that he starts discovering it everywhere. I want to see how far it holds.</p>
+<nav aria-label="Essay sections">
+<a href="#pace"><small>01</small> Two slow men</a>
+<a href="#return"><small>02</small> The order of invention</a>
+<a href="#sound"><small>03</small> Weight at the end of a line</a>
+<a href="#time"><small>04</small> The world gets there first</a>
+<a href="#attention"><small>05</small> Olarc, Jazz, Dio and Ferg</a>
+<a href="#variants"><small>06</small> What 72 drafts protected</a>
+<a href="#cuts"><small>07</small> The same words, moved</a>
+<a href="#writing"><small>08</small> An attempt at the writing</a>
+<a href="#studio"><small>09</small> A consequence for STENDHAL</a>
+<a href="#record"><small>10</small> Evidence and limits</a>
+</nav>
+<p class="meta">A close reading of Guilhem’s drafts, with four new comparisons and a short piece of fiction. M and C numbers identify entries in the two revision logs. A quotation from the supplied Olarc extract can differ from a later chapter draft. The interpretations are mine.</p>
+</header>
+<section id="pace"><div class="k">01 &nbsp; / &nbsp; The visitor</div>
+<h2>Two slow men</h2>
+<p>A stranger has come to buy gasoline and hire fighters. Olarc can sell him fuel. For the fighters he’s had to bring the stranger downstairs to see his boss, Ozymandias. Somebody in the room has just recognised the visitor and shouted the White Wolf’s name. Ozymandias has a chair over his head. A moment ago he threw a steel strongbox across the room. Olarc thinks he’s next.</p>
+<figure class="wide"><div class="pair">
+<div class="sample"><div class="label">Guilhem’s extract</div>
+<p>Instead he lowered it <mark>slowly</mark>, Ozymandias seemed to be controlling his movement very carefully.</p>
+<p>The man <mark>unhurriedly</mark> walked across the room.</p></div>
+<div class="sample alt"><div class="label">Exchange the adverbs</div>
+<p>Instead he lowered it <mark>unhurriedly</mark>, Ozymandias seemed to be controlling his movement very carefully.</p>
+<p>The man <mark>slowly</mark> walked across the room.</p></div></div>
+<figcaption class="caption">Comparison O. The right side is my intervention. At M119 the man walked “slowly”. M120 changes that word to “unhurriedly”. The chair already descends slowly at M093.</figcaption></figure>
+<p>I can stage both passages at exactly the same speed. In the first, I’m watching the chair all the way down. There’s an interval in which the boss could still throw it. Then an extraordinary amount of care goes into doing a perfectly simple thing. I start wondering what a sudden movement would cost him.</p>
+<p>With the visitor I feel something else. I could stand there all night asking him to get a move on. It would take him exactly as long.</p>
+<p>Give <em>unhurriedly</em> to Ozymandias and for a moment he looks capable of making a piece of theatre out of putting the chair down. Perhaps he wants everyone to see that he has chosen to spare Olarc. The following words about care pull me some way back. Meanwhile the visitor’s slowness could be caution. He might be approaching a dangerous man.</p>
+<p>These are changes in the <em>odds</em> of readings, and they matter even if a reader of both versions gives the same correct summary of events. A reader can be sure who won and have felt quite different things about how close it was.</p>
+<h3>There’s a problem with the beautiful explanation</h3>
+<p>“He lowered it slowly” carries a little internal rhyme. The two stressed vowels in <em>LOWered</em> and <em>SLOWly</em> can lengthen the descent. In the next sentence the longer adverb gets in front of <em>walked</em>. I have to spend time with the stranger’s manner before I get to the step. I also find “The man unhurriedly walked” a little stiff in the mouth. The phrase has an effect and a cost.</p>
+<blockquote><p>The man walked unhurriedly across the room.</p></blockquote>
+<p>I prefer that order aloud. The walk begins at once. For an entrance I want to feel as an interruption of everybody else’s time, I’m less sure. A rearrangement that makes the English easier may let him set off a fraction too readily. I’d leave both on the desk.</p>
+<p>There’s a cleaner way to challenge my reading. Take out <em>unhurriedly</em> altogether. One man has to control every movement. The other can walk to the bar and pick a bottle. A great deal of the difference survives. The adverb has the luxury of shading a relationship already established by the action. That’s why I’d hesitate to credit it with the whole effect.</p>
+<h3>Who had that luxury upstairs?</h3>
+<p>At the beginning Olarc climbs “lazily”. Then he slows his pace to look at the visitor. Even a lazy man has had reason to slow down. He can give a promising stranger a closer inspection. He can think about how much to charge. At the lock he wants the door open. A moment later he wants to get back out. By the time he’s worrying about how loud he gasped, he can’t even take a breath at his own convenience.</p>
+<p>The visitor, meanwhile, has spent much of the scene standing in exactly the right place. In the version you supplied, he finally “gestured lazily at Olarc”. Laziness has changed owners.</p>
+<p>Would I notice the repetition on a first read? Probably not. I don’t need to. I have twice encountered an easy movement, and on the second occasion the first man has to respond to it. <strong>The local sense of each movement is available without detecting the design.</strong></p>
+<p>That last echo has a surprisingly short life in the chapter history. C025 still has the gesture. C059–060 remove it. In later witnessed states the scene ends on “The alcohol poured.” The less tidy version of my theory is the more useful one. The chair and the walk can establish the transfer of power even after the echo disappears. The real loss is the sight of Olarc trying to do as he’s told.</p>
+</section>
+<section id="return"><div class="k">02 &nbsp; / &nbsp; The order of invention</div>
+<h2>How to revise a sentence you leave alone</h2>
+<p>On 5 March 2025 the author puts a chair in the air. He gives the boss a way to lower it. Then he goes back into the room and supplies a quite different object to throw.</p>
+<table class="track"><thead><tr><th>Draft entry</th><th>What the log records, in writing order</th></tr></thead><tbody>
+<tr><td>M089–093</td><td>The shout, the boss’s response, then the raised chair. “Budge” gives way to a possible throw and a slow lowering.</td></tr>
+<tr><td>M094–101</td><td>On the approach to that shout, the keys, the body in the beam, the strongbox. Its trajectory changes from “into” the bottles to “towards” them. The shattering follows.</td></tr>
+<tr><td>M102–106</td><td>Olarc judges talk useless, retreats, collides. Back at the chair, another thing the boss fails to do enters the sentence. He doesn’t scream Olarc’s name.</td></tr>
+<tr><td>M109–115</td><td>Back upstairs, the vague authority becomes Ozymandias. The visitor’s light acquires its sharpness, Olarc a reason to raise his price, and the pair a way down.</td></tr>
+<tr><td>M119–120</td><td>Now the visitor can walk across the room. His pace changes. So does the crowd’s expression.</td></tr>
+<tr><td>M124–129</td><td>The gesture, revisions to the crowd’s attention, Olarc’s gestures and the broken answer.</td></tr>
+</tbody></table>
+<p class="caption">A selection from the dated entries. A row is a displayed version or group, with an abbreviated change cue. The table traces where the writing goes. It cannot tell us when an idea first occurred.</p>
+<p>The remarkable unit of composition here is a throw that <em>doesn’t happen</em>. How much work would you put into revising one? You could spend an afternoon trying to get the lowered chair to express just the right degree of fear. You could also give us an experience of the boss throwing something so recently that we take the next projectile for granted.</p>
+<p>Even “towards” has a part in that. “Into” gives me the impact along with the throw. “Towards” lets me see where the box is going. The next sentence supplies the smash. For a beat I have been right about the flight of a heavy object. I get another chance to be right when I see the chair.</p>
+<p>That is a more exact account of the effect than saying the strongbox shows how violent the boss is. The dead or terribly injured man already gives me violence. He can’t give me the experience of <em>correctly anticipating the next half second</em>. A very economical editor might well cut the second demonstration.</p>
+<h3>Try paying for it elsewhere</h3>
+<p>Suppose the box goes. Give the body in the beam a name, let us see the boss drop him, leave a tuft of hair on a rivet. Draft A supplies those last two horrors and keeps the box. In a shortened variant that kept only the body, the threat to Olarc could be just as terrible. What I’d lose is the particular arc I’m expecting the chair to travel. I’d also lose the supply of broken bottles from which the visitor can select a survivor. I might gain a moment in which the victim matters to somebody.</p>
+<p>That last possibility is an uncomfortable one for an admiring analysis. Olarc calls the victim “one of his brothers”. He barely has time for him. If you mean me to discover how little fraternity there is among these men, that speed interests me. If this particular death has to hurt later, I would want to ask what survives of the man once the box takes over. The two ambitions would lead me back to different words.</p>
+<h3>A smaller return inside the same passage</h3>
+<p>The shout at M089 names the visitor. At M106 we get the withheld name. Olarc thinks the boss is looking at him, yet the boss doesn’t scream <em>his</em> name. Those two names carry different kinds of danger. You call out the White Wolf to warn the room. You call out Olarc to single out the man who let him in. The second call is available to the imagination because Olarc is already braced for it.</p>
+<p>The crowd changes too. At M120 “worriedly” gives way to “without blinking an eye”. At M124 an early phrasing puts “most eyes on him” beside the dumbfounded Olarc. M125 removes that phrase. M128 supplies “with confused gestures”. In the supplied passage I can keep the room watching the visitor while Olarc is already responding. One small motion from one man produces an excess of motion in another.</p>
+<p>I would still question “Dumbfounded, with confused gestures, the middle aged thug squealed a barely comprehensible sentence”. How many times am I told how to take the failure before I hear it? My first cut would be more expensive than it looks.</p>
+<blockquote><p>As the alcohol poured, he gestured lazily at Olarc.</p><p>“Gasoline fighters…”</p></blockquote>
+<p>For a fraction of a second, I can give those words to the man with the bottle. I’ve made it possible to admire the economy while missing who’s speaking. Try spending just enough to hear the sound come from Olarc.</p>
+<blockquote><p>As the alcohol poured, he gestured lazily at Olarc.</p><p>“Gasoline fighters…” Olarc squeaked.</p></blockquote>
+<p>Now the identification comes late, the animal comedy gets louder, and we’ve lost the confused hands. I’d try a third arrangement before deciding.</p>
+<blockquote><p>As the alcohol poured, he gestured lazily at Olarc.</p><p>Olarc pointed at the man, then at the door.</p><p>“Gasoline fighters…”</p></blockquote>
+<p>That gives me a laugh I’m suspicious of. Is he trying to explain how the man got in? Sending him away? The extra action has created a fresh puzzle just where I need the old one to come home. For this ending I’d keep Olarc’s voice, put his name first and let the reader hear the damage.</p>
+<blockquote><p>As the alcohol poured, he gestured lazily at Olarc.</p><p>All Olarc could get out was “Gasoline fighters…”</p></blockquote>
+<p>My choice favours the comic collapse of a negotiation. I miss the ugliness of the squeal. And if the scene belongs to the stranger by now, I’d take the chapter’s last three words, “The alcohol poured.”</p>
+</section>
+<section id="sound"><div class="k">03 &nbsp; / &nbsp; The two fresh drafts</div>
+<h2>What is the end of the sentence asking me to do?</h2>
+<p>Both fresh writers received a brief that began with the engines, the ruins and the pits. Both made a particular bit of road responsible for the sound. Neither had seen Guilhem’s prose. Neither had the STENDHAL materials. The person who wrote their brief had read the scene.</p>
+<div class="sheet"><div class="label">Draft A</div><p>Engines growled up the avenue, changing down for the stretch where the cathedral lay across the road.</p></div>
+<div class="sheet"><div class="label">Draft B</div><p>Engines growled up the boulevard and changed down one by one for the crater.</p></div>
+<p>There’s real skill in “one by one”. Under the city I could hear a column of vehicles without being able to see it. I might even be able to count them. But the instant I’m given “for the crater”, I have to decide where I am hearing this from and how I know why they’ve slowed down. Am I looking along a boulevard? Am I down in a bunker with somebody who knows every hole in the road?</p>
+<p>The phrase “changing down” itself asks some readers to supply <em>gears</em>. Then <em>for</em> wants me to understand the manoeuvre as a response to a road hazard. The final noun takes the heaviest stress at the very moment I’m still fitting together the cause and the sound. I can finish the sentence expecting the crater to be where we’re going.</p>
+<p>A gives me longer to prepare a place, then offers the immense, almost funny spectacle of a cathedral lying across a road. How much of it? Can you drive through? Is there a way round? I would love this opening for a scene in which somebody has to get an ambulance past that church. Here my next job is to go downstairs and meet a man on his way up.</p>
+<p>The supplied opening ends on a much less spectacular word.</p>
+<blockquote><p>A cascade of roaring engines cut through the misty ruins <mark>outside</mark>.</p></blockquote>
+<p><em>Outside</em> gives me an inside before I know whose it is. The very next sentence takes me underground. I had a question for the next sentence and it knew the answer. The construction is generous in one respect. I’m free to picture the ruins quite badly without losing my place in the action.</p>
+<p>There’s nothing wrong in principle with a narrator who sees the road, tells me about the obstruction and then descends. The cost here is an unannounced change in the precision of my vantage point. Try taking B seriously on its own terms.</p>
+<blockquote><p>Six of them, Olarc reckoned. From down here you could hear each driver change gear as he slowed for the crater.</p></blockquote>
+<p>That gives the crater to a man who knows the street. I’ve also invented a head count and put it first. If I can never find a use for the number, I may want the original sound back. Six men, six vehicles and six lots of potential recruits are very different promises. Already the experiment is raising questions about the commission.</p>
+<h3>The syllable that has nowhere to land</h3>
+<div class="sheet"><div class="label">Draft B</div><p>He stopped at the top to catch his breath. He’d slipped away just as Ozymandias was getting into one of his fits. If these people wanted directions he’d be happy to walk them there himself.</p></div>
+<p>That last clause has a curious distribution of effort. Read it with the pressure on <em>walk</em>. Walking as opposed to pointing is funny. I’ve understood how badly he wants to stay out of the building. But I still have “them there himself” to get through. Read it with the pressure on <em>himself</em>. Whom might he have sent? Why is it a surprise that he should do it personally? And where exactly is <em>there</em>? The visitors haven’t given him a destination.</p>
+<p>Formally, I can supply one. Emotionally, I’m already done at <em>walk</em>. The line has become less interested in Olarc’s predicament than in completing the cadence of a joke.</p>
+<div class="sheet"><div class="label">Guilhem’s extract</div><p>Olarc could even sell it <mark>himself</mark> …for the right price of course. Fighters however… this was a touchy subject, he’d have to talk to Ozymandias.</p></div>
+<p><em>Even</em> prepares the emphasis. <em>Of course</em> lets him take the end of the phrase for his own amusement. The objection arrives a little late, on <em>Fighters however…</em> And here at last is the other man implied by <em>himself</em>. Olarc has authority over one sale and has to fetch somebody for the other. The sentence after the word helps determine how well its stress was spent.</p>
+<p>I’d test a riskier cut in B, too.</p>
+<blockquote><p>He stopped at the top to catch his breath. He’d slipped away just as Ozymandias was getting into one of his fits.</p><p>God, let them be lost.</p></blockquote>
+<p>I like the breath there. I dislike how readily it makes Olarc into the author of a punchline. The prayer could mean he hopes the newcomers never arrive. I might be buying an attractive sound at the expense of the immediate situation. There is a less showy possibility in B’s own earlier invention. Olarc is forty-six and sick of having to make up the numbers in the pits.</p>
+<blockquote><p>He stopped at the top to catch his breath. If there was a lad among them big enough to take his place on Saturday, he’d go down on his knees and beg.</p></blockquote>
+<p>The invented Saturday gives those shoulders in the fog a value. It also makes Olarc’s age and breath part of the same anxiety. The line can now push the story towards something quite worrying. The stranger has come to hire fighters. Does Olarc think he’s about to be hired? That’s a reason to reopen the brief. I’d keep it as a rival story. It could easily swallow yours.</p>
+</section>
+<section id="time"><div class="k">04 &nbsp; / &nbsp; Across the manuscripts</div>
+<h2>How early does the world make room for a person?</h2>
+<p>There’s a family resemblance between several passages I would have filed under quite different subjects. One concerns a crowd, one a photo shoot, one a payment and one a piano. They all give us a way to feel somebody’s influence by watching how early another body begins to accommodate them.</p>
+<h3>People, then air</h3>
+<p>In C089–091 the crowd parts. “Naturally” becomes “instinctively”. The latter word puts a small involuntary decision inside each passer-by. Somebody could have stayed where they were. Bodies are already getting out of the way.</p>
+<p>Elsewhere in the chapter’s drafts, a woman on her first day at work is trying to take in the subject of a photo shoot. At C135 the material making way for him is the air. At C141 it parts “before he even moved”. C156 reaches further back, changing “even moved” to “thought to move”.</p>
+<p>This is a fabulous escalation in one sense and a risky one in another. How much earlier than a movement could deference begin? Before the man himself knows he is going to move. The diction is reaching for that impossible priority. In this world I can’t dismiss the physical reading out of hand. Is the woman besotted, is the air actually doing something, or are we being asked to take the narrator’s word for his grandeur?</p>
+<p>The same stretch of work tries “slow and calculated”, removes it, tries “neither slow nor fast”, and later reaches for exactness in the movements. A writer might keep changing the adjective because no rate of motion will quite describe the relation he wants. I can’t know that this was your reason. It’s what the sequence would make me try.</p>
+<div class="sheet"><div class="label">An invented test for the photo shoot</div>
+<p>She’d been told to stay out of the photographer’s way. By the time he raised the camera she was up against the wall with the rest of them.</p>
+<p>Across the empty floor the man was still having his collar pinned.</p></div>
+<p>That is easy to enter and possibly quite wrong. A competent crew would clear the floor for an ordinary photograph. I’ve found a perfectly credible cause that competes with the one I wanted. Suppose she has just seen this crew mill around a general during <em>his</em> portrait. Now the same movement might astonish her. Without that earlier occasion I may have traded the strangeness away for clarity. I’d be genuinely reluctant to lose the air.</p>
+<h3>Before an instruction can be finished</h3>
+<p>The cashier is the stronger case. In the C111–119 work, a cable gives way to an instruction about a wrist, and Gilroy is already in position. There are several ways of being ahead of a cashier. He may be an impatient regular, an unpleasant customer making a point, or a man with very good reasons to know the routine.</p>
+<p>Months later C168 replaces “bitter” with “short” in the pause. C169–172 include a broken-off piece of speech, a tattoo at the wrist and the cashier gulping while the transaction sounds. These are abbreviated cues. I can’t safely reconstruct every clause or make the tattoo the sole cause of the gulp. But they change the question worth asking at the earlier pause. What has the cashier seen <em>yet</em>?</p>
+<p>If the pause is bitter, the narrator has already diagnosed it for me. If it’s short, I may give it very little weight until I see the wrist. If the marking only comes into view later, it can alter what I make of Gilroy’s readiness without explaining an earlier reaction to something the cashier couldn’t see. This is the sort of distinction a complete character biography can actually make harder to keep straight. The writer knows what’s under the sleeve.</p>
+<h3>Now reverse the value of going first</h3>
+<p>In <em>The page turner</em>, a model-written study, Clara can make the other pianist hold a silent note on her knee. She plays a note a fraction longer and the little finger stays down. A few lines later the girl takes a breath and Clara waits for her. Clara is the only one with a keyboard. For a moment she gives the other girl authority over the music. Which of them is the better player may, by then, have ceased to interest her.</p>
+<p>With the cashier, being a step ahead can deprive somebody of the dignity of finishing an instruction. At the piano, going second can be an offer of intimacy. A writer interested in either event can borrow the other’s timing. Copying its emotional interpretation would be disastrous.</p>
+</section>
+<section id="attention"><div class="k">05 &nbsp; / &nbsp; Character and perception</div>
+<h2>Very good evidence for the wrong question</h2>
+<p>When the bright light hurts Olarc, the interesting thing about him is how much he can learn from it. Its sharpness suggests an origin. Distance suggests money. His face can still be screwed up against the glare when he grins.</p>
+<p>We’ve talked about that as distraction. I think there’s a stronger discovery here. <strong>Olarc has a perfectly good use for the evidence of what is being done to him.</strong> He can keep his train of thought and all his curiosity. He can give it his full attention and become interested in the price.</p>
+<p>You’ve explained that Gilroy interfered with the torch and chose his position in the shadows. A reader can suspect interference from the failed light, Olarc’s confidence in his batteries and the continued concealment. The mechanism is private knowledge at this point. Even the second attempt takes a little inference. We see Olarc searching his pockets, then complaining that the light still won’t work. A reader could believe he hasn’t yet managed to change the batteries.</p>
+<p>Suppose I specify that the spares went in. I’ve helped the attentive reader eliminate one innocent explanation. Suppose I specify it twice, dwell on his precautions and give the stranger a moment to study his confusion. Now Olarc’s commercial thought might make him look like an idiot. The writer has become so interested in the interference that it takes effort to believe Olarc isn’t.</p>
+<h3>Three consecutive uses of “they”</h3>
+<p>There’s something I missed in my earlier defence of the distance clause. Follow just one pronoun through the supplied extract, in order.</p>
+<blockquote><p>“If it was gazoline he wanted, <mark>they</mark> had plenty to spare”</p>
+<p>“if <mark>they</mark> came from this far”</p>
+<p>“Guided by the man’s light <mark>they</mark> arrived at the bottom of the stairs.”</p></blockquote>
+<p>My first reading gives me three different groups. Olarc and his people. The stranger and whoever came with those engines. Then Olarc and the stranger.</p>
+<p>What a curious little rearrangement of the world. The man who belonged with the people holding the gasoline is suddenly paired with the man who wants it. They’re going downstairs together. There’s been no narrated agreement, no “follow me”, no negotiation about who will lead. The grammar has already put them on the same side of the door.</p>
+<p>Why can we get away with it? We know who can spare the fuel from the transaction. We can imagine who has travelled a long way from the engines. Then the shared pool of light gives us the pair. For the first two pronouns, membership is a commercial question. For the third it’s a question of bodies in space.</p>
+<p>Here I hesitate. The text has only brought one customer out of the mist. A perfectly alert reader might send the rest of the party down the stairs with him. That hardly matters until Olarc turns at the lock and the tension depends on the disposition of two bodies. Someone who has put four men behind him is now watching a different scene. That reader may proceed with complete confidence. A test that asked only “Where did you get confused?” could easily miss them.</p>
+<p>C027 cuts “, if they came from this far”. It removes the most precarious of the three groups and leaves more room to think Olarc sees wealth in the equipment. I used to favour putting back the distance. I would now keep the inference and experiment with a change several words later.</p>
+<div class="sheet"><div class="label">Keep the bargain, settle the descent</div><p>Squinting painfully, Olarc couldn’t help but grin, if they came from this far, this meant he’d be able to charge extra.</p><p>Olarc led the man downstairs by the light of the man’s own lamp.</p></div>
+<p>This concentrates attention on the two men. It also makes an ungainly little announcement of whose lamp it is, insists Olarc leads the way and drops the instant arrival at the foot of the stairs. Try doing even less.</p>
+<blockquote><p>Guided by the man’s light, <mark>the two of them</mark> arrived at the bottom of the stairs.</p></blockquote>
+<p>That is the variant I’d try first if readers brought the convoy downstairs. Three extra words, no new event. The number gets settled when counting actually becomes important. If no one brings the convoy, I prefer the ease with which the old “they” makes a pair of them.</p>
+<p>Now listen to the last “they” in the piano story below. In one scene we may need to know how many people are walking. In the other, we know exactly how many people are in the picture and we’re discovering what it means for <em>both</em> to be playing.</p>
+<h3>Jazz gets a different kind of precision</h3>
+<p>Between March and October, the writing of Jazz’s escape keeps finding reasons for a dangerous man to enjoy himself. Read these as separate changes across a passage, never as one continuous quotation.</p>
+<table class="track"><thead><tr><th>Evidence</th><th>What changes</th><th>What I’m tempted to infer</th></tr></thead><tbody>
+<tr><td>M152, 286</td><td>“something more like himself” moves towards “worthy of”</td><td>A way of acting can fail to meet his own estimate of himself.</td></tr>
+<tr><td>M172, 297</td><td>Smiling “in relief” gives way to “greedily”. “It was exhilarating.” enters.</td><td>A man who has had enough has become a man who wants more.</td></tr>
+<tr><td>M301</td><td>“Luckily” becomes “Evidently”. “This was not the hard part.” enters.</td><td>One voice can claim as obvious something another might credit to fortune.</td></tr>
+<tr><td>M333, 336</td><td>“as fun as humiliating these idiots was” arrives beside fatigue. “all he was accomplishing was” contracts to “he was only”.</td><td>He has been getting something worthwhile out of a situation he needs to escape.</td></tr>
+</tbody></table>
+<p>I’d be wary of announcing a definitive new Jazz. In particular, <em>Evidently</em> could be dry commentary at his expense. But listen to the change in the question I’d ask of his next audacity. In one version, how on earth will he get out? In the other, how long has he been able to get out, and how much did he enjoy staying? The latter is a suspicion, potentially a false one. The next scene could live off it.</p>
+<p>Here is a real test of a subtle character revision. Keep both versions of the jump identical. Change only what he found enjoyable before it. If his extravagance now feels chosen, the earlier alteration may be enough. If the route was demonstrably his only chance of survival, the stronger reading may be that he <em>has to make an ordeal feel like his own idea</em>. That would be interesting enough to change a later scene without retelling the escape.</p>
+<h3>Where the theory runs out</h3>
+<p>Dio’s descent goes another way. At M227–236, sensing the metalwork and the shapes of office workers reaches as far as the ordinary act of greeting one another. M246 records “see” becoming “feel”. M251–252 gives him the weight of the surrounding earth and the burden of waiting.</p>
+<p>I find “greeting each other” exceptionally valuable. “Office workers” tells me what kind of shapes his faculty can resolve. A greeting gives the shapes a small piece of shared time. Somebody has arrived. Someone else has noticed. A whole working day is capable of beginning for them while this man can feel all the earth that shuts him in. I can lose the speculative contrast between their day and his and still gain a vivid sense of the resolution of his gift.</p>
+<p>There’s no need to go looking for a concealed plot against Dio. The interesting pressure here comes from the disproportion between what he can sense and the poverty of what that sensation gives him to look forward to.</p>
+<p>Ferg supplies a further check. M269 gives him a record of manoeuvring into safe assignments. The invitation at M275–276 is ominous in that light. By M375–381, closer to battle, the text can entertain the thought that following a mad general feels safer. I would keep the earlier self-protection intact to see what the later relief does to it. Has Ferg changed? Has he discovered an unexpectedly good place to hide? For the moment the old motive is an excellent instrument for discovering the new man.</p>
+</section>
+<section id="variants"><div class="k">06 &nbsp; / &nbsp; The studio archive</div>
+<h2>Which lines got the benefit of the doubt?</h2>
+<p>I went past the reading page and compared the first non-empty line of all 72 stored texts in STENDHAL 02. These are first paragraphs in the prose files. The transcript of the interview begins with a speaker’s name. I stripped outer whitespace and otherwise required exact agreement, including punctuation.</p>
+<table><thead><tr><th>Family</th><th>Most common opening</th><th>Starts with</th></tr></thead><tbody>
+<tr><td>Ten minutes</td><td class="n">22 of 30</td><td>Emil needed ten minutes …</td></tr>
+<tr><td>The bakery</td><td class="n">15 of 17</td><td>When they came for my brother …</td></tr>
+<tr><td>The protest</td><td class="n">10 of 11</td><td>I want it down in the minutes …</td></tr>
+<tr><td>The page turner</td><td class="n">14 of 14</td><td>The girl who’d just played …</td></tr>
+</tbody></table>
+<p class="caption">Related drafts, including designed comparisons, share material by construction. The counts measure how far a formulation travelled. They cannot measure how many times it was reconsidered. The two independent Olarc drafts are a separate exercise.</p>
+<p>One could diagnose timidity from that table and prescribe a fresh opening on every pass. I think the piano shows how much that would miss.</p>
+<h3>How the unchanged beginning of the piano story improves</h3>
+<blockquote><p>The girl who’d just played the sonata offered to stay and turn the pages for Clara. She’d been wonderful. Clara would have liked a little longer to hate her.</p></blockquote>
+<p>At first the girl has played wonderfully and been inconveniently generous. I’m in a small comedy of manners. Pay attention to <em>a little longer</em>. Clara wants a bit of time in which she can finish enjoying a perfectly understandable feeling.</p>
+<p>Now consider the P12 ending. Clara reaches up to turn the page a whole line early. I know what will happen if she leaves the task to the other pianist. The girl will take her fingers off her knee and the private playing will cease.</p>
+<p>The offer to turn pages gives the girl a reason to stay beside Clara. Clara keeps her company at the end by making that service unnecessary. She takes an extraordinary little risk at an audition to keep somebody beside her doing absolutely nothing that a spectator could call useful. It is the most exact answer to the opening offer that I can imagine.</p>
+<p>I find the story sweeter than I did on the first pass. She wanted a little longer to hate the girl. Now she would like a little longer to play with her. The unit she can give them is a line of music.</p>
+<p>P0 already had the early turn and shared memory. The later work creates a much better reason to perform the gesture. When the partner stands, Clara comes down between two keys. When the partner withholds her hands, Clara plays half a page to get a finger to stir. In P0 I can deduce the cleverness of the ending. In P12 I’ve had time to want what Clara wants. A local repair to the opening would probably have been a waste of the writer’s afternoon.</p>
+<h3>The microphone has the opposite problem</h3>
+<blockquote><p>Emil needed ten minutes of his grandfather talking about his first job. There was nowhere in the flat he could put his grandmother where the microphone wouldn’t pick her up.</p></blockquote>
+<p>It’s possible to work out that somebody is recording an interview. What I can’t tell is what would spoil it. Is Emil collecting a family memory? Trying to submit ten unbroken minutes for an assignment? Choosing an excerpt for a class? Under the first arrangement, a voice from the kitchen might be the best thing on the tape.</p>
+<p>That uncertainty costs more than a few seconds of orientation. It stops me forming an opinion about Helmi’s first interruption. Do I want Emil to make her shut up? Am I ahead of him in wanting her to go on? The writing would like the reader to enjoy the change of mind without having made the original predicament quite compelling.</p>
+<p>The 02 writing instructions can imagine “the interview the school asked for”. The selected scene never gives me the school. In 22 versions the same pair of opening sentences travels together. In 26 the sentence about hearing his grandmother laugh through a microphone survives intact. Only B28 gives us this particular return to the recording.</p>
+<blockquote><p>When Emil went to cut out the laugh, his grandfather asked him to play it again.</p></blockquote>
+<p>There’s a better question hiding here than “Can we improve the second sentence?” Why would Emil cut out a sound he’s just discovered he loves? Professional duty? A child’s very literal idea of what his teacher asked for? Does the family have a reason to keep one particular thing off the tape? I would have gone back to the beginning from that line.</p>
+<p>It would be unfair to describe the variants as 30 independent failures. Place a microscope over the timing of the glance and you can learn a good deal about the glance. What went wrong was the promotion of the passage around that experiment into a finished reading copy. The surrounding sentences had been useful precisely because they stayed fixed.</p>
+<div class="note"><b>My correction to the earlier diagnosis.</b> Similarity on the page gave you good reason to doubt the scope of the revision. The archive confirms how much remained fixed. It cannot show that an unchanged sentence never came under scrutiny. In the piano story the work has reached the opening from the other end. In the interview I can still find an idea in the writer’s notes doing work the prose ought to do.</div>
+</section>
+<section id="cuts"><div class="k">07 &nbsp; / &nbsp; Three more experiments</div>
+<h2>How little can move and still change the occasion?</h2>
+<p>I kept the wording, moved a sentence and read on. Each left column reproduces the stored passage. Each right column is a new arrangement. The highlight makes the difference visible immediately. Anyone who wants to try the passages without it can read the full plain texts at the end.</p>
+<h3>At the piano, when does the audience come back?</h3>
+<figure class="wide"><div class="pair"><div class="sample"><div class="label">P12 &nbsp; / &nbsp; stored</div><p>They went up the scale together. At the top the girl took a great breath, as though she were going to sing, and Clara waited for her.</p><p><mark>Somebody at the long table looked up.</mark></p><p>Down they came in a glorious rush.</p><p>The girl stood up to turn the page.</p><p>Clara, quite unprepared to finish the tune by herself, came down between two keys and got them both.</p></div><div class="sample alt"><div class="label">New placement</div><p>They went up the scale together. At the top the girl took a great breath, as though she were going to sing, and Clara waited for her.</p><p>Down they came in a glorious rush.</p><p>The girl stood up to turn the page.</p><p>Clara, quite unprepared to finish the tune by herself, came down between two keys and got them both.</p><p><mark>Somebody at the long table looked up.</mark></p></div></div><figcaption class="caption">Comparison P. Earlier, the judges were still writing about the previous competitor when Clara began.</figcaption></figure>
+<p>In the first version, the look comes just after the word <em>her</em>. The judges were occupied with the last pianist, and here she is again, affecting the music. Somebody has heard something. Did it go wrong? Was it beautiful? Is the pause getting dangerously long? I’m made to wait an extra sentence for the descent, doing a little of what Clara is doing.</p>
+<p>The other placement makes a judge’s reaction to a wrong note almost automatic. I find the mistake more embarrassing. I have much less cause to wonder whether an outsider could have heard the private exchange. If this were a story about how Clara remembers her humiliation for the next thirty years, I might want the second. For this story I’d take the first.</p>
+<h3>In the bakery, who knows first?</h3>
+<p>Stefan’s mother once called him by his brother’s name, Luka, in front of witnesses while soldiers were taking him away. Forty years later, a woman is assessing whether his mother needs help at home. If somebody can stay with her on Wednesday evenings, Stefan can go back to his orchestra.</p>
+<figure class="wide"><div class="pair"><div class="sample"><div class="label">W14 &nbsp; / &nbsp; stored</div><p>“And which of your boys is this?” the woman asked her.</p><p>“Luka,” said my mother.</p><p><mark>It was the second time in my life she’d called me that.</mark></p><p>The woman glanced down at her papers.</p><p>“Does she often get the two of you mixed up?”</p><p>I had a good deal of trouble getting my cup back into its saucer.</p><p>“Yes,” I said. “All the time.”</p></div><div class="sample alt"><div class="label">New placement</div><p>“And which of your boys is this?” the woman asked her.</p><p>“Luka,” said my mother.</p><p>The woman glanced down at her papers.</p><p>“Does she often get the two of you mixed up?”</p><p>I had a good deal of trouble getting my cup back into its saucer.</p><p>“Yes,” I said. “All the time.”</p><p><mark>It was the second time in my life she’d called me that.</mark></p></div></div><figcaption class="caption">Comparison W. Nothing about the family’s history changes. The evidence about the frequency of the mistake moves across Stefan’s answer.</figcaption></figure>
+<p>On the left, while he’s struggling with the cup, I know what an honest answer would sound like. If I’ve been wanting him to get back to the orchestra, I may find myself hoping he will lie. I’m in a position to be disappointed in myself before he’s said a word.</p>
+<p>On the right the information lands as a correction to what I’ve just been told. The narrator is suddenly very willing to be exact with me about a lie he told somebody else. That may make me like the older Stefan more. It gives me less time to discover how badly I want him to get away with it.</p>
+<p>Notice the difference between two clear versions. Most tests of comprehension would let both through. Only one makes it particularly easy for me to become his accomplice in advance.</p>
+<h3>At the table, which interruption does Emil mean to make?</h3>
+<p>Onni has just given June as the month he met Helmi. She is usually quick to correct him. For once she keeps buttering her toast.</p>
+<figure class="wide"><div class="pair"><div class="sample"><div class="label">B25 &nbsp; / &nbsp; stored</div><p>He waited for her.</p><p>“It was Christmas Eve.”</p><p>“Grandpa, you just said—”</p><p>Onni glanced at him. Emil bent over his list.</p><p>“You know that hill behind the cinema?” Onni held a hand to his chest. “The snow was up to here. I had to dig her out.”</p><p><mark>Emil leaned a little closer to the microphone.</mark></p><p>“With what?”</p><p>Helmi took a bite.</p><p>“My hat.”</p></div><div class="sample alt"><div class="label">New placement</div><p>He waited for her.</p><p>“It was Christmas Eve.”</p><p><mark>Emil leaned a little closer to the microphone.</mark></p><p>“Grandpa, you just said—”</p><p>Onni glanced at him. Emil bent over his list.</p><p>“You know that hill behind the cinema?” Onni held a hand to his chest. “The snow was up to here. I had to dig her out.”</p><p>“With what?”</p><p>Helmi took a bite.</p><p>“My hat.”</p></div></div><figcaption class="caption">Comparison B. Helmi has been asked to let Onni tell it his way. The recording is still running.</figcaption></figure>
+<p>On the left, after that glance, he comes back. There’s a small physical courage in the lean. He may also have worked out how to play. On the right, the lean goes with his conscientious attempt to keep the interview accurate. By “With what?” I hear a boy whose curiosity has outrun his good intentions.</p>
+<p>Here I’m least sure the movement is audible to another reader. I know where I moved it. Someone encountering either passage alone might give the child exactly the same character. A useful disagreement would concern the instant they thought he’d caught on, or whether he ever did. A declaration that the new arrangement has “more subtext” would tell us almost nothing.</p>
+</section>
+<section id="writing"><div class="k">08 &nbsp; / &nbsp; A new branch of the writing</div>
+<h2>What if I give Emil exactly what he asks for?</h2>
+<p>I wanted to try a more consequential revision than moving the lean. B28 made me think of the job of cutting the interview. What might Emil discover by actually doing it?</p>
+<div class="reading">
+<div class="label" style="color:var(--green);margin-bottom:1rem">A new variation &nbsp; / &nbsp; Pauli</div>
+<p>For his school history project, Emil had to interview someone about their first job and play ten minutes of the recording to his class. He’d chosen his grandfather, who’d got a job at the Rialto when it was still a cinema.</p>
+<p>“Can you cut out the bits where your grandmother interrupts?” his grandfather asked when they listened to it afterwards.</p>
+<p>“I can when you don’t both talk at once.”</p>
+<p>Emil put his headphones on. His grandfather went to make them some lunch.</p>
+<p>By the time he came back with the sandwiches, Emil had got as far as the fire.</p>
+<p>“Listen to this, Grandpa.”</p>
+<p>He pulled the plug out of the laptop and his grandfather’s voice filled the kitchen.</p>
+<p>“I was on my own in the projection box that night. He was fourteen. What the hell was he going to do?”</p>
+<p>His grandfather put the plates down.</p>
+<p>“Where’s Pauli?”</p>
+<p>“I only cut out Grandma’s question.”</p>
+<p>Emil undid the cut.</p>
+<p>“I was on my own in the projection box that night.”</p>
+<p>“What about Pauli?”</p>
+<p>“He was fourteen. What the hell was he going to do?”</p>
+<p>“How old were you, Grandpa?”</p>
+<p>“Shh. She asks me.”</p>
+</div>
+<p>Here is a moment where my own prose worries me. Who says “How old were you, Grandpa?” Emil in the kitchen, or Emil on the recording? I know exactly what I meant. A reader has just heard three recorded lines in the same typography. The answer depends on which boy we hear. I would change the end.</p>
+<div class="reading">
+<p>“I was on my own in the projection box that night.”</p>
+<p>“What about Pauli?”</p>
+<p>“He was fourteen. What the hell was he going to do?”</p>
+<p>Emil paused the recording. “How old were you, Grandpa?”</p>
+<p>His grandfather reached across him and pressed Play.</p>
+<p>“And how old were you?” said his grandmother.</p>
+</div>
+<p>I prefer the very small complicity of “Shh. She asks me.” But in the second ending he can get out of answering Emil by putting Helmi back in charge of the interview. I’d try one more change. To establish that the boy is talking in the kitchen I stopped the recording. That took away the only reason to hush him. Turning his head will do.</p>
+<blockquote><p>Emil turned to his grandfather. “How old were you?”</p><p>“Shh. She asks me.”</p></blockquote>
+<p>That’s the ending I’d use for now. I’d still hesitate over the headphones. “He pulled the plug out of the laptop” might suggest power, and there’s no pleasure in wondering why the computer still works. “He unplugged his headphones” will do. In the first sentence I’d also change “who’d got a job at the Rialto when it was still a cinema” to “who’d started work at the Rialto cinema”. I’ve promised the reader no story about what the building became.</p>
+<p>There’s a reason for keeping the missing antecedent in “He was fourteen.” It is now a problem Emil can hear, his grandfather can hear, and the reader has just watched him manufacture. The next few lines fix it. Even in the uncut account “on my own” and the presence of Pauli don’t quite agree. Fourteen might be too young to count as help. It might be very convenient for the storyteller that he needn’t count the help he got.</p>
+<p>I read the original Onni’s outrageous story as a bid to bring his wife back into a conversation. This one begins by wanting her out of it and ends by giving her the next question. I like him, but the scenes have different marriages in them. The fire, Pauli’s age, the school task and what the boy does with the recording are inventions for this variation. They have no authority over the earlier story.</p>
+<details><summary>Read the revised variation straight through</summary>
+<div class="reading"><p>For his school history project, Emil had to interview someone about their first job and play ten minutes of the recording to his class. He’d chosen his grandfather, who’d started work at the Rialto cinema.</p>
+<p>“Can you cut out the bits where your grandmother interrupts?” Onni asked when they listened to it afterwards.</p>
+<p>“I can when you don’t both talk at once.”</p>
+<p>Emil put his headphones on. His grandfather went to make them some lunch.</p>
+<p>By the time Onni came back with the sandwiches, Emil had got as far as the fire.</p>
+<p>“Listen to this, Grandpa.”</p>
+<p>He unplugged his headphones and his grandfather’s voice filled the kitchen.</p>
+<p>“I was on my own in the projection box that night. He was fourteen. What the hell was he going to do?”</p>
+<p>Onni put the plates down.</p>
+<p>“Where’s Pauli?”</p>
+<p>“I only cut out Grandma’s question.”</p>
+<p>Emil undid the cut.</p>
+<p>“I was on my own in the projection box that night.”</p>
+<p>“What about Pauli?”</p>
+<p>“He was fourteen. What the hell was he going to do?”</p>
+<p>Emil turned to his grandfather. “How old were you?”</p>
+<p>“Shh. She asks me.”</p></div></details>
+</section>
+<section id="studio"><div class="k">09 &nbsp; / &nbsp; What the system could learn</div>
+<h2>Which part of my understanding arrived too late to help the reader?</h2>
+<p>There’s a task I would now give the writer every time a later sentence makes an earlier one seem wonderful. Go back to the earlier sentence and try to enjoy it <em>without knowing what it will become</em>.</p>
+<p>The crater is a useful failure. A sympathetic editor can give it a dozen functions after reading the rest. We know the city is ruined, the listener is underground, the traffic is unusual and geography matters. At the point of hearing the line, I can’t yet use most of that knowledge. By contrast, the strongbox in flight already has me watching the bottles. The later chair can take advantage of what I learned while I was busy with the bottles.</p>
+<p>There is an interesting exception even to that. “He was fourteen” has deliberately lost its subject’s identity. It makes an immediate kind of sense if I can hear a bad edit at the same time as the grandfather. A writer can make a reader’s failure to understand part of the action. That takes precision about exactly <em>what</em> will be unclear and the moment at which the person beside us will find it unclear too.</p>
+<h3>What I would change in the actual work</h3>
+<p>STENDHAL’s M03 already gives the writer permission to discover a purpose by writing, to keep material alive through bad intermediate versions and to revise the intention. The 02 workroom explicitly asks what occupies the reader and what a new sentence can change upstream. I would keep both. What the archive makes visible is the difference between having leave to reopen a decision and being led to the particular decision that needs reopening.</p>
+<p>In <em>Ten minutes</em>, a line at the end of B28 makes an assumption at the beginning suddenly expensive. Emil wants to cut out the laugh. Stay there. Write him actually doing it. If the task resists you, that resistance is knowledge. It can tell you what his teacher must have asked for, what Onni doesn’t want heard or what the boy values. You might throw the entire editing scene away and keep one consequence in the first paragraph.</p>
+<p>I would store that relation with the piece in plain language. For example, “If he cuts the laugh, I need to understand why he would do that. Onni asking him to remove interruptions is one possibility. The school requiring an uninterrupted recording is another. In the current draft neither has happened.” That last sentence is protection against a very particular hallucination. We’ve spent so long understanding several good reasons that we can no longer feel the absence of even one.</p>
+<h3>What one pass should be allowed to undo in another</h3>
+<p>Imagine the writer comes back pleased with “unhurriedly”. The reader who takes the visitor’s side likes it. The reader who takes Olarc’s side objects that the man who just feared for his life is suddenly capable of quite leisurely observation. Is that loss of panic wanted? Read on. Olarc’s failed answer may need the strange calm preceding it. If panic has to persist, one might keep the walk and let Olarc wait through it for the chair to hit the floor. If the room has changed hands completely, cut away before he speaks.</p>
+<p>Those alternatives redistribute duration, fear, point of view, comedy, physical sound and narrative ownership. They also cost different things. Following the chair instead of the visitor might be a superb way of showing that Olarc still fears the wrong man. It would also mean that the first person in the room to take his eyes off the White Wolf was Olarc. Is that the first thing we want him to do?</p>
+<p>Here the most useful rival to an interpretation is a piece of writing that makes a different interpretation work. The author can learn from the rival even when he hates it. That’s where I would spend the extra time, especially when I’ve grown so fond of a passage that I can only write appreciations of it.</p>
+<h3>What I’d give the two models</h3>
+<p>For a controlled return to Olarc I’d keep the exact original commission as one arm. It listed the fit early, disclosed the private mechanism, turned “Pretorian” into a place name and required a spoken answer. The writers were free in many respects. They were also doing a job whose description had settled several literary questions.</p>
+<p>The other arm would carry the same factual commitments in a different arrangement. Keep the requested ending for this comparison. Give the editor one job ahead of writing, to specify the actual distinctions that must remain legible. Give the prose writer room to decide when the audience gets them. Here is the particular pressure I would try supplying.</p>
+<blockquote><p>Olarc can do one part of the deal on his own. The other part will take him back to a man he has just escaped. Let me follow a customer’s business while Olarc works out what it’s worth to him. I should be able to understand the trip downstairs even if I never suspect the visitor touched the light.</p></blockquote>
+<p>This is a proposed change to the emphasis of the prompt. It would need the same scene facts beside it. In a separate comparison I’d release the mandatory ending. Changing placement, emphasis and the right to stop all at once would make a lovely invitation to a writer and a poor way to identify which decision had made the difference.</p>
+<p>A fresh reader should see the surviving manuscript alone, in the intended order. I would first ask for the passage as they experienced it. If I still need to locate a difference, I’d ask a different reader at the threshold what they think Olarc is going down there to do, or at the raised chair what they think is about to happen. A reader interrupted there loses the opportunity to meet the ending uninterrupted. Keep both occasions separate.</p>
+<p>For a future prose specialist I’d save the examples where the same wording deserves opposite decisions in different company. Olarc selling the fuel “himself” earns the emphasis. In “walk them there himself” the thought runs out before the sound does. I’d also save the rejected attempt and the actual reader’s objection, separate from my account of it. A model trained only on the accepted wording could learn a prejudice against a perfectly innocent word. These family groups would have to travel together in any training and test split. No training was done here.</p>
+<h3>Where I land</h3>
+<p>The sentence with the most control over my experience of the chair may be the one in which the strongbox hasn’t hit anything yet. The strongest revision to the piano opening may be a finger coming back to life half a page later. To keep Onni’s “Shh”, I had to take Emil’s finger off the pause button.</p>
+<p>I’d want a writing intelligence to get very good at finding <em>where the work can be done</em>. The sentence under discussion is one candidate. Sometimes it’s the last place I’d touch.</p>
+</section>
+<section id="record"><div class="k">10 &nbsp; / &nbsp; Evidence and limits</div>
+<h2>What the comparison can establish</h2>
+<p>The revision lab has 381 dated manuscript rows and 174 Chapter 1 rows. Of those, 547 have a change cue or description. Some rows are groups that can repeat their contents. Several drafts overlap. These are abbreviated observations from version history. I have treated the order of the visible changes as evidence, and explanations of the writer’s thinking as conjecture. I used the extracted record and the passage supplied in conversation. I didn’t recover additional keystrokes or read a fresh complete state of either Google Doc.</p>
+<p>The March Olarc stretch and its October appearance in Chapter 1 agree at 621 of 626 word positions up to the gesture, under the lab’s comparison. Extensive revision and long preservation can belong to the same writer. The logs do not license a comparison of the author’s revision <em>rate</em> with the model’s. The two archives preserved different kinds of things.</p>
+<h3>A small executed test of what the early software can see</h3>
+<p>I ran the <code>observe</code> function from <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/1f41c3cb69305cdfceaa775d3da87929ae048f11/experiments/013-directional-process-prototype/mini.py">EXP-013’s mini.py</a> on the four comparisons above. This component takes text, supplied descriptions of beats and optional premises. Its contract is deliberately modest. I wanted to locate the point at which the person supplying a description has to do the literary work.</p>
+<p>For each pair I chose four short, unique phrases that survived the move. I numbered them in the original order and labelled each present. The two versions have exactly the same inventory of words and punctuation when counted separately. I compared the complete returned objects, first keeping those annotations fixed, then reordering them to follow the altered text. In a separate control I removed each of the 16 witnesses individually from its original text.</p>
+<table><thead><tr><th>Passage</th><th>Word tokens¹</th><th>Order after edit</th><th>Fixed annotations</th></tr></thead><tbody>
+<tr><td>O · chair</td><td>79</td><td>1 2 3 4</td><td>Identical</td></tr>
+<tr><td>P · judge</td><td>248</td><td>1 3 4 2</td><td>Identical</td></tr>
+<tr><td>W · name</td><td>652</td><td>1 3 4 2</td><td>Identical</td></tr>
+<tr><td>B · lean</td><td>278</td><td>3 1 2 4</td><td>Identical</td></tr>
+</tbody></table>
+<p class="caption">¹ The prototype’s regular expression counts parts of contractions separately. O uses the passage from “Everyone” through “room.” P, W and B use the complete stored P12, W14 and B25. Original witness order is 1 2 3 4 throughout.</p>
+<p>All 16 deletions triggered the expected missing-witness error. All four original pairs gave identical results with fixed annotations. When I supplied the new order, only the <code>movement</code> list changed for P, W and B. All still offered <code>LEAVE_ALONE</code>. In O even the order of those four actions is unchanged. The ownership of the adverbs falls between the descriptions.</p>
+<p>I chose coarse descriptions on purpose. If I had tracked “lowered it slowly”, a swap would have raised an error. Tracking that phrase would still leave somebody to explain what changed about the boss. The result illustrates the limits of presence checks and borrowed annotations. It says nothing about the preferences of human readers or the performance of a complete STENDHAL writer. No new blind trial was run.</p>
+<div class="sources">
+<h3>Source trail</h3>
+<p><b>Guilhem’s writing.</b> The Olarc extract supplied in conversation and the author’s explanation of the torch. GitHub’s <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/1f41c3cb69305cdfceaa775d3da87929ae048f11/experiments/lab/viscious-revisions/README.md">revision lab</a>, <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/1f41c3cb69305cdfceaa775d3da87929ae048f11/experiments/lab/viscious-revisions/INDEX.md">index</a>, <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/1f41c3cb69305cdfceaa775d3da87929ae048f11/experiments/lab/viscious-revisions/MANUSCRIPT.md">M entries</a>, <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/1f41c3cb69305cdfceaa775d3da87929ae048f11/experiments/lab/viscious-revisions/CHAPTER.md">C entries</a>, <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/1f41c3cb69305cdfceaa775d3da87929ae048f11/experiments/lab/viscious-revisions/PASSAGES.md">longer witnesses</a> and <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/1f41c3cb69305cdfceaa775d3da87929ae048f11/experiments/lab/viscious-revisions/COMPARISONS.md">model comparison map</a>. All GitHub references here use the same STENDHAL snapshot, <code>1f41c3c</code>. Manuscript spellings are retained in direct quotations.</p>
+<p><b>Working studies.</b> <i>STENDHAL-Olarc.html</i> supplies both model drafts and the shared brief. <i>STENDHAL-Compression.md</i> supplies an earlier reading of the interview, the eye and the light. The counts come from the texts listed in <i>STENDHAL-02-studio.zip</i>, <code>index.json</code> and <code>works/</code>. I also used the study’s <code>notes/</code>, <code>studio/SKILL.md</code> and <code>studio/next.md</code>. The IDs here are 02 IDs. Its P0 reproduces study 01’s P8. The four families contain recombinations and deliberately close controls. Some language originates in the author’s feedback.</p>
+<p><b>STENDHAL.</b> <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/1f41c3cb69305cdfceaa775d3da87929ae048f11/design/provisional-models/M03-transformative-composition-process.md">M03 on transformative composition</a>, <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/1f41c3cb69305cdfceaa775d3da87929ae048f11/experiments/013-directional-process-prototype/README.md">EXP-013 on directional process</a>, <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/1f41c3cb69305cdfceaa775d3da87929ae048f11/experiments/015-reconfigurable-decision-harness/README.md">EXP-015 on competing strategies</a> and <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/1f41c3cb69305cdfceaa775d3da87929ae048f11/experiments/019-blind-competition/README.md">EXP-019 on separating writing from prediction</a>. EXP-019 is a protocol in this snapshot. Only the small function discussed above was exercised here.</p>
+<p><b>Attribution.</b> All newly proposed wording, placements, inferences and preferences belong to this essay. The right-hand variants are editorial probes. Neither the author nor an independent reader has endorsed them.</p>
+</div>
+<h3>Reading copies and reproducibility</h3>
+<p class="meta">The four pairs below contain the exact text used in the test. The changes are unmarked here. The replay uses the linked Python file and this page, with no external service.</p>
+<details><summary>O &nbsp; Olarc · the chair and walk &nbsp; / &nbsp; both texts</summary><div class="label">Source</div><pre data-copy="O1">Everyone in the room turned, even Ozymandias. A chair above his head, the boss’ lowest eye was twitching, a second later his gaze was on Olarc. He could have sworn his burning look meant he wanted to skewer him in the throat, but the boss did not scream his name, nor did he hurl the chair his way. Instead he lowered it slowly, Ozymandias seemed to be controlling his movement very carefully.
+The man unhurriedly walked across the room.</pre><div class="label">Altered</div><pre data-copy="O2">Everyone in the room turned, even Ozymandias. A chair above his head, the boss’ lowest eye was twitching, a second later his gaze was on Olarc. He could have sworn his burning look meant he wanted to skewer him in the throat, but the boss did not scream his name, nor did he hurl the chair his way. Instead he lowered it unhurriedly, Ozymandias seemed to be controlling his movement very carefully.
+The man slowly walked across the room.</pre></details>
+<details><summary>P &nbsp; Clara · the judges &nbsp; / &nbsp; both texts</summary><div class="label">Source</div><pre data-copy="P1">The girl who’d just played the sonata offered to stay and turn the pages for Clara. She’d been wonderful. Clara would have liked a little longer to hate her.
+
+The judges were still writing about the girl when Clara began.
+
+Halfway down the first page, underneath all the showing off the right hand was doing, the left had a tune of its own.
+
+The girl beside Clara was playing it on her knee.
+
+Clara held one of the notes a little longer than usual, just to see. The girl’s little finger stayed pressed into the green velvet of her skirt until Clara lifted hers.
+
+They went up the scale together. At the top the girl took a great breath, as though she were going to sing, and Clara waited for her.
+
+Somebody at the long table looked up.
+
+Down they came in a glorious rush.
+
+The girl stood up to turn the page.
+
+Clara, quite unprepared to finish the tune by herself, came down between two keys and got them both.
+
+When the girl sat down she folded her hands in her lap.
+
+Oh, please, thought Clara. Go on.
+
+Clara played the next half page as well as she knew how.
+
+At last a finger began to stir on the green velvet.
+
+On the next page there was a bar for the left hand alone. Clara reached up with her right and turned the page a whole line early.
+
+They played that line from memory.</pre><div class="label">Altered</div><pre data-copy="P2">The girl who’d just played the sonata offered to stay and turn the pages for Clara. She’d been wonderful. Clara would have liked a little longer to hate her.
+
+The judges were still writing about the girl when Clara began.
+
+Halfway down the first page, underneath all the showing off the right hand was doing, the left had a tune of its own.
+
+The girl beside Clara was playing it on her knee.
+
+Clara held one of the notes a little longer than usual, just to see. The girl’s little finger stayed pressed into the green velvet of her skirt until Clara lifted hers.
+
+They went up the scale together. At the top the girl took a great breath, as though she were going to sing, and Clara waited for her.
+
+Down they came in a glorious rush.
+
+The girl stood up to turn the page.
+
+Clara, quite unprepared to finish the tune by herself, came down between two keys and got them both.
+
+Somebody at the long table looked up.
+
+When the girl sat down she folded her hands in her lap.
+
+Oh, please, thought Clara. Go on.
+
+Clara played the next half page as well as she knew how.
+
+At last a finger began to stir on the green velvet.
+
+On the next page there was a bar for the left hand alone. Clara reached up with her right and turned the page a whole line early.
+
+They played that line from memory.</pre></details>
+<details><summary>W &nbsp; Stefan · the second time &nbsp; / &nbsp; both texts</summary><div class="label">Source</div><pre data-copy="W1">When they came for my brother they brought a photograph of me.
+
+I was up to my elbows in dough. The sergeant held the picture against the tiles over the trough with the tip of a finger. One by one the three young men he’d brought with him came to have a look at it and then at me.
+
+“Luka Varga?”
+
+“Luka’s my brother.”
+
+“He’s grown a moustache,” my mother said.
+
+I had. I’d had it a month. There was still a little patch under my left nostril where you could see the skin.
+
+The sergeant peeled the photograph off the tiles.
+
+“What’s your name, then?”
+
+“Stefan Varga.”
+
+“Papers?”
+
+“Upstairs.”
+
+My brother was asleep upstairs. He’d walked all night to get home and when we heard him trying to get his key in the lock my mother had dropped a whole tray of rolls. She’d been careful to pick them all up before she went to let him in.
+
+“I’ll fetch them,” she said.
+
+“He can go himself,” said the sergeant. “Oskar, go up with him.”
+
+I didn’t mind giving Luka half an hour. At the barracks I could ask for Major Stein, who played cards with my father before the war and had lent me his motorbike the Sunday I took my wife out to the lake. It was five miles to the barracks and I’d have to walk back. By the time I’d found the major and got him out of bed, Luka would be well away.
+
+“All right,” I said. “It’s me.”
+
+The sergeant folded the photograph and put it in his breast pocket.
+
+I had a good wash in the sink while the boys helped themselves to the hot rolls. One of them brought me my coat off the peg by the door. My mother said I couldn’t go into town in a shirt like that.
+
+“Go on, then,” said the sergeant. “Fetch him a clean one.”
+
+Well, she could wake him while she was up there.
+
+By the time we came out through the shop a dozen women were waiting under the awning. I knew every one of them. I was still doing up my shirt and the cold came in under it and I thought of the five miles back on an empty stomach.
+
+Oskar helped me up into the lorry and swung the iron gate shut.
+
+My mother came out onto the pavement. She was looking at the women when she called to me.
+
+“Luka!”
+
+I turned.
+
+She’d made me a sandwich. I remember how hard it was to get it through the bars, and how, each time I turned it one way, she turned it the other.
+
+⁂
+
+Forty years later a woman came from St Anne’s to see whether it was safe to leave my mother on her own for an evening.
+
+I wanted to go back to the orchestra. They rehearsed on Wednesdays, and if St Anne’s could send somebody round from seven till ten I could manage it. I’d even got the split in my clarinet mended.
+
+My mother had put on her good dress. She’d got out the cups with the little feet and in the time it took me to bring in the tea she’d found out that the woman was a niece of our old dentist and remembered to ask after his leg.
+
+I might just as well have saved the money on the clarinet.
+
+“And which of your boys is this?” the woman asked her.
+
+“Luka,” said my mother.
+
+It was the second time in my life she’d called me that.
+
+The woman glanced down at her papers.
+
+“Does she often get the two of you mixed up?”
+
+I had a good deal of trouble getting my cup back into its saucer.
+
+“Yes,” I said. “All the time.”</pre><div class="label">Altered</div><pre data-copy="W2">When they came for my brother they brought a photograph of me.
+
+I was up to my elbows in dough. The sergeant held the picture against the tiles over the trough with the tip of a finger. One by one the three young men he’d brought with him came to have a look at it and then at me.
+
+“Luka Varga?”
+
+“Luka’s my brother.”
+
+“He’s grown a moustache,” my mother said.
+
+I had. I’d had it a month. There was still a little patch under my left nostril where you could see the skin.
+
+The sergeant peeled the photograph off the tiles.
+
+“What’s your name, then?”
+
+“Stefan Varga.”
+
+“Papers?”
+
+“Upstairs.”
+
+My brother was asleep upstairs. He’d walked all night to get home and when we heard him trying to get his key in the lock my mother had dropped a whole tray of rolls. She’d been careful to pick them all up before she went to let him in.
+
+“I’ll fetch them,” she said.
+
+“He can go himself,” said the sergeant. “Oskar, go up with him.”
+
+I didn’t mind giving Luka half an hour. At the barracks I could ask for Major Stein, who played cards with my father before the war and had lent me his motorbike the Sunday I took my wife out to the lake. It was five miles to the barracks and I’d have to walk back. By the time I’d found the major and got him out of bed, Luka would be well away.
+
+“All right,” I said. “It’s me.”
+
+The sergeant folded the photograph and put it in his breast pocket.
+
+I had a good wash in the sink while the boys helped themselves to the hot rolls. One of them brought me my coat off the peg by the door. My mother said I couldn’t go into town in a shirt like that.
+
+“Go on, then,” said the sergeant. “Fetch him a clean one.”
+
+Well, she could wake him while she was up there.
+
+By the time we came out through the shop a dozen women were waiting under the awning. I knew every one of them. I was still doing up my shirt and the cold came in under it and I thought of the five miles back on an empty stomach.
+
+Oskar helped me up into the lorry and swung the iron gate shut.
+
+My mother came out onto the pavement. She was looking at the women when she called to me.
+
+“Luka!”
+
+I turned.
+
+She’d made me a sandwich. I remember how hard it was to get it through the bars, and how, each time I turned it one way, she turned it the other.
+
+⁂
+
+Forty years later a woman came from St Anne’s to see whether it was safe to leave my mother on her own for an evening.
+
+I wanted to go back to the orchestra. They rehearsed on Wednesdays, and if St Anne’s could send somebody round from seven till ten I could manage it. I’d even got the split in my clarinet mended.
+
+My mother had put on her good dress. She’d got out the cups with the little feet and in the time it took me to bring in the tea she’d found out that the woman was a niece of our old dentist and remembered to ask after his leg.
+
+I might just as well have saved the money on the clarinet.
+
+“And which of your boys is this?” the woman asked her.
+
+“Luka,” said my mother.
+
+The woman glanced down at her papers.
+
+“Does she often get the two of you mixed up?”
+
+I had a good deal of trouble getting my cup back into its saucer.
+
+“Yes,” I said. “All the time.”
+
+It was the second time in my life she’d called me that.</pre></details>
+<details><summary>B &nbsp; Emil · the lean &nbsp; / &nbsp; both texts</summary><div class="label">Source</div><pre data-copy="B1">Emil needed ten minutes of his grandfather talking about his first job. There was nowhere in the flat he could put his grandmother where the microphone wouldn’t pick her up.
+
+“The Rialto,” said his grandfather. “It used to stand across the road from where the chemist’s is now.”
+
+“The chemist’s is a nail salon now,” said Helmi, quite distinctly, through two closed doors.
+
+Emil took off his headphones. “Can we start again, Grandpa?”
+
+“Well, on a Saturday there’d be just me and old Pauli. Two of us to run that whole cinema.”
+
+“And Irma.”
+
+“I meant up in the projection box, Helmi.”
+
+“So did I.”
+
+Emil had several questions about Irma. His mother put a finger on the next question on his list.
+
+“How did you meet Grandma?”
+
+“Go and get her in here,” said Onni. “I’m sick of shouting.”
+
+Helmi came in with her toast.
+
+“Mum,” said Emil’s mother, “will you let Dad tell it for once?”
+
+“Certainly.”
+
+Emil put his headphones back on.
+
+“I met your grandmother in June,” said Onni.
+
+Helmi went on buttering her toast.
+
+He waited for her.
+
+“It was Christmas Eve.”
+
+“Grandpa, you just said—”
+
+Onni glanced at him. Emil bent over his list.
+
+“You know that hill behind the cinema?” Onni held a hand to his chest. “The snow was up to here. I had to dig her out.”
+
+Emil leaned a little closer to the microphone.
+
+“With what?”
+
+Helmi took a bite.
+
+“My hat.”
+
+Emil snatched the headphones off. He’d never heard his grandmother laugh through a microphone before.
+
+“It was August,” she said when she could. “I was doing Irma’s shift.”</pre><div class="label">Altered</div><pre data-copy="B2">Emil needed ten minutes of his grandfather talking about his first job. There was nowhere in the flat he could put his grandmother where the microphone wouldn’t pick her up.
+
+“The Rialto,” said his grandfather. “It used to stand across the road from where the chemist’s is now.”
+
+“The chemist’s is a nail salon now,” said Helmi, quite distinctly, through two closed doors.
+
+Emil took off his headphones. “Can we start again, Grandpa?”
+
+“Well, on a Saturday there’d be just me and old Pauli. Two of us to run that whole cinema.”
+
+“And Irma.”
+
+“I meant up in the projection box, Helmi.”
+
+“So did I.”
+
+Emil had several questions about Irma. His mother put a finger on the next question on his list.
+
+“How did you meet Grandma?”
+
+“Go and get her in here,” said Onni. “I’m sick of shouting.”
+
+Helmi came in with her toast.
+
+“Mum,” said Emil’s mother, “will you let Dad tell it for once?”
+
+“Certainly.”
+
+Emil put his headphones back on.
+
+“I met your grandmother in June,” said Onni.
+
+Helmi went on buttering her toast.
+
+He waited for her.
+
+“It was Christmas Eve.”
+
+Emil leaned a little closer to the microphone.
+
+“Grandpa, you just said—”
+
+Onni glanced at him. Emil bent over his list.
+
+“You know that hill behind the cinema?” Onni held a hand to his chest. “The snow was up to here. I had to dig her out.”
+
+“With what?”
+
+Helmi took a bite.
+
+“My hat.”
+
+Emil snatched the headphones off. He’d never heard his grandmother laugh through a microphone before.
+
+“It was August,” she said when she could. “I was doing Irma’s shift.”</pre></details>
+<details><summary>Replay the comparison in Python</summary><p class="meta">Save the linked mini.py next to this page and run the code below from that directory. The source and test are separate. No repository checkout is required.</p><pre id="receipt"># Run in a folder containing this essay and EXP-013 mini.py
+from collections import Counter
+from html.parser import HTMLParser
+from pathlib import Path
+import re
+from mini import observe
+
+class Copies(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.texts = {}
+        self.key = None
+    def handle_starttag(self, tag, attrs):
+        if tag == 'pre' and 'data-copy' in dict(attrs):
+            self.key = dict(attrs)['data-copy']
+            self.texts[self.key] = ''
+    def handle_data(self, data):
+        if self.key:
+            self.texts[self.key] += data
+    def handle_endtag(self, tag):
+        if tag == 'pre':
+            self.key = None
+
+doc = Copies()
+doc.feed(Path('STENDHAL-Who-sets-the-pace.html').read_text(encoding="utf-8"))
+witnesses = {
+  "O": [
+    "lowest eye",
+    "did not scream",
+    "lowered it",
+    "walked across"
+  ],
+  "P": [
+    "Clara waited for her",
+    "Somebody at the long table looked up",
+    "The girl stood up",
+    "got them both"
+  ],
+  "W": [
+    "“Luka,” said my mother",
+    "It was the second time",
+    "the two of you mixed up",
+    "All the time."
+  ],
+  "B": [
+    "Grandpa, you just said",
+    "Onni glanced at him",
+    "Emil leaned",
+    "With what?"
+  ]
+}
+def units(text):
+    return Counter(re.findall(r'\w+|[^\w\s]', text))
+
+for k, spans in witnesses.items():
+    a, b = [doc.texts[k+j] for j in ('1','2')]
+    assert a != b and units(a) == units(b)
+    assert all(t.lower().count(s.lower()) == 1
+               for t in (a, b) for s in spans)
+    beats = [(s, str(i+1), 'present')
+             for i, s in enumerate(spans)]
+    assert beats == sorted(beats, key=lambda x:a.index(x[0]))
+    order = sorted(beats, key=lambda x:b.index(x[0]))
+    x, y = observe(a, beats), observe(b, beats)
+    assert x == y
+    ordered = observe(b, order)
+    fields = [f for f in x if x[f] != ordered[f]]
+    assert fields == ([] if k == 'O' else ['movement'])
+    for s in spans:
+        test = observe(a.replace(s,''), beats)
+        assert len(test['warrant_errors']) == 1
+    print(k, x['tokens'], ''.join(j[1] for j in order),
+          fields, x['opportunities'])</pre></details>
+</section>
+<footer><a href="#start" class="up">Back to top ↑</a>STENDHAL &nbsp; / &nbsp; Literary studies &nbsp; · &nbsp; 28 December 2026</footer>
+</main></body></html>

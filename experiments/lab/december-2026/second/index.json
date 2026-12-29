@@ -1,0 +1,484 @@
+[
+  {
+    "key": "breakfast",
+    "title": "Ten minutes",
+    "display": [
+      "b25",
+      "b27",
+      "b31",
+      "b7",
+      "b8",
+      "b10"
+    ],
+    "drafts": {
+      "b0": {
+        "against": [],
+        "note": "The tape and the glass of water"
+      },
+      "b1": {
+        "against": [
+          "b0"
+        ],
+        "note": "A correction from the kitchen"
+      },
+      "b2": {
+        "against": [
+          "b1"
+        ],
+        "note": "An interruption about the name of the room"
+      },
+      "b3": {
+        "against": [
+          "b0",
+          "b2"
+        ],
+        "note": "A laugh through headphones"
+      },
+      "b4": {
+        "against": [
+          "b3"
+        ],
+        "note": "His mother takes over the interview"
+      },
+      "b5": {
+        "against": [
+          "b3"
+        ],
+        "note": "The extra wait"
+      },
+      "b6": {
+        "against": [
+          "b3"
+        ],
+        "note": "The offer of a date in direct speech"
+      },
+      "b7": {
+        "against": [
+          "b3"
+        ],
+        "note": "The short attempt in a room full of interruptions"
+      },
+      "b8": {
+        "against": [
+          "b7"
+        ],
+        "note": "The extra wait with Then"
+      },
+      "b9": {
+        "against": [
+          "b8"
+        ],
+        "note": "The wait with a spoken question"
+      },
+      "b10": {
+        "against": [
+          "b7"
+        ],
+        "note": "A longer hesitation over the date and a named speaker"
+      },
+      "b11": {
+        "against": [
+          "b7"
+        ],
+        "note": "The mother wants to know about Irma"
+      },
+      "b12": {
+        "against": [
+          "b7"
+        ],
+        "note": "The wait alone"
+      },
+      "b13": {
+        "against": [
+          "b7"
+        ],
+        "note": "Then alone"
+      },
+      "b16": {
+        "against": [
+          "b7"
+        ],
+        "note": "Irma’s job"
+      },
+      "b17": {
+        "against": [
+          "b10"
+        ],
+        "note": "Only the J remains of the family habit"
+      },
+      "b18": {
+        "against": [
+          "b8"
+        ],
+        "note": "Emil interrupts and Onni gives him a cold look"
+      },
+      "b19": {
+        "against": [
+          "b18"
+        ],
+        "note": "Emil approaches the microphone"
+      },
+      "b20": {
+        "against": [
+          "b19"
+        ],
+        "note": "Irma’s shift"
+      },
+      "b21": {
+        "against": [
+          "b20"
+        ],
+        "note": "Attention returns to the toast"
+      },
+      "b22": {
+        "against": [
+          "b20"
+        ],
+        "note": "Emil retreats to his list"
+      },
+      "b23": {
+        "against": [
+          "b22"
+        ],
+        "note": "A glance leaves the temperature open"
+      },
+      "b24": {
+        "against": [
+          "b23"
+        ],
+        "note": "The narrator names the second attempt"
+      },
+      "b25": {
+        "against": [
+          "b23"
+        ],
+        "note": "Onni measures the snow and Emil leans in"
+      },
+      "b26": {
+        "against": [
+          "b25"
+        ],
+        "note": "The temperature of the look is explicit"
+      },
+      "b27": {
+        "against": [
+          "b25"
+        ],
+        "note": "Emil asks from where he is"
+      },
+      "b28": {
+        "against": [
+          "b25"
+        ],
+        "note": "An extra moment at playback"
+      },
+      "b29": {
+        "against": [
+          "b25"
+        ],
+        "note": "The short attempt with a spoken echo"
+      },
+      "b30": {
+        "against": [
+          "b25"
+        ],
+        "note": "A change to the narrator alone"
+      },
+      "b31": {
+        "against": [
+          "b25"
+        ],
+        "note": "Imagined transcript of the exchange"
+      }
+    }
+  },
+  {
+    "key": "windows",
+    "title": "The bakery",
+    "display": [
+      "w14",
+      "w15",
+      "w9",
+      "w12"
+    ],
+    "drafts": {
+      "w0": {
+        "against": [],
+        "note": "A portrait with a stamp on it"
+      },
+      "w1": {
+        "against": [
+          "w0"
+        ],
+        "note": "First departure into the yard"
+      },
+      "w2": {
+        "against": [
+          "w0"
+        ],
+        "note": "A wrong photograph"
+      },
+      "w3": {
+        "against": [
+          "w2"
+        ],
+        "note": "First morning in the bakery"
+      },
+      "w4": {
+        "against": [
+          "w3"
+        ],
+        "note": "The walk back and the iron gate"
+      },
+      "w5": {
+        "against": [
+          "w4"
+        ],
+        "note": "A glance at the queue"
+      },
+      "w6": {
+        "against": [
+          "w4"
+        ],
+        "note": "An old family habit"
+      },
+      "w7": {
+        "against": [
+          "w4"
+        ],
+        "note": "The sergeant stops Oskar"
+      },
+      "w8": {
+        "against": [
+          "w5",
+          "w7"
+        ],
+        "note": "Both interventions"
+      },
+      "w9": {
+        "against": [
+          "w5"
+        ],
+        "note": "Stefan claims the name"
+      },
+      "w10": {
+        "against": [
+          "w9"
+        ],
+        "note": "Leave the queue undescribed at the call"
+      },
+      "w11": {
+        "against": [
+          "w9"
+        ],
+        "note": "First visit from St Anne’s"
+      },
+      "w12": {
+        "against": [
+          "w9"
+        ],
+        "note": "A clarinet and an assessment"
+      },
+      "w13": {
+        "against": [
+          "w10",
+          "w12"
+        ],
+        "note": "Same visit with the glance absent forty years earlier"
+      },
+      "w14": {
+        "against": [
+          "w12"
+        ],
+        "note": "How often she has done it"
+      },
+      "w15": {
+        "against": [
+          "w13",
+          "w14"
+        ],
+        "note": "Same admission without the glance"
+      },
+      "w16": {
+        "against": [
+          "w12"
+        ],
+        "note": "A late correction of the day"
+      }
+    }
+  },
+  {
+    "key": "channel",
+    "title": "The protest",
+    "display": [
+      "s8",
+      "s9",
+      "s10",
+      "s0"
+    ],
+    "drafts": {
+      "s0": {
+        "against": [],
+        "note": "The race as seen from second place"
+      },
+      "s1": {
+        "against": [
+          "s0"
+        ],
+        "note": "An old column in the results book"
+      },
+      "s2": {
+        "against": [
+          "s0",
+          "s1"
+        ],
+        "note": "How her sister swims"
+      },
+      "s3": {
+        "against": [
+          "s2"
+        ],
+        "note": "Cost of the missed breath and the rule on the ladder"
+      },
+      "s4": {
+        "against": [
+          "s3"
+        ],
+        "note": "A grin in the water"
+      },
+      "s5": {
+        "against": [
+          "s3"
+        ],
+        "note": "A principled objection and an honourable conclusion"
+      },
+      "s6": {
+        "against": [
+          "s3"
+        ],
+        "note": "Watching from the boat"
+      },
+      "s7": {
+        "against": [
+          "s3"
+        ],
+        "note": "The grip"
+      },
+      "s8": {
+        "against": [
+          "s7"
+        ],
+        "note": "Finding space on the rung"
+      },
+      "s9": {
+        "against": [
+          "s8"
+        ],
+        "note": "A grin in place of the breath"
+      },
+      "s10": {
+        "against": [
+          "s8"
+        ],
+        "note": "An honourable last line alone"
+      }
+    }
+  },
+  {
+    "key": "interval",
+    "title": "The page turner",
+    "display": [
+      "p12",
+      "p13",
+      "p2",
+      "p0"
+    ],
+    "drafts": {
+      "p0": {
+        "against": [],
+        "note": "Earlier source, STENDHAL 01, P8"
+      },
+      "p1": {
+        "against": [
+          "p0"
+        ],
+        "note": "Holding the note"
+      },
+      "p2": {
+        "against": [
+          "p1"
+        ],
+        "note": "The teacher and the hand under a thigh"
+      },
+      "p3": {
+        "against": [
+          "p2"
+        ],
+        "note": "A delay before the hand returns"
+      },
+      "p4": {
+        "against": [
+          "p1",
+          "p3"
+        ],
+        "note": "Breathing together"
+      },
+      "p5": {
+        "against": [
+          "p4"
+        ],
+        "note": "Time to turn with the right hand"
+      },
+      "p6": {
+        "against": [
+          "p5"
+        ],
+        "note": "Clara leads"
+      },
+      "p7": {
+        "against": [
+          "p5"
+        ],
+        "note": "No judge and no half page"
+      },
+      "p8": {
+        "against": [
+          "p5"
+        ],
+        "note": "The missed note is audible"
+      },
+      "p9": {
+        "against": [
+          "p8"
+        ],
+        "note": "Clara gives the cue"
+      },
+      "p10": {
+        "against": [
+          "p8"
+        ],
+        "note": "The page turn gets its own paragraph"
+      },
+      "p11": {
+        "against": [
+          "p9",
+          "p10"
+        ],
+        "note": "Clara gives the cue in the reading copy"
+      },
+      "p12": {
+        "against": [
+          "p10"
+        ],
+        "note": "A free hand and a clearer entry for the tune"
+      },
+      "p13": {
+        "against": [
+          "p11",
+          "p12"
+        ],
+        "note": "The same phrasing with Clara in charge"
+      }
+    }
+  }
+]

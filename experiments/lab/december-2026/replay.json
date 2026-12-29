@@ -1,0 +1,80 @@
+[
+  {
+    "drafts": [
+      "before",
+      "after"
+    ],
+    "sha256": [
+      "684fd47368ccc9e1e141db59f52b8ca79847d5530c900bd0ba17dd761fc5e3df",
+      "a1cbb30e4a272b88a17e0c9e30bb36d3b637a4b78b8c6b06ade889abba8eabf6"
+    ],
+    "reconsider": []
+  },
+  {
+    "drafts": [
+      "before",
+      "removed"
+    ],
+    "sha256": [
+      "684fd47368ccc9e1e141db59f52b8ca79847d5530c900bd0ba17dd761fc5e3df",
+      "d4bf0dafa56f59b1e17e2359c75087ad0fef28a1921798ef566443d2db5c56d7"
+    ],
+    "reconsider": []
+  },
+  {
+    "drafts": [
+      "day1",
+      "day2"
+    ],
+    "sha256": [
+      "1888eb01e3b4357eb188440f2256ad3899207e981e5908b728b1772973071fb2",
+      "5f53bf58f065f701b2a28a9302a8eeb8ab48d539ef76207ad81103edb10ed198"
+    ],
+    "reconsider": []
+  },
+  {
+    "drafts": [
+      "early12",
+      "late12"
+    ],
+    "sha256": [
+      "3ebc780f58a629e6f6ae5998253364d220cddf5df0bd041f1a9f12e70d369f02",
+      "5e6bf4b18b1fd09a383296fc8d9ab69f91f2d0e416926391dd7cf0311403fc9a"
+    ],
+    "reconsider": [
+      {
+        "id": "pleasure",
+        "changes": [
+          "after the playing / no longer matched",
+          "after the smile / newly matched"
+        ],
+        "question": "What has Clara just heard when she insults the other pianist?",
+        "revisit": "Read the whole exchange aloud with an entirely sincere smile. Try letting the artist ask the other pianist a technical question instead.",
+        "also": []
+      },
+      {
+        "id": "risk",
+        "changes": [
+          "Clara waits / different approach"
+        ],
+        "question": "Is the girl who first follows Clara capable of leading her?",
+        "revisit": "Carry the pause through the wrong notes and the second page turn. Reconsider the opening rivalry if the pause now sounds like defiance.",
+        "also": []
+      },
+      {
+        "id": "early-turn",
+        "changes": [
+          "spoken offer / different approach",
+          "spoken offer / different intervening text"
+        ],
+        "question": "Does doing the girl's job for her amount to asking her to stay?",
+        "revisit": "Read the last paragraph both as an invitation and as a dismissal. Go back to who chose the helper. Let the next attempt change the offer.",
+        "also": [
+          "risk",
+          "following",
+          "pleasure"
+        ]
+      }
+    ]
+  }
+]

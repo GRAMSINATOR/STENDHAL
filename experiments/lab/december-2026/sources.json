@@ -1,0 +1,1118 @@
+[
+  {
+    "archive": "STENDHAL-01-studio.zip",
+    "sha256": "3cfd9b89029f7ef3144f730d02be9af0bc95e507a638aec46146cbed5595ae9f",
+    "members": [
+      {
+        "source": "STENDHAL-01/README.md",
+        "file": "study/README.md",
+        "bytes": 3118,
+        "sha256": "c887c2b5e788ec875138534832cc4ff22e5bec9c3f0ea94ef68bc7084d9c49f3"
+      },
+      {
+        "source": "STENDHAL-01/index.json",
+        "file": "study/index.json",
+        "bytes": 1465,
+        "sha256": "a1e404c30ce67789dd0f27f1daead265c15aa356dc19317cdf16df3e4eab699d"
+      },
+      {
+        "source": "STENDHAL-01/leaves/a1.txt",
+        "file": "study/leaves/a1.txt",
+        "bytes": 294,
+        "sha256": "2ce99f9c092bc7a2617733b2466ecd28f2b9e0040493f52f4f117242dc3a8aee"
+      },
+      {
+        "source": "STENDHAL-01/leaves/a2.txt",
+        "file": "study/leaves/a2.txt",
+        "bytes": 366,
+        "sha256": "14d444cb6efc1eeeef536c2d6cafd05f71a970c9f454bb21ab31156fb22b5351"
+      },
+      {
+        "source": "STENDHAL-01/leaves/a3.txt",
+        "file": "study/leaves/a3.txt",
+        "bytes": 536,
+        "sha256": "c50b5f05554bffeb84320cc0d61c0d3b6a8b7f0f7131749be8f0763d9f7ef714"
+      },
+      {
+        "source": "STENDHAL-01/leaves/a4.txt",
+        "file": "study/leaves/a4.txt",
+        "bytes": 794,
+        "sha256": "77df2e56649d123894410d159247f956610daf3b993d218d39dbfebae819dc42"
+      },
+      {
+        "source": "STENDHAL-01/leaves/a5.txt",
+        "file": "study/leaves/a5.txt",
+        "bytes": 797,
+        "sha256": "bcb2c5a0ff59f6c1aa03e9e2477128ddede782895b9df5ef3a9f36df3d1a420b"
+      },
+      {
+        "source": "STENDHAL-01/leaves/a6.txt",
+        "file": "study/leaves/a6.txt",
+        "bytes": 795,
+        "sha256": "48d9ba3bde81f9f8946108c299ea7810354861024cd764275f9c22585065b0c7"
+      },
+      {
+        "source": "STENDHAL-01/leaves/a7.txt",
+        "file": "study/leaves/a7.txt",
+        "bytes": 703,
+        "sha256": "b64bb49209df769e9d0c389abfbb1bf66caf491af965a0170c9b1c12b6831b55"
+      },
+      {
+        "source": "STENDHAL-01/leaves/c1.txt",
+        "file": "study/leaves/c1.txt",
+        "bytes": 432,
+        "sha256": "a0cfec4b779934c6a3f3cbf6cd8a6372f0b5d020601e07f7fec5db8bdf9fd18d"
+      },
+      {
+        "source": "STENDHAL-01/leaves/c2.txt",
+        "file": "study/leaves/c2.txt",
+        "bytes": 367,
+        "sha256": "29186e8233ce3d0fb3f67df7f5f05e43ab7fa200f3c365128dad483f9afc3a3a"
+      },
+      {
+        "source": "STENDHAL-01/leaves/c3.txt",
+        "file": "study/leaves/c3.txt",
+        "bytes": 356,
+        "sha256": "b57bb8a76d5265790ebb56f51c9d496578ff33e324600082b752665c8482423f"
+      },
+      {
+        "source": "STENDHAL-01/leaves/c4.txt",
+        "file": "study/leaves/c4.txt",
+        "bytes": 351,
+        "sha256": "958426e9e000adbe625f250bff5b9d78cbb0bfbc7f5e002d22cf5a3720cf51fa"
+      },
+      {
+        "source": "STENDHAL-01/leaves/c5.txt",
+        "file": "study/leaves/c5.txt",
+        "bytes": 388,
+        "sha256": "365fa2a5f8d1677fe3530a13203f08601600c64e41e9469e0d77e6985bed19d9"
+      },
+      {
+        "source": "STENDHAL-01/leaves/c6.txt",
+        "file": "study/leaves/c6.txt",
+        "bytes": 356,
+        "sha256": "1246638c471e8b081b72d0ec9901c14df05c77829091e2fb5eb60020aa68dc06"
+      },
+      {
+        "source": "STENDHAL-01/leaves/f1.txt",
+        "file": "study/leaves/f1.txt",
+        "bytes": 507,
+        "sha256": "c16a1dc7a8935d5e4b7a8bf9f7114a1654a722a92a5669eebcb529f42db0bdc4"
+      },
+      {
+        "source": "STENDHAL-01/leaves/f10.txt",
+        "file": "study/leaves/f10.txt",
+        "bytes": 1748,
+        "sha256": "a6cac163672118ccd86db334054b0d51f5bf2d55bbf9531c8c49bb2373852a31"
+      },
+      {
+        "source": "STENDHAL-01/leaves/f11.txt",
+        "file": "study/leaves/f11.txt",
+        "bytes": 1748,
+        "sha256": "1f43e9d31f727de1980d90bba8155c1de40b15149b7719895ed7222a808c77a2"
+      },
+      {
+        "source": "STENDHAL-01/leaves/f2.txt",
+        "file": "study/leaves/f2.txt",
+        "bytes": 452,
+        "sha256": "a8a6ad27d6c937b90a975c6edd4fe1b4f74d5c7fd9848181c8ae3fe57f278610"
+      },
+      {
+        "source": "STENDHAL-01/leaves/f3.txt",
+        "file": "study/leaves/f3.txt",
+        "bytes": 771,
+        "sha256": "c251270c2935f0ada5d659021d5c353d748c9c4a4ef425a59feeeb77ad0b7613"
+      },
+      {
+        "source": "STENDHAL-01/leaves/f4.txt",
+        "file": "study/leaves/f4.txt",
+        "bytes": 853,
+        "sha256": "21ba199f3f78d24655118a892c4130c995602e3c1fd99c863fc4b3590072f261"
+      },
+      {
+        "source": "STENDHAL-01/leaves/f5.txt",
+        "file": "study/leaves/f5.txt",
+        "bytes": 688,
+        "sha256": "de0ea2de0b14f74d49d424f228fc19602f44cdd028308215b70cf90611cd53e4"
+      },
+      {
+        "source": "STENDHAL-01/leaves/f6.txt",
+        "file": "study/leaves/f6.txt",
+        "bytes": 871,
+        "sha256": "cb1918e2893f3511c3a1d28db03823b5d2dbf42ebb62c2ff15878fdd460e9dd4"
+      },
+      {
+        "source": "STENDHAL-01/leaves/f7.txt",
+        "file": "study/leaves/f7.txt",
+        "bytes": 865,
+        "sha256": "7b1087946a3546a1cf60dfb0a24262e026dff9b673f97717705ff562df156d3d"
+      },
+      {
+        "source": "STENDHAL-01/leaves/f8.txt",
+        "file": "study/leaves/f8.txt",
+        "bytes": 1713,
+        "sha256": "3e08f93d2667c26f19c0a45b64ef144d21ae7dc3804dbaf9d7ea8a18413f225a"
+      },
+      {
+        "source": "STENDHAL-01/leaves/f9.txt",
+        "file": "study/leaves/f9.txt",
+        "bytes": 1748,
+        "sha256": "4ed6286e71d752350249ea82d14647cef0ac66699a7e1e42daeaa8cf12a7e5d5"
+      },
+      {
+        "source": "STENDHAL-01/leaves/h1.txt",
+        "file": "study/leaves/h1.txt",
+        "bytes": 263,
+        "sha256": "f5fecf8d89b608beb646eba51a664a53748008db150621f31b0442b720b9580e"
+      },
+      {
+        "source": "STENDHAL-01/leaves/h2.txt",
+        "file": "study/leaves/h2.txt",
+        "bytes": 175,
+        "sha256": "7bcae61d7e0e8cdf06fb76ed09db669cbba7a10a91c2ad155082a30cc8ebe9d4"
+      },
+      {
+        "source": "STENDHAL-01/leaves/h3.txt",
+        "file": "study/leaves/h3.txt",
+        "bytes": 193,
+        "sha256": "4b6774099edc94876dbeaf71e665ab2e8ed1af73b7953d19888dc58815796d1d"
+      },
+      {
+        "source": "STENDHAL-01/leaves/h4.txt",
+        "file": "study/leaves/h4.txt",
+        "bytes": 169,
+        "sha256": "57b578ed349b41e09467ebce3b78617d01a304ce172528f90cc29dd6c34b5011"
+      },
+      {
+        "source": "STENDHAL-01/leaves/h5.txt",
+        "file": "study/leaves/h5.txt",
+        "bytes": 162,
+        "sha256": "5bdc208700fd57dc80aa531b24ca31c000c5345ff95738ecd866c3cfcb973962"
+      },
+      {
+        "source": "STENDHAL-01/leaves/h6.txt",
+        "file": "study/leaves/h6.txt",
+        "bytes": 193,
+        "sha256": "103707b149a653091ac080947983bf78daa12d70a863a576aadd08e8de983f94"
+      },
+      {
+        "source": "STENDHAL-01/leaves/p1.txt",
+        "file": "study/leaves/p1.txt",
+        "bytes": 782,
+        "sha256": "910ce1104ac1a32870c1db31b4ba30a2eaf5f99137e0409979e555fcce47264f"
+      },
+      {
+        "source": "STENDHAL-01/leaves/p2.txt",
+        "file": "study/leaves/p2.txt",
+        "bytes": 503,
+        "sha256": "ddafad8603cef550dcd994386731b10d2ac515c6e9013613857dd97aaa8759cf"
+      },
+      {
+        "source": "STENDHAL-01/leaves/p3.txt",
+        "file": "study/leaves/p3.txt",
+        "bytes": 742,
+        "sha256": "be03a4bd50ef9878ec63e9d4a93edca0f32cbc77f1024ce6f781477c0667e62b"
+      },
+      {
+        "source": "STENDHAL-01/leaves/p4.txt",
+        "file": "study/leaves/p4.txt",
+        "bytes": 808,
+        "sha256": "587b990b2a08455493465f88c335613c98c02bcc990594f8c2d1c83f8c785163"
+      },
+      {
+        "source": "STENDHAL-01/leaves/p5.txt",
+        "file": "study/leaves/p5.txt",
+        "bytes": 766,
+        "sha256": "2dd58b305abfd9012cf0e4ac7b1af578d3957b84c253db69e4ed0e9a45f048e7"
+      },
+      {
+        "source": "STENDHAL-01/leaves/p6.txt",
+        "file": "study/leaves/p6.txt",
+        "bytes": 780,
+        "sha256": "0f14c8f6e45eb56d736e6a238b420feed8d1fbff7ca5a12f515b88b2debb25f9"
+      },
+      {
+        "source": "STENDHAL-01/leaves/p7.txt",
+        "file": "study/leaves/p7.txt",
+        "bytes": 864,
+        "sha256": "8b45380475eec047748ca70e28ecc576a68f7ce6776439a5381b7e2c3d201f5e"
+      },
+      {
+        "source": "STENDHAL-01/leaves/p8.txt",
+        "file": "study/leaves/p8.txt",
+        "bytes": 822,
+        "sha256": "3ceed48bc0c3989a64da1600dce707638136e014b73281f028df8c2dcfe98551"
+      },
+      {
+        "source": "STENDHAL-01/leaves/p9.txt",
+        "file": "study/leaves/p9.txt",
+        "bytes": 808,
+        "sha256": "7792abdbe172f7dcec1e97d0c931f456c307afd9fb10540e6376ca27c5c75971"
+      },
+      {
+        "source": "STENDHAL-01/leaves/t1.txt",
+        "file": "study/leaves/t1.txt",
+        "bytes": 773,
+        "sha256": "dd460bd60a33021cbf724ea5337cdafb9366df84a754837bde99c89cbdf19905"
+      },
+      {
+        "source": "STENDHAL-01/leaves/t2.txt",
+        "file": "study/leaves/t2.txt",
+        "bytes": 413,
+        "sha256": "a05639472d04918d733eb00cfd679394ce3de81f3b101caf80ecea6e56dcb21e"
+      },
+      {
+        "source": "STENDHAL-01/leaves/t3.txt",
+        "file": "study/leaves/t3.txt",
+        "bytes": 649,
+        "sha256": "f11abc52452ef2383186f1691816f3e896f9d2479c1d404c9c287db0d9f92e64"
+      },
+      {
+        "source": "STENDHAL-01/leaves/t4.txt",
+        "file": "study/leaves/t4.txt",
+        "bytes": 1049,
+        "sha256": "6dfcbb5a337772ca8954a3494e6f8c3cf618d805f03348b3edad4e3fc7cb6591"
+      },
+      {
+        "source": "STENDHAL-01/leaves/t5.txt",
+        "file": "study/leaves/t5.txt",
+        "bytes": 1367,
+        "sha256": "db348c2bc9629d4438c6ec98f3556abb089af352f87057018fcde4ef0dd00c21"
+      },
+      {
+        "source": "STENDHAL-01/leaves/t6.txt",
+        "file": "study/leaves/t6.txt",
+        "bytes": 1503,
+        "sha256": "dc0e00d8493ac59d580b5da4f4bc6606486e6deb00ff557fc4cecb6844cfafcf"
+      },
+      {
+        "source": "STENDHAL-01/leaves/t7.txt",
+        "file": "study/leaves/t7.txt",
+        "bytes": 1558,
+        "sha256": "a1b5cec13035b2e2cc1ced723dfb0f552ac2491cbd47af245089d169220980cf"
+      },
+      {
+        "source": "STENDHAL-01/leaves/t8.txt",
+        "file": "study/leaves/t8.txt",
+        "bytes": 1433,
+        "sha256": "803830fa761e1814382a18599b2806d8b80ff41b2918a3f89c766633a4718864"
+      },
+      {
+        "source": "STENDHAL-01/leaves/t9.txt",
+        "file": "study/leaves/t9.txt",
+        "bytes": 1395,
+        "sha256": "a97b55da3b1ff316c994a01c79ad4c5dd8f7a54c9d34a6400d46f0f5c4d2a7d7"
+      },
+      {
+        "source": "STENDHAL-01/margins/a.md",
+        "file": "study/margins/a.md",
+        "bytes": 2097,
+        "sha256": "47f75e7b642ccb0837e70ad03d87b339ed4d9c0bd6820be1bcd325df9ca58a14"
+      },
+      {
+        "source": "STENDHAL-01/margins/c.md",
+        "file": "study/margins/c.md",
+        "bytes": 2092,
+        "sha256": "f78a5e7904a10e808e4dc3959284b60f154a43301d33e5748327f975dc85f600"
+      },
+      {
+        "source": "STENDHAL-01/margins/f.md",
+        "file": "study/margins/f.md",
+        "bytes": 2287,
+        "sha256": "de5673a1fc61bae78d08eff1704d0639fec31fe5d7dfe75ebbaca41a085058ca"
+      },
+      {
+        "source": "STENDHAL-01/margins/h.md",
+        "file": "study/margins/h.md",
+        "bytes": 2118,
+        "sha256": "ad3ac8d9fb18704235dfc68181f0eafb05aa972cea775017a028a5a189852ca9"
+      },
+      {
+        "source": "STENDHAL-01/margins/p.md",
+        "file": "study/margins/p.md",
+        "bytes": 2665,
+        "sha256": "64f2ba7de18885a0d377b93744f4aae22eaabe4d18b1f6a7d16ca46d182814ae"
+      },
+      {
+        "source": "STENDHAL-01/margins/t.md",
+        "file": "study/margins/t.md",
+        "bytes": 2196,
+        "sha256": "763c04a1b733f9d438a0143821d3edce3cdd62c03989fad0cc9695bf20675e72"
+      },
+      {
+        "source": "STENDHAL-01/sources/01-Flaubert.md",
+        "file": "study/sources/01-Flaubert.md",
+        "bytes": 3423,
+        "sha256": "63af788f14f64852e1d31e918333002938ebf834c926d99d54aa11bd429a05ea"
+      },
+      {
+        "source": "STENDHAL-01/sources/02-Austen.md",
+        "file": "study/sources/02-Austen.md",
+        "bytes": 3410,
+        "sha256": "a72f4b3d4f56e4466054a8f7b49f4220e586230dd5b6aacf8b75081c542cdb61"
+      },
+      {
+        "source": "STENDHAL-01/sources/03-Material.md",
+        "file": "study/sources/03-Material.md",
+        "bytes": 3470,
+        "sha256": "464135d65de80b700af26da01001a7bdaaf30d64696f359189100790b282156e"
+      },
+      {
+        "source": "STENDHAL-01/sources/04-Listener.md",
+        "file": "study/sources/04-Listener.md",
+        "bytes": 3437,
+        "sha256": "2c877da525e19a5f3d17811613df600827afee99cfe3630adbb2a7b6a081fa50"
+      },
+      {
+        "source": "STENDHAL-01/sources/05-Writer.md",
+        "file": "study/sources/05-Writer.md",
+        "bytes": 2999,
+        "sha256": "25e1c0a0625a90d7aa97269a53da6936f7695e2d1a5db169629b8888c386d973"
+      },
+      {
+        "source": "STENDHAL-01/sources/06-Lineage.md",
+        "file": "study/sources/06-Lineage.md",
+        "bytes": 4526,
+        "sha256": "4a9b080b9d77e94edd5ec65805e1b5f6d64477a8775692decc5deb5d74e0df61"
+      },
+      {
+        "source": "STENDHAL-01/studio/SKILL.md",
+        "file": "study/studio/SKILL.md",
+        "bytes": 4928,
+        "sha256": "22e81947b74af6e4d5c303f4903e28566c12839e467caf8923088ab5162f51e7"
+      },
+      {
+        "source": "STENDHAL-01/studio/desk.py",
+        "file": "study/studio/desk.py",
+        "bytes": 2166,
+        "sha256": "9d4454a635327865235e8970208a95f910acb1295e1746c689d960200a75d867"
+      },
+      {
+        "source": "STENDHAL-01/studio/edition.py",
+        "file": "study/studio/edition.py",
+        "bytes": 3245,
+        "sha256": "4a729a9bb305129030452e73f842e371fe0cff215408169efad58210b33104f9"
+      },
+      {
+        "source": "STENDHAL-01/studio/fieldbook.md",
+        "file": "study/studio/fieldbook.md",
+        "bytes": 4946,
+        "sha256": "449110ff4ae6df68619642bfc2878a8ae101443e1e92c3ee6d9cb4551070ad94"
+      },
+      {
+        "source": "STENDHAL-01/studio/page.html",
+        "file": "study/studio/page.html",
+        "bytes": 1505,
+        "sha256": "cead355af7c9eb657fe85bbb0ee104a90f7db8adbd7112518f9643524cea551f"
+      },
+      {
+        "source": "STENDHAL-01/studio/reader.js",
+        "file": "study/studio/reader.js",
+        "bytes": 3178,
+        "sha256": "c7fbc921c4cc57cbb753c3f97951b38d44d8e01284cb2fb0deda292fd7257c29"
+      },
+      {
+        "source": "STENDHAL-01/studio/style.css",
+        "file": "study/studio/style.css",
+        "bytes": 4629,
+        "sha256": "662aa818032f3570de652f9f679ad8a3916a44051da8cf1dfc61e9b8eb645917"
+      },
+      {
+        "source": "STENDHAL-01/studio/test_study.py",
+        "file": "study/studio/test_study.py",
+        "bytes": 2123,
+        "sha256": "b071f4d31bf7399f2cd0c9d784e98830905551272241675409f5fab6de810b56"
+      }
+    ]
+  },
+  {
+    "archive": "STENDHAL-02-studio.zip",
+    "sha256": "6d499b66bf6019adf46d570600274e19fb98f7f2865c0ab3e90fed37486f0a24",
+    "members": [
+      {
+        "source": "STENDHAL-02-studio/README.md",
+        "file": "second/README.md",
+        "bytes": 4491,
+        "sha256": "6ab02b89e1f40d4e9cc16e0345828879896044879f189047db8addb948e77837"
+      },
+      {
+        "source": "STENDHAL-02-studio/index.json",
+        "file": "second/index.json",
+        "bytes": 9271,
+        "sha256": "896c1eeea3422a656fca6ed89ff824c19fc43bf982cacd763067f41ceb42538b"
+      },
+      {
+        "source": "STENDHAL-02-studio/notes/after.md",
+        "file": "second/notes/after.md",
+        "bytes": 2487,
+        "sha256": "b3613fc9add5603656ec748e26c88ea87ab75de33ad42e7394cbcb7c82c74b10"
+      },
+      {
+        "source": "STENDHAL-02-studio/notes/breakfast.md",
+        "file": "second/notes/breakfast.md",
+        "bytes": 2790,
+        "sha256": "35e47faa74210da8cb450c231ff2cc5dba8853dce6715519e1a3d36b98e0ada9"
+      },
+      {
+        "source": "STENDHAL-02-studio/notes/channel.md",
+        "file": "second/notes/channel.md",
+        "bytes": 1673,
+        "sha256": "f0f430810c1aac6299ceb1f0b839dc8f463f522bcd36cae5fb7f889d67cf90f6"
+      },
+      {
+        "source": "STENDHAL-02-studio/notes/interval.md",
+        "file": "second/notes/interval.md",
+        "bytes": 1565,
+        "sha256": "03c710df5716bcdde2e4258a9b3ddcb527a62e8d9bbf65da7c1d684884f373e2"
+      },
+      {
+        "source": "STENDHAL-02-studio/notes/windows.md",
+        "file": "second/notes/windows.md",
+        "bytes": 2269,
+        "sha256": "bb4e4af919381d1526ab4f33302415c56bab34b68f29af13909648c044894de4"
+      },
+      {
+        "source": "STENDHAL-02-studio/reading.txt",
+        "file": "second/reading.txt",
+        "bytes": 8501,
+        "sha256": "6212a9e6e28a27e75e63ed9f23c786f024bd1d97c22a5ea28ca158aec4cc5e36"
+      },
+      {
+        "source": "STENDHAL-02-studio/sources.md",
+        "file": "second/sources.md",
+        "bytes": 3005,
+        "sha256": "608f0d2e143297eccb2fa06fbd686f002505e7c2acbfc1dcca0f197865e4fa27"
+      },
+      {
+        "source": "STENDHAL-02-studio/studio/SKILL.md",
+        "file": "second/studio/SKILL.md",
+        "bytes": 5530,
+        "sha256": "ef951078eba4908969307966f1795ec32a4d054da892d768684c52eba4a525a1"
+      },
+      {
+        "source": "STENDHAL-02-studio/studio/desk.py",
+        "file": "second/studio/desk.py",
+        "bytes": 4566,
+        "sha256": "91cd0de9345045071885ae721c4b0cad24b2fcd8fcb05f43ce39f85e9e1ff332"
+      },
+      {
+        "source": "STENDHAL-02-studio/studio/edition.py",
+        "file": "second/studio/edition.py",
+        "bytes": 4810,
+        "sha256": "5bd2c05159ee6046a4aa142394794fa7987306fb7c4b2fe8b5ea3a249515368c"
+      },
+      {
+        "source": "STENDHAL-02-studio/studio/next.md",
+        "file": "second/studio/next.md",
+        "bytes": 2414,
+        "sha256": "e387a5297d75f788ac452b29abe86c5e82763fcc79428e7740322666e106216e"
+      },
+      {
+        "source": "STENDHAL-02-studio/studio/reading.css",
+        "file": "second/studio/reading.css",
+        "bytes": 4875,
+        "sha256": "f10cd2426e7e9d46f679587b7bed4e7da7e67dfa9787c0eb93322c29f758b59f"
+      },
+      {
+        "source": "STENDHAL-02-studio/studio/test_study.py",
+        "file": "second/studio/test_study.py",
+        "bytes": 7206,
+        "sha256": "f2ac789a72803d55d9a25b5c66a817b23cab15c9e13c01144456c3e58f4bf372"
+      },
+      {
+        "source": "STENDHAL-02-studio/studio/thread.json",
+        "file": "second/studio/thread.json",
+        "bytes": 3999,
+        "sha256": "039ee47eba7ebf9f721f576caaf1527b02ffc462db66284695e746e4f5b48296"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b0.txt",
+        "file": "second/works/breakfast/b0.txt",
+        "bytes": 1444,
+        "sha256": "a62eeee60dc7f3aab2655c35b5e1ab00329a0dc8b394c5f7c8d9e1b12ffaaf96"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b1.txt",
+        "file": "second/works/breakfast/b1.txt",
+        "bytes": 1404,
+        "sha256": "9c89dff191edf4621c691bf2af3b470e8d5df9409e4dfc5a784f3e81f4deb6dc"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b10.txt",
+        "file": "second/works/breakfast/b10.txt",
+        "bytes": 1626,
+        "sha256": "d64a23705526fb03ae80f1694e3f21e119be0f967a273be0024e62634621c5a5"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b11.txt",
+        "file": "second/works/breakfast/b11.txt",
+        "bytes": 1558,
+        "sha256": "ecdaac9341e2fe52ff6f1d460e64a49980377210ee4704b84f08c08dbe54b2c8"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b12.txt",
+        "file": "second/works/breakfast/b12.txt",
+        "bytes": 1541,
+        "sha256": "2bfa278d430ef3b9f0227b093409f7c09b5ed4650f8d5ac8f3e97e45b4d72b91"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b13.txt",
+        "file": "second/works/breakfast/b13.txt",
+        "bytes": 1526,
+        "sha256": "4877db5a8a4af26ff4e582efe7c71d2a37cabf345fa3d35201fa820a1882ace6"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b16.txt",
+        "file": "second/works/breakfast/b16.txt",
+        "bytes": 1511,
+        "sha256": "b522af2c68aafd09e5406a8d129554cfc9587ba47bd810bf706ea19fcf04d1ae"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b17.txt",
+        "file": "second/works/breakfast/b17.txt",
+        "bytes": 1561,
+        "sha256": "bcd4ba2d852278ce2458f45c48f05468e401dc45c2182aa3b6de089f98d95c19"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b18.txt",
+        "file": "second/works/breakfast/b18.txt",
+        "bytes": 1595,
+        "sha256": "986802b7a4932996c67774b613db5bca25ad9aa37ef4a9432edb07b74a0fff05"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b19.txt",
+        "file": "second/works/breakfast/b19.txt",
+        "bytes": 1603,
+        "sha256": "1a1a72336a55a4ae8b3cb6bbaa9664d3e8f7e7b5e107c59711f1e178145d8844"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b2.txt",
+        "file": "second/works/breakfast/b2.txt",
+        "bytes": 1486,
+        "sha256": "2c2e3e460b2bc6530cc3cc68c249e074c949c17d8eacf50d562f04a0bfbb32ea"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b20.txt",
+        "file": "second/works/breakfast/b20.txt",
+        "bytes": 1593,
+        "sha256": "3d141fdb4d1fc3e62eeddc467a7e3c26edbfc5572dcebf9c5d9b37b94a2084e1"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b21.txt",
+        "file": "second/works/breakfast/b21.txt",
+        "bytes": 1636,
+        "sha256": "6a713f738fde2492959c91fb3293e7e4f7ab90fce87ff9ecd81fd3869bad9a7f"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b22.txt",
+        "file": "second/works/breakfast/b22.txt",
+        "bytes": 1613,
+        "sha256": "46dff3cf35f89c6986317e189d35b806ca3bc0118518a5fbe950df2eabb4efbf"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b23.txt",
+        "file": "second/works/breakfast/b23.txt",
+        "bytes": 1612,
+        "sha256": "51b3fb0a000b044734a7c678832713605e047d474bcbbb70e2a98a19cb6be8ad"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b24.txt",
+        "file": "second/works/breakfast/b24.txt",
+        "bytes": 1614,
+        "sha256": "7c8a464398670f2daaf6ff64f0e370fc0821dadb77b1f5ba6f492477ab0063a3"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b25.txt",
+        "file": "second/works/breakfast/b25.txt",
+        "bytes": 1630,
+        "sha256": "ce3467199cc7f9db4145308a806e8e97e65f02b9497bf5b5fdeca0aac04c90f8"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b26.txt",
+        "file": "second/works/breakfast/b26.txt",
+        "bytes": 1636,
+        "sha256": "af0bb7779fc033e95b8b0f5cec48b8089408494287fb1c39440cc4bdb80889e5"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b27.txt",
+        "file": "second/works/breakfast/b27.txt",
+        "bytes": 1594,
+        "sha256": "45c4e1373db7c4027d538bacbf4729273534354ca16678a7f13da88f2948686e"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b28.txt",
+        "file": "second/works/breakfast/b28.txt",
+        "bytes": 1712,
+        "sha256": "8b9289039a3ddfa607a3aa27256990862581fa9cc74719e26ca5a061ab85b1ee"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b29.txt",
+        "file": "second/works/breakfast/b29.txt",
+        "bytes": 1632,
+        "sha256": "4bba76db326d5f417fd1f2fcfd9768b6f1b29c29d8ec9ea19a1554e64cde15ad"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b3.txt",
+        "file": "second/works/breakfast/b3.txt",
+        "bytes": 1459,
+        "sha256": "83f582f3984feb28768c70789cbe0419d4e7258bc9b55803818a0994fe96c8ea"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b30.txt",
+        "file": "second/works/breakfast/b30.txt",
+        "bytes": 1631,
+        "sha256": "f8af3f47bcca1848faadaba686b7b0dad7f91e6906ddf0211cda703ecaa4a70f"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b31.txt",
+        "file": "second/works/breakfast/b31.txt",
+        "bytes": 801,
+        "sha256": "fd68cae8a815f7b5b57b4856cff25e0e4907b08d2d7e4d00fce23d40a00e7b26"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b4.txt",
+        "file": "second/works/breakfast/b4.txt",
+        "bytes": 1504,
+        "sha256": "cebeb496e61e43172735d3eb255c28d28b188c1f228bb1e82046a06065e389d0"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b5.txt",
+        "file": "second/works/breakfast/b5.txt",
+        "bytes": 1484,
+        "sha256": "4c298d9f94ba4c40669a92588edbe6f552d65aaf4e821b84cfdd317ed0126cab"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b6.txt",
+        "file": "second/works/breakfast/b6.txt",
+        "bytes": 1526,
+        "sha256": "ec090372ae7b2623f58f31ef57b803a7213c8be095db1a6f172166e0f1241b00"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b7.txt",
+        "file": "second/works/breakfast/b7.txt",
+        "bytes": 1521,
+        "sha256": "895e3e7626aee9939e3b86170af1e8108cba2100c39ad6c502a3c263f3eb45ea"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b8.txt",
+        "file": "second/works/breakfast/b8.txt",
+        "bytes": 1546,
+        "sha256": "8b16c0d94374d8735d68b479d0494487106f521eb2ad387fe0f7f55e00ba08a5"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/breakfast/b9.txt",
+        "file": "second/works/breakfast/b9.txt",
+        "bytes": 1548,
+        "sha256": "b8875246783d9e65bd289ba00b36bb6ee8f3e821e4d8e61a7afc9f3d091f759c"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/channel/s0.txt",
+        "file": "second/works/channel/s0.txt",
+        "bytes": 1989,
+        "sha256": "51c0abe3bf4057eb18cac4ce4fce2bde5f17bb7b869ec4c529723ba07212ddbc"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/channel/s1.txt",
+        "file": "second/works/channel/s1.txt",
+        "bytes": 1941,
+        "sha256": "b782d86817828a0275ed35ab6ba962316f6f6e6201a7aec5c567b9cc09e697b1"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/channel/s10.txt",
+        "file": "second/works/channel/s10.txt",
+        "bytes": 2193,
+        "sha256": "3f29d69f983cb9fbf89b0fb1fb4cb53f1502e567ef9ac9a83333c4c874099ad8"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/channel/s2.txt",
+        "file": "second/works/channel/s2.txt",
+        "bytes": 2102,
+        "sha256": "7b998b86d941ddae0e919a06478b59c704edb71d0ce4af73bb738d33bcfd5c93"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/channel/s3.txt",
+        "file": "second/works/channel/s3.txt",
+        "bytes": 2172,
+        "sha256": "e1fa877332e900716f8db60807ca02bd299dbe3c294f81674e868763992b0d8e"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/channel/s4.txt",
+        "file": "second/works/channel/s4.txt",
+        "bytes": 2133,
+        "sha256": "8fd4dc00b18d96c5e289438883ab3a301c3b8a4abc2592ce3a6e14a575322e3e"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/channel/s5.txt",
+        "file": "second/works/channel/s5.txt",
+        "bytes": 2078,
+        "sha256": "4aa1359f8f8ff78ad1e3ea76142869f703835c524985af9aed14ddb6c25cb54f"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/channel/s6.txt",
+        "file": "second/works/channel/s6.txt",
+        "bytes": 2075,
+        "sha256": "3b45fc62b1fe4d8b0255991fa2a90e11411426bc3310f48e3d9ef28318e6f121"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/channel/s7.txt",
+        "file": "second/works/channel/s7.txt",
+        "bytes": 2158,
+        "sha256": "d133c08599b8126ac0d2df1b72fa97aea1121ba2e95c139eee25ed7d4f28a0aa"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/channel/s8.txt",
+        "file": "second/works/channel/s8.txt",
+        "bytes": 2216,
+        "sha256": "160351c4dae1b6471d51a5c790b615da18b4e281eeb451f88fd0c1beef298e37"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/channel/s9.txt",
+        "file": "second/works/channel/s9.txt",
+        "bytes": 2177,
+        "sha256": "37b8be44a5247dbe9bb0a0a868d8c61fe856eec15fc249af28f34b101962cc5d"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/interval/p0.txt",
+        "file": "second/works/interval/p0.txt",
+        "bytes": 822,
+        "sha256": "3ceed48bc0c3989a64da1600dce707638136e014b73281f028df8c2dcfe98551"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/interval/p1.txt",
+        "file": "second/works/interval/p1.txt",
+        "bytes": 1091,
+        "sha256": "f5f751da84e9190527e37217fc91e8c7c3a3be78728916f30f2476497df5bd09"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/interval/p10.txt",
+        "file": "second/works/interval/p10.txt",
+        "bytes": 1299,
+        "sha256": "69d3f38bb9653ffd162b811001734083c06ada8857b801c22862f1bf5d5a5506"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/interval/p11.txt",
+        "file": "second/works/interval/p11.txt",
+        "bytes": 1299,
+        "sha256": "d9551b05f348151426a7eed0ac4df694f6f63e67fe7fafd81a37883364b8c85d"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/interval/p12.txt",
+        "file": "second/works/interval/p12.txt",
+        "bytes": 1287,
+        "sha256": "3035c07dcf5ad0924a17bd0ba758c50e1efe7cafc6e12c5f2fb1c668a92d5af8"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/interval/p13.txt",
+        "file": "second/works/interval/p13.txt",
+        "bytes": 1287,
+        "sha256": "169c611b36e1ae46c79c8d0cee386353b58d27f415c9efb4e6ca292d400ce12a"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/interval/p2.txt",
+        "file": "second/works/interval/p2.txt",
+        "bytes": 1218,
+        "sha256": "5535b713b04b78bc4d4b5c0b25cc459751e92aa17263b343c344bb30052cf38f"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/interval/p3.txt",
+        "file": "second/works/interval/p3.txt",
+        "bytes": 1307,
+        "sha256": "aa8f4eb9731e86ef69c7dcbbc2d1ffac15b49c253f1a438737b0793d7313c51f"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/interval/p4.txt",
+        "file": "second/works/interval/p4.txt",
+        "bytes": 1181,
+        "sha256": "28194f970dcdabdab6197f6d5f587e8cf297dbde90af1641c363d2afe78ba98f"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/interval/p5.txt",
+        "file": "second/works/interval/p5.txt",
+        "bytes": 1280,
+        "sha256": "eac60f889d4b506e1347599015aec4eda79fc27557be4510201ede500282325c"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/interval/p6.txt",
+        "file": "second/works/interval/p6.txt",
+        "bytes": 1280,
+        "sha256": "83bae5f258293245882c3b90965ecdf4e18952d241f84e0e6a6c44ced239fca4"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/interval/p7.txt",
+        "file": "second/works/interval/p7.txt",
+        "bytes": 1188,
+        "sha256": "ee532449a4076affc2f1cee2aa9dc1285d5bbdd3054f8f12855741bfa37c41b3"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/interval/p8.txt",
+        "file": "second/works/interval/p8.txt",
+        "bytes": 1301,
+        "sha256": "b7e2655cc1253db57f8f30919a3500da0affe8a739926605ee00b2312e77c156"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/interval/p9.txt",
+        "file": "second/works/interval/p9.txt",
+        "bytes": 1301,
+        "sha256": "5a0a6df1f2ebafc173626414a02a135d5d6faffe2b6c598415805fc2c13e0097"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/windows/w0.txt",
+        "file": "second/works/windows/w0.txt",
+        "bytes": 709,
+        "sha256": "9d502d59985ddc5906a5381766b3599b1a41d220f8d6ae95b7b6418306084581"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/windows/w1.txt",
+        "file": "second/works/windows/w1.txt",
+        "bytes": 924,
+        "sha256": "f41c730d6650aaf6d9af2fb61df160e0dac79c1da11b73354d47627a3e84d998"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/windows/w10.txt",
+        "file": "second/works/windows/w10.txt",
+        "bytes": 2274,
+        "sha256": "f8d563030649e401fa6c895c335227cbe987d3815b23f80775ca17b64b12f973"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/windows/w11.txt",
+        "file": "second/works/windows/w11.txt",
+        "bytes": 3105,
+        "sha256": "602c506014a73f0071d10744c5a74d8a4ce35432c80f2da83227dca7eb5a7ca0"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/windows/w12.txt",
+        "file": "second/works/windows/w12.txt",
+        "bytes": 3232,
+        "sha256": "18b3e3f19697e3700c208c8f0a0a3ba271f2daa402cb88dc2aeafea4673339e7"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/windows/w13.txt",
+        "file": "second/works/windows/w13.txt",
+        "bytes": 3180,
+        "sha256": "02c9c4d62c4b3941061907ad7c27fcc35b8e74a9877d64b82dc260d7e720a4a0"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/windows/w14.txt",
+        "file": "second/works/windows/w14.txt",
+        "bytes": 3291,
+        "sha256": "3fc9cb9449457297d9706b87b8f32249c2fe6fc0f8fa75600c186d1b2ec8c906"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/windows/w15.txt",
+        "file": "second/works/windows/w15.txt",
+        "bytes": 3239,
+        "sha256": "56d8247768e705df48ce69d8512c1849cf80abbdbe2ff8c0b28c8a3cd68e1b63"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/windows/w16.txt",
+        "file": "second/works/windows/w16.txt",
+        "bytes": 3339,
+        "sha256": "3435a95e20741405b4851921741bd98d21baf117a6fa143a504ac9edc9e12a0e"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/windows/w2.txt",
+        "file": "second/works/windows/w2.txt",
+        "bytes": 564,
+        "sha256": "bca8266015c9c4b6b7ab2467cfa06450eb57fb53d238e81ee1893c366749300e"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/windows/w3.txt",
+        "file": "second/works/windows/w3.txt",
+        "bytes": 2152,
+        "sha256": "a0bec778df0ee881d493cd993be1637eef9831458a3c5ef74b083703ecf90d88"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/windows/w4.txt",
+        "file": "second/works/windows/w4.txt",
+        "bytes": 2273,
+        "sha256": "54762ec494d4daed2d6fa989b4af119372a32a09548dbb8614f8f25e4c430d8b"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/windows/w5.txt",
+        "file": "second/works/windows/w5.txt",
+        "bytes": 2325,
+        "sha256": "d609922837e8b3f04595bed8f558b48bc51d3d52b8301665816d3b03a70ec60c"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/windows/w6.txt",
+        "file": "second/works/windows/w6.txt",
+        "bytes": 2325,
+        "sha256": "71751b0adbd1ba7f7f027c2456a974d082eee68164a395be3590573c71d55bb7"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/windows/w7.txt",
+        "file": "second/works/windows/w7.txt",
+        "bytes": 2338,
+        "sha256": "6a6ee4953913468e63270526136710306d31ce54c6faa17c62b8ea4a29dc6e97"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/windows/w8.txt",
+        "file": "second/works/windows/w8.txt",
+        "bytes": 2390,
+        "sha256": "cfe6c9fd7236edb2cab21a4d9587d6b7a54de5a699e35de093dafdd0e77718a9"
+      },
+      {
+        "source": "STENDHAL-02-studio/works/windows/w9.txt",
+        "file": "second/works/windows/w9.txt",
+        "bytes": 2326,
+        "sha256": "5976fedf62ed78b8c37f78b5ff4e7d954dea378024be6701c0cbab3227cea3b6"
+      },
+      {
+        "source": "STENDHAL-02-studio/STENDHAL-02.html",
+        "file": "reading/STENDHAL-02.html",
+        "bytes": 63863,
+        "sha256": "5ef7f80003b0c0d688eae9e3a491f6e1561a54eabe548b09b1b0ab13936e1060"
+      }
+    ]
+  },
+  {
+    "archive": "STENDHAL-Workshop.zip",
+    "sha256": "fea103b8a88444ef195afdc3ad0ced2f31aecc38591e8d12f91b611237742d81",
+    "members": [
+      {
+        "source": "STENDHAL-Workshop/README.md",
+        "file": "workshop/README.md",
+        "bytes": 5390,
+        "sha256": "753b0327ae305869b91295f2aad0e63e4992a2d84cb72d18bcb853e9c2ac419c"
+      },
+      {
+        "source": "STENDHAL-Workshop/practice/SKILL.md",
+        "file": "workshop/practice/SKILL.md",
+        "bytes": 2779,
+        "sha256": "66b503cfe891cdb5f324b4ea20cabe24c50eb6ef7aeb53335eb9a1a5e37b9a11"
+      },
+      {
+        "source": "STENDHAL-Workshop/practice/disagreements.md",
+        "file": "workshop/practice/disagreements.md",
+        "bytes": 3612,
+        "sha256": "42b2f513ef390b3155281cc6b98ebd91c30735c49452ed14f1cd5fb892228d97"
+      },
+      {
+        "source": "STENDHAL-Workshop/practice/turns.md",
+        "file": "workshop/practice/turns.md",
+        "bytes": 3708,
+        "sha256": "13650833024b2339d847de214f04f8417a3f4c4fec8ce5ae6b0871bbe15a9d07"
+      },
+      {
+        "source": "STENDHAL-Workshop/sources.md",
+        "file": "workshop/sources.md",
+        "bytes": 7418,
+        "sha256": "5cfe99c44714cbad46262c3f42a3b3c383be30ba2862d37fff1f2dd73037c5e6"
+      },
+      {
+        "source": "STENDHAL-Workshop/tests/test_workshop.py",
+        "file": "workshop/tests/test_workshop.py",
+        "bytes": 3175,
+        "sha256": "c86a9bd18c0875847b96cb81fd93fb14b791a37e04642345d49a55eac2d22726"
+      },
+      {
+        "source": "STENDHAL-Workshop/tools/workshop.py",
+        "file": "workshop/tools/workshop.py",
+        "bytes": 5608,
+        "sha256": "d65607f4813af10dc908c03182a390040b7a2414975f9e082594645d30d2fbee"
+      },
+      {
+        "source": "STENDHAL-Workshop/works/clara/studio/brief.md",
+        "file": "workshop/works/clara/studio/brief.md",
+        "bytes": 1612,
+        "sha256": "ef7ac224db09f02ed28118e81e4d335a295dd36703bce0db11b89b000c36a150"
+      },
+      {
+        "source": "STENDHAL-Workshop/works/clara/studio/decisions.md",
+        "file": "workshop/works/clara/studio/decisions.md",
+        "bytes": 3211,
+        "sha256": "a86668d25d9400f3a9660fe3d8e0b10eca8f4cf8724889af64a850e50e7e5d65"
+      },
+      {
+        "source": "STENDHAL-Workshop/works/clara/studio/relations.json",
+        "file": "workshop/works/clara/studio/relations.json",
+        "bytes": 5385,
+        "sha256": "33c82b5d86c67e1a3feb9707769b076fd43fcd71e5b12244ac41b6284b7edb60"
+      },
+      {
+        "source": "STENDHAL-Workshop/works/clara/studio/versions.json",
+        "file": "workshop/works/clara/studio/versions.json",
+        "bytes": 1714,
+        "sha256": "b678767da37a1ea15c266acf97bf416daf04220e0a3bbed653183af351adc64e"
+      },
+      {
+        "source": "STENDHAL-Workshop/works/clara/texts/both.txt",
+        "file": "workshop/works/clara/texts/both.txt",
+        "bytes": 890,
+        "sha256": "723e16d1d9b5cda3e063d684a14e2443634b09ccb4e4a840ebe9224ed36cbb65"
+      },
+      {
+        "source": "STENDHAL-Workshop/works/clara/texts/early12.txt",
+        "file": "workshop/works/clara/texts/early12.txt",
+        "bytes": 1469,
+        "sha256": "3ebc780f58a629e6f6ae5998253364d220cddf5df0bd041f1a9f12e70d369f02"
+      },
+      {
+        "source": "STENDHAL-Workshop/works/clara/texts/early13.txt",
+        "file": "workshop/works/clara/texts/early13.txt",
+        "bytes": 1469,
+        "sha256": "ae7c791f870220381b263abf831a57541c02e914ab50c894cf0fae3de95822e7"
+      },
+      {
+        "source": "STENDHAL-Workshop/works/clara/texts/late12.txt",
+        "file": "workshop/works/clara/texts/late12.txt",
+        "bytes": 1469,
+        "sha256": "5e6bf4b18b1fd09a383296fc8d9ab69f91f2d0e416926391dd7cf0311403fc9a"
+      },
+      {
+        "source": "STENDHAL-Workshop/works/clara/texts/late13.txt",
+        "file": "workshop/works/clara/texts/late13.txt",
+        "bytes": 1469,
+        "sha256": "db953f716a8c352d5f3f50f2e135e34df1f6561c47cc37bcc46e10bfab8094bc"
+      },
+      {
+        "source": "STENDHAL-Workshop/works/clara/texts/missing.txt",
+        "file": "workshop/works/clara/texts/missing.txt",
+        "bytes": 1368,
+        "sha256": "5569e1b6ce347fb9c1191e205b2220a2b82209900b2e96b7e84e3e03602d8fe0"
+      },
+      {
+        "source": "STENDHAL-Workshop/works/clara/texts/p12.txt",
+        "file": "workshop/works/clara/texts/p12.txt",
+        "bytes": 1287,
+        "sha256": "3035c07dcf5ad0924a17bd0ba758c50e1efe7cafc6e12c5f2fb1c668a92d5af8"
+      },
+      {
+        "source": "STENDHAL-Workshop/works/clara/texts/p13.txt",
+        "file": "workshop/works/clara/texts/p13.txt",
+        "bytes": 1287,
+        "sha256": "169c611b36e1ae46c79c8d0cee386353b58d27f415c9efb4e6ca292d400ce12a"
+      },
+      {
+        "source": "STENDHAL-Workshop/works/clara/texts/ring.txt",
+        "file": "workshop/works/clara/texts/ring.txt",
+        "bytes": 1431,
+        "sha256": "247ffe42eaf79e7ffb2951bef880813c3b252d55ed9f086f60d8f074324ca024"
+      },
+      {
+        "source": "STENDHAL-Workshop/works/clara/texts/wait.txt",
+        "file": "workshop/works/clara/texts/wait.txt",
+        "bytes": 780,
+        "sha256": "7c712e15c8af4a5632c173fbe214fef4f89d0a6a2c4327e65d982cc72a7cdd49"
+      },
+      {
+        "source": "STENDHAL-Workshop/works/clara/texts/window.txt",
+        "file": "workshop/works/clara/texts/window.txt",
+        "bytes": 618,
+        "sha256": "28c2d0b264d0b4ab768c4e5db6176a0e983504dd5816c4700652288d1950defd"
+      },
+      {
+        "source": "STENDHAL-Workshop/works/clara/texts/window0.txt",
+        "file": "workshop/works/clara/texts/window0.txt",
+        "bytes": 727,
+        "sha256": "dd7665ff2655726abc2d851a7217c6dd011e82e3ad7072c570c45aa5368288ce"
+      },
+      {
+        "source": "STENDHAL-Workshop/Read.html",
+        "file": "reading/STENDHAL-The-Order-of-Attention.html",
+        "bytes": 49307,
+        "sha256": "139f5b64a8c536af32d33576543ba648a745deaac942c69ff9a70825a9ebacde"
+      }
+    ]
+  }
+]

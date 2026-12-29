@@ -1,0 +1,228 @@
+{
+  "census": {
+    "by_path": {
+      "study/leaves/*.txt": 48,
+      "second/works/*/*.txt": 72,
+      "workshop/works/clara/texts/*.txt": 12
+    },
+    "distinct_byte_sequences": 129,
+    "shared_texts": [
+      [
+        "study/leaves/p8.txt",
+        "second/works/interval/p0.txt"
+      ],
+      [
+        "second/works/interval/p12.txt",
+        "workshop/works/clara/texts/p12.txt"
+      ],
+      [
+        "second/works/interval/p13.txt",
+        "workshop/works/clara/texts/p13.txt"
+      ]
+    ]
+  },
+  "opening_paragraphs": {
+    "breakfast": {
+      "drafts": 30,
+      "openings": 6,
+      "largest_group": 22,
+      "displayed": [
+        "b25",
+        "b27",
+        "b31",
+        "b7",
+        "b8",
+        "b10"
+      ],
+      "displayed_openings": 2,
+      "groups": {
+        "There was nowhere in the flat they could put his grandmother where she wouldn’t come out on the tape.": [
+          "b0"
+        ],
+        "However far they put his grandmother from the microphone, Emil could still hear her through the headphones.": [
+          "b1"
+        ],
+        "They’d put his grandmother in the kitchen and shut both doors. Emil could still hear her through the headphones.": [
+          "b2"
+        ],
+        "There was nowhere in the flat they could put his grandmother where the microphone wouldn’t pick her up.": [
+          "b3",
+          "b4",
+          "b5",
+          "b6"
+        ],
+        "Emil needed ten minutes of his grandfather talking about his first job. There was nowhere in the flat he could put his grandmother where the microphone wouldn’t pick her up.": [
+          "b7",
+          "b8",
+          "b9",
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24",
+          "b25",
+          "b26",
+          "b27",
+          "b28",
+          "b29",
+          "b30"
+        ],
+        "ONNI  The Rialto. It used to stand across the road from where the chemist’s is now.": [
+          "b31"
+        ]
+      }
+    },
+    "windows": {
+      "drafts": 17,
+      "openings": 3,
+      "largest_group": 15,
+      "displayed": [
+        "w14",
+        "w15",
+        "w9",
+        "w12"
+      ],
+      "displayed_openings": 1,
+      "groups": {
+        "They came in through the shop. The bell gave its two ridiculous little barks and I went on kneading until the sergeant came round the end of the counter with my photograph in his hand.": [
+          "w0"
+        ],
+        "When they came for my brother they brought a photograph. I was making the bread. The sergeant held it up beside my face and the boy who’d come in with him laughed.": [
+          "w1"
+        ],
+        "When they came for my brother they brought a photograph of me.": [
+          "w2",
+          "w3",
+          "w4",
+          "w5",
+          "w6",
+          "w7",
+          "w8",
+          "w9",
+          "w10",
+          "w11",
+          "w12",
+          "w13",
+          "w14",
+          "w15",
+          "w16"
+        ]
+      }
+    },
+    "channel": {
+      "drafts": 11,
+      "openings": 2,
+      "largest_group": 10,
+      "displayed": [
+        "s8",
+        "s9",
+        "s10",
+        "s0"
+      ],
+      "displayed_openings": 1,
+      "groups": {
+        "I want it down in the minutes that I came second.": [
+          "s0",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8",
+          "s9",
+          "s10"
+        ],
+        "I am the last person on earth who would give my sister the benefit of the doubt. I want that in the minutes.": [
+          "s1"
+        ]
+      }
+    },
+    "interval": {
+      "drafts": 14,
+      "openings": 1,
+      "largest_group": 14,
+      "displayed": [
+        "p12",
+        "p13",
+        "p2",
+        "p0"
+      ],
+      "displayed_openings": 1,
+      "groups": {
+        "The girl who’d just played the sonata offered to stay and turn the pages for Clara. She’d been wonderful. Clara would have liked a little longer to hate her.": [
+          "p0",
+          "p1",
+          "p2",
+          "p3",
+          "p4",
+          "p5",
+          "p6",
+          "p7",
+          "p8",
+          "p9",
+          "p10",
+          "p11",
+          "p12",
+          "p13"
+        ]
+      }
+    }
+  },
+  "pace": {
+    "O": {
+      "word_tokens": 79,
+      "new_order": "1234",
+      "fixed_annotations_identical": true,
+      "fields_changed_if_reordered": [],
+      "deletions_detected": 4,
+      "opportunities": [
+        "LEAVE_ALONE"
+      ]
+    },
+    "P": {
+      "word_tokens": 248,
+      "new_order": "1342",
+      "fixed_annotations_identical": true,
+      "fields_changed_if_reordered": [
+        "movement"
+      ],
+      "deletions_detected": 4,
+      "opportunities": [
+        "LEAVE_ALONE"
+      ]
+    },
+    "W": {
+      "word_tokens": 652,
+      "new_order": "1342",
+      "fixed_annotations_identical": true,
+      "fields_changed_if_reordered": [
+        "movement"
+      ],
+      "deletions_detected": 4,
+      "opportunities": [
+        "LEAVE_ALONE"
+      ]
+    },
+    "B": {
+      "word_tokens": 278,
+      "new_order": "3124",
+      "fixed_annotations_identical": true,
+      "fields_changed_if_reordered": [
+        "movement"
+      ],
+      "deletions_detected": 4,
+      "opportunities": [
+        "LEAVE_ALONE"
+      ]
+    }
+  }
+}

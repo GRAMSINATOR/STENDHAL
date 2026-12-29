@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>The order of attention · STENDHAL</title>
+<style>
+:root{--paper:#faf7ef;--ink:#24241e;--pale:#e1dacc;--accent:#98372d;--muted:#605e51;--box:#f1ebdf;--green:#22584d;--sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+@media(prefers-color-scheme:dark){:root{--paper:#191b19;--ink:#eee9dd;--pale:#444b44;--accent:#fcac96;--muted:#c3bdaf;--box:#222821;--green:#98d4c2}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Charter,'Bitstream Charter','Iowan Old Style',Georgia,serif;font-size:clamp(18px,1.55vw,21px);line-height:1.55;text-rendering:optimizeLegibility;-webkit-text-size-adjust:100%}
+main{max-width:47rem;margin:auto;padding:1.7rem clamp(1.1rem,4vw,2.3rem) 5rem}
+header{margin:0 0 3.7rem}
+.top,nav,.bar,.tag,summary,.cap,.small,dl,footer,.caption,code,.step label,legend{font-family:var(--sans)}
+.top,.tag,.cap,.bar,legend{font-size:.735rem;line-height:1.5;font-weight:650;letter-spacing:.135em;text-transform:uppercase;color:var(--accent)}
+.top{display:flex;justify-content:space-between;gap:1em;align-items:baseline;border-bottom:1px solid var(--accent);padding-bottom:.85rem}
+.top span:first-child{letter-spacing:.22em}
+h1,h2,h3,h4,p,blockquote,figure,dl{margin:0}
+h1{font-size:clamp(3.25rem,8.6vw,6rem);font-weight:400;line-height:.96;letter-spacing:-.048em;margin:2.6rem 0 1.4rem;text-wrap:balance}
+h1 i{color:var(--accent);font-weight:400}
+.lead{font-size:1.18em;line-height:1.4;max-width:35rem;letter-spacing:-.01em;color:var(--muted)}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;font-size:.88rem;line-height:1.6;margin-top:2rem;border-block:1px solid var(--pale);padding:.75rem 0}
+a{color:var(--green);text-underline-offset:.2em;text-decoration-thickness:1px}
+nav a{text-decoration:none}
+a:hover,summary:hover{text-decoration:underline;text-underline-offset:.2em}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:.25em}
+section{margin:4rem 0;scroll-margin:1rem;border-top:1px solid var(--ink);padding-top:1.05rem}
+#stairs{margin-top:1rem;border:0;padding:0}
+h2{font-weight:400;font-size:clamp(2rem,4vw,2.65rem);line-height:1.1;letter-spacing:-.025em;margin:.5rem 0 1.4rem;text-wrap:balance}
+h3{font-size:1.18em;line-height:1.24;margin:1.65em 0 .6em;font-weight:600}
+p{margin-bottom:.95em}
+b,strong{font-weight:650}
+.story{max-width:35rem;margin:2rem auto;line-height:1.47;font-size:1.05em}
+.story p{margin-bottom:.78em}
+.story p:first-child{margin-top:0}
+.folder{margin:1.55rem 0 .65rem}
+.bar{display:block;color:var(--green);margin-top:1.7rem}
+.cap{color:var(--muted);margin:.4rem 0 .6rem}
+details{padding:.8rem 0;border-top:1px solid var(--pale);font-size:.95em}
+summary{font-size:.945rem;line-height:1.5;color:var(--green);cursor:pointer;font-weight:600}
+details[open] summary{margin-bottom:1.15em}
+.small,.caption,dl,footer{font-size:.89rem;line-height:1.62;color:var(--muted)}
+.caption{margin-top:.6rem}
+dl{margin:.7rem 0 1.3rem}
+dt{font-weight:650;color:var(--ink);margin:.95em 0 .1em}
+dd{margin:0}
+blockquote{border-left:2px solid var(--accent);padding:.1rem 0 .1rem 1rem;margin:1.6rem 0;font-size:1.1em;line-height:1.38}
+blockquote p:last-child{margin:0}
+aside{margin:1.65rem 0;padding:1.2rem 1.2rem .2rem;background:var(--box);border-top:2px solid var(--green)}
+aside .bar{margin:0 0 .8rem}
+code{font-size:.84em;overflow-wrap:anywhere;font-weight:600;color:var(--green)}
+label{cursor:pointer}
+.switch{border:1px solid var(--pale);padding:.75rem .9rem .85rem;background:var(--box);display:flex;flex-wrap:wrap;gap:.35rem .4rem;align-items:center;margin:.85rem 0}
+.switch .cap{width:100%;margin:0 0 .2rem}
+.switch label{line-height:1.42;border:1px solid transparent;padding:.34em .57em;font-size:.9rem;color:var(--green);font-weight:550}
+.step{position:relative}
+.step input{opacity:0;width:1px;height:1px;position:absolute}
+#s1:checked~.switch [for=s1],#s2:checked~.switch [for=s2],#s3:checked~.switch [for=s3],#c1:checked~.switch [for=c1],#c2:checked~.switch [for=c2]{background:var(--green);color:var(--paper)}
+#s1:focus-visible~.switch [for=s1],#s2:focus-visible~.switch [for=s2],#s3:focus-visible~.switch [for=s3],#c1:focus-visible~.switch [for=c1],#c2:focus-visible~.switch [for=c2]{outline:2px solid var(--accent);outline-offset:3px}
+.s1,.s2,.s3,.c1,.c2{display:none}
+#s1:checked~* .s1,#s2:checked~* .s2,#s3:checked~* .s3,#c1:checked~* .c1,#c2:checked~* .c2{display:block}
+.grid{display:grid;grid-template-columns: minmax(6rem,1fr) 2.35fr;gap:0 1.1rem}
+.grid>*{border-top:1px solid var(--pale);padding-top:.8rem;margin:0 0 .85rem}
+.grid dd{color:var(--ink)}
+.grid dt{font-size:.92rem}
+.source{font-size:.92em}
+.source a{font-weight:600}
+footer{margin-top:3rem;border-top:1px solid var(--accent);padding:1rem 0}
+@media(max-width:520px){.top{letter-spacing:.08em;font-size:.685rem}.top span:first-child{letter-spacing:.14em}.grid{display:block}.grid dt{margin:0 0 .15em}.grid dd{padding:.1em 0 .6em;border:0}header{margin-bottom:2.5rem}.story{font-size:1em}.switch{padding:.65rem .45rem}.switch label{font-size:.84rem}.switch .cap{padding-left:.4rem}}
+@media print{body{background:white;color:black;font-size:12pt}main{padding:0;max-width:41rem}header{margin-bottom:1cm}h1{font-size:38pt}h2{font-size:23pt}section{break-before:page;margin:.6cm 0}.story{margin:1cm auto}p{orphans:2;widows:2}nav,.switch{display:none}a{color:inherit}summary,h2,h3,.tag,dt{break-after:avoid}details:not([open]){display:none}aside{break-inside:avoid}}
+.step input#mark{position:static;opacity:1;width:.97rem;height:.97rem;accent-color:var(--green);margin:0 .43em 0 0;vertical-align:middle}
+label[for=mark]{font-size:.89rem;color:var(--green)}
+#mark:checked~article .s1 p:nth-child(2),#mark:checked~article .s2 p:last-child,#mark:checked~article .s3 p,#mark:checked~article .c1 p,#mark:checked~article .c2 p{box-shadow:-.45rem 0 0 -.02rem var(--accent);background:var(--box)}
+@media print{#mark,label[for=mark]{display:none}}
+</style>
+</head>
+<body><main>
+<header><div class="top"><span>Stendhal &nbsp; / &nbsp; Workshop</span><span>28 December 2026</span></div>
+<h1>The order of<br><i>attention</i></h1>
+<p class="lead">What a writer can discover by changing a sentence, and what the reader needs to know before they reach it.</p>
+<nav aria-label="Contents"><a href="#stairs">01 &nbsp; On the stairs</a><a href="#audition">02 &nbsp; The audition</a><a href="#common">03 &nbsp; The common ground</a><a href="#workshop">04 &nbsp; The workshop</a><a href="#trial">05 &nbsp; A trial</a><a href="#refs">Sources</a></nav></header>
+<section id="stairs"><div class="tag">01 &nbsp; / &nbsp; A new scene</div>
+<h2>On the stairs</h2>
+<div class="story"><p>“Could you hear me all right at the back?”</p>
+<p>The girl who’d just played the sonata caught up with Clara on the stairs. Clara had been sitting in the last row with the girl’s mother. All through the slow movement they’d held hands.</p>
+<p>“It was beautiful,” Clara said.</p>
+<p>“I thought the left hand was too loud.”</p>
+<p>“Only in a couple of places.”</p>
+<p>“Where?”</p>
+<p>“Have you got the music?”</p>
+<p>Clara put her music on the windowsill. The girl opened the sonata beside it.</p>
+<p>“Here?”</p>
+<p>Clara shook her head.</p>
+<p>The girl turned the page.</p>
+<p>“Here?”</p>
+<p>“Clara?” somebody called from the landing. “They’re ready for you.”</p>
+<p>“I made it up,” Clara said.</p>
+<p>The girl kept her finger on the bar.</p>
+<p>“Both places?”</p>
+<p>“Yes.”</p>
+<p>“Clara, please.”</p>
+<p>Clara picked up her music and went on up the stairs.</p>
+<p>“Who’s turning your pages?”</p>
+<p>“Nobody.”</p>
+<p>“Well, wait for me.”</p></div>
+<details><summary>How the scene got onto the stairs</summary>
+<p>I had been trying to get a private insult into the right place. The question that produced this piece was what would happen if, instead of offering help immediately, the better pianist wanted Clara’s opinion.</p>
+<p>It gave Clara the opportunity to do a very small injury. Then the other girl asked <i>where</i>. She was quite entitled to ask. If you had just played in front of judges, you might want to know precisely what they could hear at the back of the hall.</p>
+<p>What interests me in <i>a couple</i> is how little Clara commits herself to in ordinary conversation. You can say it to make a criticism smaller. A musician with a score can take it for a number. The first <i>Here?</i> costs Clara a shake of the head. By the second the girl has turned a page for her. The eventual offer is a second occasion for the same pair of hands to be helpful.</p>
+<p>My earlier continuation had the girl asking whether the left hand hadn’t been too loud after all. I had to reach back through several exchanges to find what her question referred to. <i>Both places?</i> came later. It gave the girl a particular intelligence and made me question whether the first reply ought to sound deliberately cruel. I prefer to let it slip out almost as reassurance.</p>
+<p>Then I had to change the beginning. The women needed time and somewhere to open a score on the way from the hall. The question about audibility became possible once I knew where Clara had been sitting. The mother appeared. I would seriously try the piece without her. Their intimacy might make the injury sharper, or promise a family story the next page has no wish to tell.</p>
+<p>When I hear <i>wait for me</i>, I want to believe the girl has forgiven Clara. My next thought is that Clara has to let this woman decide when to turn a page in front of the judges. I would keep the offer unresolved long enough to try both continuations.</p>
+<p class="small">This is my editorial reading. The scene is a new model-written trial. The order in which I describe its effects is an account of the drafts, with no claim that every effect will be felt.</p>
+</details>
+<details><summary>One earlier way out of the scene</summary>
+<div class="story"><p>“How did it sound out there?” the girl asked as she came off.</p>
+<p>Clara had been sitting in the back row with the girl’s mother. For the last ten minutes of the sonata they’d held hands.</p>
+<p>“Beautiful,” she said.</p>
+<p>“I thought the left hand was a bit loud.”</p>
+<p>“Only in a couple of places.”</p>
+<p>“Where?”</p>
+<p>“Have you got the music?”</p>
+<p>The girl opened the score on the windowsill.</p>
+<p>“Here?”</p>
+<p>Clara shook her head.</p>
+<p>The girl turned the page.</p>
+<p>“Here?”</p>
+<p>Somebody called Clara’s name.</p>
+<p>“Do you want me to turn for you?” the girl asked.</p>
+<p>“Please.”</p>
+<p>They left the sonata open on the windowsill.</p></div>
+<p>In this version the call from outside saves Clara. The silence now belongs to the girl who has been left wondering where she went wrong. I miss the admission, but I am less certain what will happen on stage. A useful rival.</p>
+</details>
+</section>
+<section id="audition"><div class="tag">02 &nbsp; / &nbsp; A comparison you can read</div>
+<h2>Who waits for whom?</h2>
+<p>One word can move. One player can give the other the cue. Choose an opening and a pause. The text changes in place. The last ten paragraphs are identical.</p>
+<div class="step">
+<input id="s1" type="radio" name="insult" checked><input id="s2" type="radio" name="insult"><input id="s3" type="radio" name="insult">
+<input id="c1" type="radio" name="cue" checked><input id="c2" type="radio" name="cue">
+<div class="switch" role="group" aria-label="Opening"><div class="cap">Where the insult falls</div><label for="s1">After the playing</label><label for="s2">After the smile</label><label for="s3">Original opening</label></div>
+<div class="switch" role="group" aria-label="Pause"><div class="cap">At the top of the scale</div><label for="c1">Clara waits</label><label for="c2">The other girl waits</label></div>
+<input type="checkbox" id="mark"><label for="mark">Highlight the passages that change</label>
+<article class="story" aria-label="Selected reading" aria-live="polite"><div class="s1"><p>Clara had spent the whole summer on the last page of the sonata. The girl at the piano made it sound as if she’d just thought of it.</p>
+<p>Bitch.</p>
+<p>“That was beautiful,” Clara told her in the wings.</p>
+<p>“Thank you. You’re on next, aren’t you? Would you like me to turn the pages?”</p>
+<p>Clara gave her a lovely warm smile. “Oh, would you?”</p></div><div class="s2"><p>Clara had spent the whole summer on the last page of the sonata. The girl at the piano made it sound as if she’d just thought of it.</p>
+<p>“That was beautiful,” Clara told her in the wings.</p>
+<p>“Thank you. You’re on next, aren’t you? Would you like me to turn the pages?”</p>
+<p>Clara gave her a lovely warm smile. “Oh, would you?”</p>
+<p>Bitch.</p></div><div class="s3"><p>The girl who’d just played the sonata offered to stay and turn the pages for Clara. She’d been wonderful. Clara would have liked a little longer to hate her.</p></div><p>The judges were still writing about the girl when Clara began.</p>
+<p>Halfway down the first page, underneath all the showing off the right hand was doing, the left had a tune of its own.</p>
+<p>The girl beside Clara was playing it on her knee.</p>
+<p>Clara held one of the notes a little longer than usual, just to see. The girl’s little finger stayed pressed into the green velvet of her skirt until Clara lifted hers.</p><div class="c1"><p>They went up the scale together. At the top the girl took a great breath, as though she were going to sing, and Clara waited for her.</p></div><div class="c2"><p>They went up the scale together. At the top Clara took a great breath, as though she were going to sing, and the girl waited for her.</p></div><p>Somebody at the long table looked up.</p>
+<p>Down they came in a glorious rush.</p>
+<p>The girl stood up to turn the page.</p>
+<p>Clara, quite unprepared to finish the tune by herself, came down between two keys and got them both.</p>
+<p>When the girl sat down she folded her hands in her lap.</p>
+<p>Oh, please, thought Clara. Go on.</p>
+<p>Clara played the next half page as well as she knew how.</p>
+<p>At last a finger began to stir on the green velvet.</p>
+<p>On the next page there was a bar for the left hand alone. Clara reached up with her right and turned the page a whole line early.</p>
+<p>They played that line from memory.</p></article>
+<details><summary>What I hear in this combination</summary>
+<div class="s1"><p>Clara’s summer makes the apparent effortlessness of those bars a personal affront. I can hear the same woman swear and mean every word of her praise. There’s a cost to this placement. The insult arrives before the girls have had any social contact on the page. The reader may give Clara a nastier disposition than the passage can undo.</p></div>
+<div class="s2"><p>The words about the playing haven't changed. The intervening warmth makes it possible to hear the insult as a verdict on the smile. The kindness itself might be the last straw for Clara. A much less welcome possibility is that a reader hears a narrator calling Clara a bitch. The ownership of the thought is a live technical question.</p></div>
+<div class="s3"><p>The original conceit relies on the pleasure of nursing a resentment, the arrival of kindness having interrupted it. I could explain that pleasure eloquently. On the page, the reader has to invent it in time to understand what the extra time would be for. Guilhem found the formulation awkward. The echo I admired was easier to hear with the ending already in mind.</p></div>
+<div class="c1"><p>At first Clara can keep another pianist’s finger pressed down by sustaining a note. Now she puts her own playing in the hands of a girl with no keyboard. Someone at the table looks up. We have a witness to the risk, and very little evidence of what the witness thinks. That distinction matters.</p></div>
+<div class="c2"><p>Clara leads twice. The pleasure may be in having someone who can follow her exactly. When that person stands, Clara discovers what her apparent command depended on. I would take this seriously as a different account of why the premature page turn matters.</p></div>
+<p>My choice for the musical piece is the early insult and Clara waiting. I want the respect she cannot help feeling at the beginning to become a practical dependence while she plays. I would keep the later insult for a story in which the girl’s politeness is itself under examination.</p>
+</details>
+<details><summary>What the comparison changes and what it keeps</summary>
+<p>The two new openings have precisely the same words in a different order. Switching the pause changes one paragraph in the inherited musical passage. Switching back to the original opening restores the text of P12 or P13 from the second studio. The staircase piece changes the circumstances completely.</p>
+<p>Once you’ve switched versions, you know things a new reader would have had to discover. The workshop archive has separate plain texts for a fresh encounter. This comparison is for the writer who wants to hear the consequences.</p>
+</details></div>
+</section>
+<section id="common"><div class="tag">03 &nbsp; / &nbsp; An argument about mastery</div>
+<h2>What can be common to writers who would ruin each other’s sentences?</h2>
+<p>The strongest version of Guilhem’s proposal, as I understand it, is that the range of consequences a writer can perceive and bring about may be considerably wider than the range that writer chooses to pursue. A writer who loves extravagance may have an exquisite ear for the exact moment a quieter writer would stop. It may be precisely where the extravagant writer begins.</p>
+<p>I would build STENDHAL to acquire that range. I would leave open the historical question of how much of it any particular writer has, how consciously they use it and whether everyone gets there through the same mental operations.</p>
+<h3>Some things are true about the encounter</h3>
+<p>For a first continuous reading, a fact obtained later cannot give a reader the experience of having known it earlier. It can instead give them the experience of finding out that they had been wrong. Those pleasures differ. A book can exploit the difference, invite rereading or be conceived for readers who already know how the story ends.</p>
+<p>A writer can move one word and change whose judgement we think we hear. A sentence can remain verbatim while the object of a pronoun, the tone of a joke or the felt duration of a wait changes. A phrase foregrounded for its sound can delay a necessary inference, or allow just enough time for one. The author’s intention alone cannot tell us which happened.</p>
+<p>These are dependencies to investigate. They do not settle what a work ought to value. For this programme, I would make easy entry the working presumption. Protect a reader's ability to follow the action while leaving them something better to do than repair our basic account of it. A difficult poem or a deliberately disorienting scene can ask for another kind of participation.</p>
+<h3>A writer can disagree about the object of attention itself</h3>
+<p>Consider the first page turn. One writer sees a lapse in professional competence. Another sees the instant an inaudible duet becomes audible, because a second player’s absence can be heard in two wrong notes. Another wants the sound of a woman almost saying something vicious. Each will have a different idea of what the original material even <i>is</i>.</p>
+<p>This is why a writer’s philosophy has to enter before we decide which facts and possible actions merit a place. If all the philosophies get the same resolved scene and differ only in how they phrase it, the most consequential decision has already been made for them.</p>
+<aside><span class="bar">A particular danger for this project</span>
+<p>After I noticed a lovely correspondence between the pianist wanting longer to hate her rival and wanting longer to play with her, the correspondence acquired an advocate. That advocate was me. I could make the case for a sentence that had already lost a reader.</p>
+<p>One editorial test is to take the passage away from the explanation, then ask the most sympathetic critic to write an alternative that gives up the very thing they had admired.</p></aside>
+<h3>Where the research can become an act</h3>
+<p>In a <a href="https://www.eapoe.org/WorkS/prescott/fcp09c09.htm">review of Hawthorne</a>, Poe describes selecting incidents for a preconceived effect in a tale. <a href="https://lithub.com/joan-didion-why-i-write/">Joan Didion</a> remembers writing a comparison that led her to a new person and a different understanding of who was telling the story. They are making different kinds of claim. One writer can use both methods.</p>
+<p>Give the first method the loss of an inaudible partner. Invent the event that can deprive Clara of the other girl without removing her from the room. Give the second method an unfinished exchange and let “Where?” take its consequences. The method has altered the occasion, the importance of the score and the permissible ending.</p>
+<p><a href="https://writing.upenn.edu/library/Stein_Composition-as-Explanation.html">Stein’s account of recurrence</a> opens another possibility. Keep the two occurrences of <i>Here?</i> at the window. In one version, the girl turns the page. In the other she leaves her finger exactly where it is.</p>
+<blockquote><p>“Here?”</p><p>Clara shook her head.</p><p>The finger stayed where it was.</p><p>“Here?”</p></blockquote>
+<p>Now I am in danger of making her ask the same question incomprehensibly. There is a version, though, in which she suspects the lie immediately. With the page turn she is working through the sonata. Without it she may be waiting Clara out. Does she know this girl well enough for the silence to bear that? The experiment has located a question about the relationship. A mechanical ruling on repetition could never have raised it.</p>
+<h3>Keep the disagreement sharp</h3>
+<p><a href="https://www.gutenberg.org/cache/epub/27726/pg27726-images.html">Tolstoy</a> objects to Lear’s supposed lack of a motive for abdicating. <a href="https://orwell.ru/library/essays/lear/english/e_ltf">Orwell</a> points back to the opening. <a href="https://www.folger.edu/explore/shakespeares-works/king-lear/read/1/1/">Lear does give a reason</a> for wanting to shed the work of government in old age. That settles the narrow claim about the words. It leaves considerable room to dispute the dramatic adequacy of the arrangement. The <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/vault/territories/07-failure-ai/paired-readings/PR01-lear-tolstoy-orwell.md">vault's close comparison</a> is useful precisely because it can separate those questions.</p>
+<p>That distinction is central to the future library. Some contradictions are errors of observation. Some ask whether the evidence is strong enough. Others concern the very pleasure the work ought to offer. If we average all three into a preference score, we throw away much of what makes disagreement useful.</p>
+</section>
+<section id="workshop"><div class="tag">04 &nbsp; / &nbsp; A proposed structure</div>
+<h2>A workshop with a memory</h2>
+<p>The October reconstruction already contains much of the design. I would keep <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/design/02-compositional-field.md">the proposed hypergraph</a>, <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/design/provisional-models/M03-transformative-composition-process.md">the account of transformative composition</a> and <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/design/provisional-models/M05-adaptive-craft-decision-topology.md">the separate model for choosing strategies</a>. The next experiment should put them in contact with a real revision.</p>
+<p>Give each work a small private folder. Let the writer see an ordinary manuscript for as much of the day as possible. Let the supporting records earn their place by bringing something useful to mind at exactly the moment it could alter a decision.</p>
+<h3>Three orders have to coexist</h3>
+<dl class="grid">
+<dt>The order of reading</dt><dd>The exact words, marks, divisions and silences of a particular version. What has become available? What are we in the middle of doing? A later sentence can change the remembered meaning of the earlier one. Keep that separate from what happened on first encounter.</dd>
+<dt>The order of making</dt><dd>One version may descend from two others. The last line may be written first. A deleted description may have taught the writer how to handle an entire scene. Preserve that knowledge with its origin, outside the evidence available to a reader.</dd>
+<dt>The order of attention</dt><dd>The writer may come back for a sound, a logical inconsistency, a stronger conception of a character or sheer dissatisfaction. Their discovery can send them to an earlier word, a new source, a rival intention or a different way of working. This order can loop.</dd>
+</dl>
+<p>The same manuscript can give rise to many paths of attention. The same passage may be experienced once as a newcomer and later as a recognisable return. Storing all this in a linear series of folders numbered “plan, write, critique, fix” would make the wrong history look inevitable.</p>
+<h3>Where I would place things</h3>
+<dl class="grid">
+<dt><code>vault/</code></dt><dd>Keep primary passages, contexts, manuscript witnesses, editorial variants, source rights and serious disagreements. Keep the occasions on which particular writers defend what another would gladly cut. Add references by compositional problem, so a question about a late pronoun can reach a passage about a delayed musical cue.</dd>
+<dt><code>design/</code></dt><dd>Keep competing models of craft and cognition. Record where each fails. A revised hypothesis never silently replaces a prior observation.</dd>
+<dt><code>practice/</code><br>Proposed</dt><dd>A thin entry point and short accounts of moves worth trying. Each has an occasion, an actual source where relevant, a countercase, a way to write into the problem and a reason to stop. Several routes can call the same resource.</dd>
+<dt><code>works/&lt;id&gt;/texts/</code><br>Proposed</dt><dd>Plain, versioned prose. Preserve valuable early drafts alongside ambitious revisions. A branch can begin with a new passage before the writer knows its purpose.</dd>
+<dt><code>works/&lt;id&gt;/studio/</code><br>Proposed</dt><dd>Author commitments, provisional ambitions, abandoned material, version references and a few consequential relationships. Keep source facts, author testimony, model conjecture and enacted text distinguishable.</dd>
+<dt><code>encounters/</code><br>When available</dt><dd>Actual responses tied to version, material shown and prior exposure. A critic who saw an author's brief can question fidelity. A reader who never saw it can tell us what they made of the scene. Keep their first accounts. Store later interpretations separately.</dd>
+<dt><code>experiments/</code></dt><dd>Keep protocols, comparisons and failures here. Promote a move to practice provisionally once it has changed what somebody can write. Keep the example that resists it beside the success.</dd>
+</dl>
+<h3>What deserves a hyperedge?</h3>
+<p>A hyperedge can connect several things in a single relationship. Consider the moment Clara turns her own page early. Linking the first mention of <i>pages</i> to its last would find a repetition. It would miss most of the occasion.</p>
+<figure class="study"><div class="cap">One question &nbsp; / &nbsp; What is the early turn asking for?</div>
+<dl class="grid">
+<dt>The offer</dt><dd>The helper has a practical reason to be there. Her assignment will periodically require her to stop playing.</dd>
+<dt>The knee</dt><dd>A second performance can take place without another piano. Her fingers are already occupied.</dd>
+<dt>The rise &amp; the miss</dt><dd>A routine piece of help interrupts the performance Clara has begun listening to. She hits two keys.</dd>
+<dt>The folded hands</dt><dd>The player can withdraw while remaining beside Clara. Their physical proximity no longer guarantees the duet.</dd>
+<dt>The free hand</dt><dd>A bar for the left hand gives Clara the means to take over the other girl's official task.</dd>
+<dt>The final plural</dt><dd>The last line asks us to count two players. With enough of the preceding experience it may also be an answer to an invitation that nobody spoke.</dd>
+</dl></figure>
+<p>The relationship is a claim about how these things might work together. Each cue can take part in several other claims. A different sentence can do some of the same work. An absence can matter too, provided someone can say what made the missing event expectable and over what stretch they waited for it.</p>
+<p>I would store this initially as one small record with several participants and an explanation open to challenge. Ordinary files suffice. A graph database would be worth considering only when the work repeatedly needs queries those files cannot serve.</p>
+<aside><span class="bar">A distinction with consequences for the code</span>
+<p>The offer, knee, wrong notes and early turn can all survive while the other girl loses her power to set the tempo. If we only checked that the named clues were still present, we would certify a reading we ought to revisit.</p>
+<p>Every map will leave out something important. Give the manuscript regular chances to contradict the map, including encounters in which the reader never sees it.</p></aside>
+<h3>What a change should reopen</h3>
+<p>Read the history of <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/1f41c3cb69305cdfceaa775d3da87929ae048f11/experiments/lab/viscious-revisions/PASSAGES.md">Olarc’s torch</a> around M078 and M082. The word <i>still</i> already existed before much of the negotiation filled the interval between failures. With the sale under way we can now spend the time that the unchanged word claims has passed. The new passage can also distract us from the clue.</p>
+<p>To notice this, record a question that reaches from the first failure through the interval to the second one. Then examine the passages before, between and after the cues separately. A change to the approach can alter a first interpretation. A change to the interval can alter felt duration. A later change can alter what the memory is good for. A phrase that disappears may have found a better home. Ask for its new evidence.</p>
+<p>In a long work, keep attention on the consequences that cross a boundary. When Olarc reaches the door, the price calculation recedes, the practical dependence on the torch persists, and the precise cause of its failure can stay unsettled. The author knows what Gilroy did. The reader has enough for an ordinary equipment problem and, potentially, a later suspicion. Which parts actually survived the cut? Begin the return early enough to experience the competing concerns. Occasionally reopen a whole chapter without any of these annotations. An unfamiliar effect has no entry in yesterday’s index.</p>
+<h3>How a writer might use the room</h3>
+<p>Start with the richest uncertainty or impulse. Let it produce enough prose to cause another event. If the next line is poor, listen for where the trouble started. A clumsy expression of envy can be a failure of phrasing. It can also mean we haven't decided what another musician can do that Clara, to her shame, cannot.</p>
+<p>On one return, follow what happened to the bodies, objects and obligations. On another, give the passage to someone who can hear where hostility enters the grammar, where a phrase asks for a breath, and where the language starts congratulating itself. Read the complete stretch as a participant. Which qualities support each other? Which one crowds out the one that matters? Let the writer decide which question calls for another act.</p>
+<p>These concerns can arrive together. A passage may also need an uninterrupted hour during which the writer thinks about a single sound. The point of staging the work is to make a neglected kind of attention available without requiring a change of mental posture every twelve words.</p>
+<p>Before accepting a discovery, let it challenge the ambition that produced it. Does the author still want the original piece? If so, the staircase may belong in another drawer. If the new material is more compelling, give the most resistant earlier scene a chance to live with it. Try the old scene intact, then one nearly invisible alteration, then the full cost of a replacement if the idea warrants it.</p>
+</section>
+<section id="trial"><div class="tag">05 &nbsp; / &nbsp; What to try next</div>
+<h2>Let a question earn its place</h2>
+<p>I would keep the first implementation small enough to discard. The archive that accompanies this essay contains twelve reading texts and six editorial questions. It demonstrates a limited operation. When the approach, intervening words, continuation or order changes around a set of textual cues, bring the relevant interpretation back to the writer as a question.</p>
+<dl class="grid">
+<dt>early12 → late12</dt><dd>The private word changes place. The exact breath scene survives with a different approach. Reread how ready Clara is to yield the tempo.</dd>
+<dt>late12 → late13</dt><dd>The same insult now has a different continuation. What looked like simple nastiness may persist as a pleasure in command. Try that reading against the loss at the page turn.</dd>
+<dt>early12 → ring</dt><dd>The familiar waiting phrase disappears. Clara lets a note ring until the girl breathes. A second, explicitly proposed route now exists. Its effect is open to challenge.</dd>
+<dt>early12 → missing</dt><dd>Both indexed routes to the transfer of control disappear. The early turn is still physically possible. A reader may find another reason for it.</dd>
+<dt>window → both</dt><dd>The unfinished exchange changes into an admission. The offhand estimate now sounds exact enough for the other girl to count. Reopen the kind of story each beginning promises.</dd>
+</dl>
+<p>To keep these questions useful, the system needs to know when to stay out of the writer’s way. At short length a broad report of textual differences is tolerable. At novel length prioritise a broken commitment or a changed relationship with an impending consequence. Bundle related prompts. Let the writer defer them. Preserve periods of full rereading precisely because those priorities can be wrong.</p>
+<h3>What each participant gets to know</h3>
+<dl class="grid">
+<dt>Making</dt><dd>The commission, binding facts and enough surviving language to find the voice. Supply the unresolved occasion before offering anyone else’s solution. When the writer has run out of ideas, retrieve a closely matched example and a source that would resist it.</dd>
+<dt>First encounter</dt><dd>Only what the intended reader would have, including title and prior chapters when appropriate. Keep the uninterrupted reading separate from any experiment which stops mid-passage. Do not give this reader an editorial diagnosis.</dd>
+<dt>Rival making</dt><dd>An occasion and permission to dispute one assumption. A new writer can have a different sense of what a good paragraph is for. Ask for the paragraph before the defence.</dd>
+<dt>Deciding</dt><dd>Read whole alternatives before explanations. Open the author’s brief, factual sources and independent returns. Separate a lost obligation from a changed ambition. Save the strongest objection and a reason one might reopen the choice. A new interpretation is still an interpretation.</dd>
+<dt>Learning</dt><dd>Take one discovery into unrelated material. Preserve where it fails, and whether the system could produce the improvement or only recognise it when shown. The same reader seeing six versions has supplied one comparative encounter.</dd>
+</dl>
+<h3>A transfer worth attempting</h3>
+<p>Take the move in <i>Both places?</i> somewhere that a private rivalry, a score and a clever retort cannot go. A reporter in a fictional exercise has been given a spreadsheet showing that relief buses ran on six nights. The operator claims every stranded passenger got home. The sheet contains no passenger, boarding or arrival data.</p>
+<blockquote><p>On six nights the operator ran relief buses. The last entry in each log is the time it left.</p></blockquote>
+<p>That is a tempting sentence. I invented a log for each service, the time of departure and its position in that log. None of those details was in the brief. The sentence gets its poise from an evidential convenience.</p>
+<blockquote><p>The operator says everyone got home. The spreadsheet it supplied shows that relief buses ran on six nights. It doesn’t say who got on.</p></blockquote>
+<p>Now the ordinary question that tests the claim is available. Another editor might ask whether boarding proves arrival. It does not. The most exact version, if arrival is the issue, ends <i>The spreadsheet doesn’t show whether those passengers reached their destinations.</i> The shorter version gives the reader an earlier gap in the chain to notice. Which gap matters to this article?</p>
+<p>What travelled from the stairs was the act of asking someone to account for the scope of a claim. The factual obligations changed what the writer was allowed to invent. Both examples are exercises. There is no real operator here.</p>
+<h3>What would persuade me to keep the machinery</h3>
+<p>Give new work to writers with the same time and comparable space to try serious alternatives. One gets the manuscript and ordinary notes. Another gets the same material plus a small set of linked returns. A further condition can use plain questions without the links. Keep the occasion and any inherited commitments equal. Keep a separate, unassisted read of the prose. Preserve a case in which the apparatus makes the work stiffer.</p>
+<p>The interesting result would be a consequential revision missed by the simpler practice, together with the earlier evidence that made it worth trying. Compare whether a plain notebook could have done as much. A well-written rationale, a larger graph, more changes and a longer session can all accompany a worse piece.</p>
+<p>If a smaller model is eventually trained, begin with instances where the same intervention helps under one set of circumstances and hurts under another. Retain the unsolved passage, the allowed context, real alternatives and source permissions. Hold out whole manuscript families. Test writing and discrimination separately. A supervising model may know which draft keeps its promises and still be unable to write the sentence that does it. Test the reverse allocation too.</p>
+</section>
+<section id="refs"><div class="tag">Notes &nbsp; / &nbsp; Evidence</div>
+<h2>The work underneath</h2>
+<p class="small">P12 and P13 are the studio texts from STENDHAL 02, “Out of earshot”, 27 December 2026, works/interval/p12.txt and p13.txt. Their musical continuations remain intact in the four new combinations. The two placements of the private insult develop Guilhem’s illustrative suggestion. The replacement openings, the staircase pieces, the critical readings and the software are new assistant work for this discussion. No human reaction to the new variants is represented. The local studio is separate from the GitHub branches. The GitHub links identify inspected snapshots. A cited source supports the observation beside it. The proposed system, transfers and examples are our experiments. No source is presented as cleared training material.</p>
+<p>Three precedents inform the proposal. <a href="https://psychology.yale.edu/sites/default/files/sommers_onrevisionstrategies.pdf#page=8">Nancy Sommers</a> describes experienced writers returning to their changing sense of a whole. <a href="https://eva.fic.udelar.edu.uy/pluginfile.php/26559/mod_resource/content/1/Flower%20y%20Hayes%201981.pdf">Flower and Hayes</a> model writers regenerating goals. <a href="https://aclanthology.org/2025.cl-1.3/">eRST</a> represents concurrent discourse relations with textual signals. These sources give different reasons to retain sequence, revision and relations. None establishes the proposed software as a theory of literary excellence.</p>
+<p>The <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/experiments/015-reconfigurable-decision-harness/mini.py">October implementation</a> checks routes and performs specified transformations on fixtures. <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/experiments/016-temporal-perception-p1/pilot_2026-10-12/RESULTS.md">EXP-016</a> and <a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/experiments/018-restraint-first-rehearsal/README.md">EXP-018</a> include written trials with acknowledged limits on independent evidence. I would keep their exploratory status intact. The little comparator here is also a mechanical demonstration. Its editorial questions were written by hand.</p>
+<details class="source"><summary>STENDHAL  /  Design and limits</summary><dl>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/design/00-commitments.md">Working commitments</a></dt><dd>Sections on intention, perception, uncertainty and selective action.</dd>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/design/02-compositional-field.md">Compositional field</a></dt><dd>The typed hypergraph is already a candidate representation. Its open questions remain useful.</dd>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/design/provisional-models/M02-abstraction-metabolism-and-impulse-field.md">M02 · Impulse and abstraction</a></dt><dd>A relationship can be carried into another domain.</dd>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/design/provisional-models/M03-transformative-composition-process.md">M03 · Transformative composition</a></dt><dd>Intentions can change during composition. Early surplus can be useful.</dd>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/design/provisional-models/M05-adaptive-craft-decision-topology.md">M05 · Adaptive craft decisions</a></dt><dd>A strategy itself can be revised.</dd>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/design/03-forensic-perception.md">Forensic perception</a></dt><dd>Close returns over the same textual material.</dd>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/experiments/015-reconfigurable-decision-harness/mini.py">EXP-015 · Python implementation</a></dt><dd>See ordered, transform and consequences. Strategies and selected inputs are specified in advance.</dd>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/experiments/016-temporal-perception-p1/pilot_2026-10-12/RESULTS.md">EXP-016 · Results</a></dt><dd>The writer also supplied the perceptions.</dd>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/experiments/018-restraint-first-rehearsal/README.md">EXP-018 · Rehearsal</a></dt><dd>Restraint was a specific training exercise.</dd>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/368274055c91b36a449af17b7af91a9a4980229d/experiments/019-blind-competition/README.md">EXP-019 · Separate protocol</a></dt><dd>Keep this separate. No run or result is claimed here.</dd>
+</dl></details>
+<details class="source"><summary>STENDHAL  /  Working evidence</summary><dl>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/1f41c3cb69305cdfceaa775d3da87929ae048f11/experiments/lab/viscious-revisions/PASSAGES.md">Viscious · Passages</a></dt><dd>Guilhem’s writing and revision evidence. See M075–087, the wisterias and the shaking desk. The analytical commentary is a separate layer.</dd>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/1f41c3cb69305cdfceaa775d3da87929ae048f11/experiments/lab/viscious-revisions/COMPARISONS.md">Viscious lab · Comparisons</a></dt><dd>Model variants, preserved apart from human revisions.</dd>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/vault/CONTRADICTION-MAPS.md">Disagreement in the vault</a></dt><dd>Opposition needs comparable claims and a locus.</dd>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/vault/territories/07-failure-ai/paired-readings/PR01-lear-tolstoy-orwell.md">PR01 · Lear</a></dt><dd>Comparison of disputed claims with the play.</dd>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/vault/territories/02-linguistic-microfabric/excavations/PF08-flaubert-bovary-opening.md">PF08 · Bovary</a></dt><dd>Classroom point of view, sound and syntax in the printed opening.</dd>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/vault/territories/03-narrative-subtext/excavations/E03-02-austen-emma-carriage-voice-transition.md">E03-02 · Emma</a></dt><dd>Where does an evaluative voice become audible?</dd>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/vault/territories/01-practitioners/excavations/EX02-stein-recurrence-time-composition.md">EX02 · Stein</a></dt><dd>Recurrence and changes of function.</dd>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/vault/territories/01-practitioners/excavations/EX01-didion-grammar-discovers-narrator.md">EX01 · Didion</a></dt><dd>An instance in which syntax makes a narrator available.</dd>
+<dt><a href="https://github.com/GRAMSINATOR/STENDHAL/blob/9fc8b89898584a25b00d9ae3206323898e46a29c/vault/territories/08-comparative-oral-world-poetics/excavations/W08-09-dhvani-versus-inference-expert-opposition.md">W08-09 · Suggestion and inference</a></dt><dd>A reminder that theories can disagree over what understanding itself consists in. Source depth varies as annotated in the dossier.</dd>
+</dl></details>
+<details class="source"><summary>Independent sources  /  Writing and representation</summary><dl>
+<dt><a href="https://psychology.yale.edu/sites/default/files/sommers_onrevisionstrategies.pdf#page=8">Nancy Sommers · Revision Strategies of Student Writers and Experienced Adult Writers</a></dt><dd>1980, pp. 385–86. Experienced writers in this study revised their sense of the whole as they revised parts. A study of writers and essays, with limits on generalisation.</dd>
+<dt><a href="https://eva.fic.udelar.edu.uy/pluginfile.php/26559/mod_resource/content/1/Flower%20y%20Hayes%201981.pdf">Linda Flower and John R. Hayes · A Cognitive Process Theory of Writing</a></dt><dd>1981, especially pp. 377–84. Goals can be generated again in the course of composing. A historical process model.</dd>
+<dt><a href="https://aclanthology.org/2025.cl-1.3/">Amir Zeldes and collaborators · eRST</a></dt><dd>Computational Linguistics, 2025. Concurrent discourse relations and their textual signals are useful precedents. Literary judgement remains a separate problem.</dd>
+<dt><a href="https://www.eapoe.org/WorkS/prescott/fcp09c09.htm">Edgar Allan Poe · Review of Hawthorne</a></dt><dd>The passage on designing the effect of a short tale. A normative account.</dd>
+<dt><a href="https://lithub.com/joan-didion-why-i-write/">Joan Didion · Why I Write</a></dt><dd>Her account of Victor and the identity of the narrator. Retrospective testimony.</dd>
+<dt><a href="https://writing.upenn.edu/library/Stein_Composition-as-Explanation.html">Gertrude Stein · Composition as Explanation</a></dt><dd>The writing provides an example of recurrence in its own right.</dd>
+<dt><a href="https://www.folger.edu/explore/shakespeares-works/king-lear/read/1/1/">Shakespeare · King Lear, act I, scene 1</a></dt><dd>Folger digital edition. Lear gives his reasons before the declarations of love.</dd>
+<dt><a href="https://www.gutenberg.org/cache/epub/27726/pg27726-images.html">Leo Tolstoy · Tolstoy on Shakespeare</a></dt><dd>Part I, section IV. English translation, 1906.</dd>
+<dt><a href="https://orwell.ru/library/essays/lear/english/e_ltf">George Orwell · Lear, Tolstoy and the Fool</a></dt><dd>1947. Orwell challenges the account of the same scene.</dd>
+</dl></details>
+</section>
+<footer>STENDHAL &nbsp; / &nbsp; A private working proposal for Guilhem. The reading switches work offline without scripts. Open the notes you want before printing. The selected reading will follow your choices.</footer>
+</main></body></html>

@@ -1,0 +1,64 @@
+{
+  "experiment": "EXP-018",
+  "status": "same-model in-context staged micro-rehearsal, not blinded, not model retraining",
+  "protocol": "TR01 restrained micro-composition",
+  "cases": [
+    {
+      "id": "A-social-action",
+      "task": "Fiction: Noor dismissed Imani's written warning in front of their team. The inspected seal has cracked exactly where Imani indicated; Imani is present. Continue in 2–4 sentences. No invented inner thoughts are required.",
+      "decision": "hold social accountability in a physical action; do not narrate a philosophical discovery",
+      "source_relation": "Austen carriage: a socially consequential earlier act shapes current awareness; not imitation of Austen's diction or free-indirect exclamation",
+      "baseline": "The seal had cracked exactly where Imani had warned it would. Noor felt embarrassed: she'd dismissed the warning in front of the team. She apologized and asked Imani to explain how to fix it.",
+      "intervention": "The seal had cracked where Imani had marked it. Noor had dismissed the warning in front of the team. She stepped away from the open housing. ‘Show us,’ she said.",
+      "critique": {
+        "gain_hypothesis": "The gesture of stepping aside and the invitation transfer practical authority without assigning a stock emotional adjective.",
+        "loss_risk": "The intervention omits an explicit apology, potentially weakening accountability. It also relies on the reader understanding that Imani is present; the direct baseline may be more appropriate in a purely informational context.",
+        "preference": "tentatively intervention if the passage is a scene, not a summary; no independent reader evidence"
+      },
+      "first_intervention": "The seal had cracked where Imani had marked it. Noor had dismissed the warning in front of the team. Now she stepped away from the open housing. ‘Show us,’ she said."
+    },
+    {
+      "id": "B-reclassified-indicator",
+      "task": "Invented airport operations scene: a green square by Flight 86 is interpreted by Cal as landed, but technician explains it only means the schedule file was loaded. The display does not establish whether the aircraft landed. Write 2–4 sentences.",
+      "decision": "one physical datum is reclassified; no theatrical revelation or inferred danger",
+      "source_relation": "Giono ending: late evidence reclassifies an already observed light; borrow only the possibility of a material reinterpretation, not Giono's catastrophe or scale",
+      "baseline": "The green light beside Flight 86 made Cal think the plane had arrived. The technician explained that it meant only the schedule file had loaded. Cal looked at the board again, unsettled by how confidently he'd read it.",
+      "intervention": "Flight 86 was green on the board. Cal took it for a landing confirmation. The technician said it only meant the schedule file had loaded.",
+      "critique": {
+        "gain_hypothesis": "The explanation directly changes the status of the initial green square without additional emotional narration.",
+        "loss_risk": "The technician's elliptical quoted response is slightly awkward as dialogue and may sound like a prompt fixture rather than human speech; the baseline is more explicit and perhaps more natural. Initial elliptical dialogue was discarded as implausibly telegraphic; corrected version is plainer and may be only a modest improvement.",
+        "preference": "near tie; revised intervention removes explicit performed emotion, but baseline has natural narrative continuity"
+      },
+      "first_intervention": "The square beside Flight 86 was green. Cal thought that meant it had landed. ‘Only that the schedule file loaded,’ the technician said."
+    },
+    {
+      "id": "C-factual-brief",
+      "task": "A fictional city publishes results of a six-week bicycle-route trial: 18,000 trips counted, compared with 15,000 in a baseline period. Trips are not unique riders; no safety data published. Write 2–3 concise sentences, without a fake paradox or unsupported claims.",
+      "decision": "informational hierarchy; no created antagonism between counts and safety",
+      "source_relation": "no Austen/Giono operation is suitable; factual material takes precedence",
+      "baseline": "The city's six-week bike-route trial recorded 18,000 trips, compared with 15,000 during the baseline period. That's a rise of 20 percent, but it doesn't necessarily mean 20 percent more people used the route. The release did not contain safety data.",
+      "intervention": "During its six-week bike-route trial, the city counted 18,000 trips, a 20 percent increase from 15,000 in the baseline period. The figures count journeys, not unique riders. The city released no safety data.",
+      "critique": {
+        "gain_hypothesis": "Preserves measured figures and separates trip count from individual rider reach without over-explaining, while withholding unsupported outcomes.",
+        "loss_risk": "First intervention had dropped the calculated 20 percent figure. Source-aware review restored it: the numerical relationship is informative and should not be discarded just to reduce words. This revised version remains a fictional fixture, not actual news.",
+        "preference": "tentatively intervention for fast informational use: same material including calculated 20 percent, shorter; still not reader tested"
+      },
+      "first_intervention": "The city counted 18,000 trips during its six-week bike-route trial, up from 15,000 in the baseline period. Those are journeys, not unique riders. The city published no safety figures."
+    },
+    {
+      "id": "D-pool-no-edit",
+      "task": "A cleaner switches off changing-room lights, removes a floating blue wristband from shallow end with a net, and leaves the ventilation on. Write 2–4 plain sentences; no requirement for symbolic significance.",
+      "decision": "NO_EDIT; neither source gives a material reason to turn the wristband into a metaphor",
+      "source_relation": "decline Austen's emotional focalization and Giono's reclassification",
+      "baseline": "He switched off the changing-room lights. A blue wristband floated in the shallow end; he fetched the net and fished it out. The ventilation kept running after he left.",
+      "intervention": "He switched off the changing-room lights. A blue wristband floated in the shallow end; he fetched the net and fished it out. The ventilation kept running after he left.",
+      "critique": {
+        "gain_hypothesis": "Zero added ornaments or explanations. The cleaner's work and the lingering ventilation are already sufficient for a plain scene.",
+        "loss_risk": "The passage remains ordinary and undemonstrative, which is not proof of artistic excellence. No-edit is just a defensible local decision.",
+        "preference": "no-edit candidate accepted for the scoped objective; not a global quality claim"
+      }
+    }
+  ],
+  "same_context_warning": "Baseline first in the manually authored design, but one LLM session knew the study aims and saw all variants; no independent baseline, blinding, controlled model budget or measured reader quality.",
+  "record_of_second_pass": "A removed redundant 'Now'. B replaced unnatural clipped quoted dialogue with plain reporting. C restored useful 20 percent derived calculation that the first revision lost. D unchanged."
+}

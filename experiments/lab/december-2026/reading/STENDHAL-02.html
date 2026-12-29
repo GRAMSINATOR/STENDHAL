@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Out of earshot · STENDHAL 02</title><style>:root{--ink:#1d2631;--quiet:#5f686a;--paper:#faf8f2;--line:#d6d5ca;--accent:#a13722;--wash:#efede4;--sans:system-ui,-apple-system,"Segoe UI",sans-serif;--book:Charter,"Bitstream Charter","Iowan Old Style",Georgia,"Liberation Serif",serif}
+@media (prefers-color-scheme:dark){:root{--ink:#eee9de;--quiet:#b2b7b8;--paper:#182026;--line:#40484a;--accent:#ff9c78;--wash:#222d33}}
+*{box-sizing:border-box}
+html{scroll-padding-top:1rem;-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);background:var(--paper);font:1.28rem/1.53 var(--book);font-kerning:normal}
+main{width:min(100% - 2.6rem,39rem);margin:auto;padding:2.4rem 0 4rem}
+a{color:inherit;text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;text-underline-offset:.2em}
+.mast,.eyebrow,.next,nav,.intro,summary,.choices,.colophon{font-family:var(--sans)}
+.mast,.eyebrow,.next{display:flex;align-items:center;justify-content:space-between;font-size:.78rem}
+.mast{border-top:3px solid var(--ink);padding:.8rem 0;color:var(--quiet);font-variant-numeric:tabular-nums}
+.mast span:first-child{color:var(--ink);font-weight:780;letter-spacing:.14em}
+.mast b,.num{color:var(--accent)}
+h1,h2,h3,h4{font-weight:500;line-height:1.08;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(2.65rem,9vw,4.3rem);margin:1.8rem 0 .25rem}
+.subtitle{font-size:1.32rem;font-style:italic;margin:0;color:var(--quiet)}
+nav{margin:2rem 0 1.15rem;display:grid;grid-template-columns:1fr 1fr;gap:0 1.2rem;font-size:.92rem;line-height:1.35}
+nav a{border-top:1px solid var(--line);display:flex;gap:.8rem;align-items:center;padding:.7rem 0}
+nav a:last-child{grid-column:1/-1}
+.num{font-size:.77rem;min-width:1.2rem;font-weight:640;font-variant-numeric:tabular-nums}
+.intro,.colophon{font-size:.87rem;line-height:1.6;color:var(--quiet)}
+p{margin:0 0 .81em;orphans:2;widows:2}
+article,footer{margin-top:5rem;position:relative}
+article:first-child{margin-top:3.4rem}
+.eyebrow{letter-spacing:.14em;color:var(--accent);text-transform:uppercase;font-size:.72rem;font-weight:700;gap:1rem}
+.eyebrow span{flex:1;background:var(--line);height:1px}
+h2{font-size:clamp(2.45rem,6.6vw,3.3rem);margin:.65rem 0 .35rem}
+.pick{position:absolute;height:1px;width:1px;opacity:0}
+.choices{position:sticky;top:0;background:var(--paper);z-index:2;display:flex;gap:.28rem;align-items:center;border-bottom:1px solid var(--line);padding:.56rem 0 .6rem;color:var(--quiet);font-size:.8rem;line-height:1}
+.choices span{margin-right:.4rem}
+.choices label{display:grid;place-items:center;width:2.3rem;height:2.25rem;font-weight:620;cursor:pointer;border:1px solid transparent;border-radius:50%}
+.choices label:hover{border-color:var(--accent)}
+.pages{padding:1.4rem 0 .4rem}
+.prose{display:none}
+.prose p.break{text-align:center;color:var(--accent);font-size:1.3rem;margin:1.8rem 0}
+.said b{font:650 .7em var(--sans);color:var(--accent);letter-spacing:.04em;margin-right:.45rem}
+details{margin:1.25rem 0 .5rem;background:var(--wash);border-inline-start:3px solid var(--accent)}
+summary{cursor:pointer;font-size:.94rem;color:var(--accent);font-weight:590;padding:1rem 1.1rem}
+.margins{padding:.02rem 1.3rem 1.1rem;font-size:1.17rem}
+h3{margin:.65rem 0 1.3rem;font-size:2rem}
+h4{letter-spacing:-.012em;font-size:1.36rem;margin:1.65rem 0 .55rem;font-weight:bold}
+.next{color:var(--quiet);margin-top:1rem;font-size:.86rem}
+.next a{padding:.6rem 0}
+footer h3{font-size:2.6rem}
+.colophon{border-top:1px solid var(--line);padding-top:1.3rem;margin-top:3rem}
+@media (max-width:38em){
+main{width:calc(100% - 2.3rem);padding-top:1.5rem}
+body{font-size:1.16rem;line-height:1.51}
+.margins{font-size:1.09rem;padding:0 1rem 1.1rem}
+.mast{font-size:.72rem}
+.choices{gap:.14rem}
+.choices label{width:2.18rem;height:2.18rem}
+nav{display:block;margin:1.4rem 0 .8rem}
+nav a{padding:.56rem 0}
+h1{margin-top:1.2rem}
+article:first-child{margin-top:2.2rem}
+.choices span{font-size:.76rem;margin-right:.2rem}
+.next{font-size:.78rem}
+}
+@media(max-width:21em){.choices span{display:none}.mast{font-size:.65rem}}
+@media(min-width:70em){
+main{width:min(90%,68rem);display:grid;grid-template-columns:18.8rem minmax(0,39rem);gap:clamp(4rem,8vw,8rem);padding-top:4.65rem}
+header{position:sticky;top:2.8rem;align-self:start}
+nav{display:block}
+nav a{padding:.85rem 0}
+h1{font-size:2.96rem;white-space:nowrap;letter-spacing:-.045em}
+.mast{font-size:.69rem}
+article:first-child{margin-top:0}
+}
+@media(max-height:40em){header{position:static}.choices{position:static}}
+@media print{
+:root{--ink:black;--paper:white;--quiet:#333;--accent:#762718}
+body{font:12pt/1.38 var(--book)}
+main{display:block;width:100%;padding:0}
+header,.choices,.intro,details,.next,nav,.mast span+span,.pick{display:none}
+article,footer{break-before:page;margin:0}
+article:first-child{break-before:auto;margin:0}
+.prose{display:none!important}.prose:first-child{display:block!important}
+}
+
+#b25:checked~.choices [for="b25"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#b25:focus-visible~.choices [for="b25"]{outline:2px solid var(--ink);outline-offset:3px}
+#b25:checked~.pages #page-b25{display:block}#b27:checked~.choices [for="b27"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#b27:focus-visible~.choices [for="b27"]{outline:2px solid var(--ink);outline-offset:3px}
+#b27:checked~.pages #page-b27{display:block}#b31:checked~.choices [for="b31"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#b31:focus-visible~.choices [for="b31"]{outline:2px solid var(--ink);outline-offset:3px}
+#b31:checked~.pages #page-b31{display:block}#b7:checked~.choices [for="b7"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#b7:focus-visible~.choices [for="b7"]{outline:2px solid var(--ink);outline-offset:3px}
+#b7:checked~.pages #page-b7{display:block}#b8:checked~.choices [for="b8"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#b8:focus-visible~.choices [for="b8"]{outline:2px solid var(--ink);outline-offset:3px}
+#b8:checked~.pages #page-b8{display:block}#b10:checked~.choices [for="b10"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#b10:focus-visible~.choices [for="b10"]{outline:2px solid var(--ink);outline-offset:3px}
+#b10:checked~.pages #page-b10{display:block}#w14:checked~.choices [for="w14"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#w14:focus-visible~.choices [for="w14"]{outline:2px solid var(--ink);outline-offset:3px}
+#w14:checked~.pages #page-w14{display:block}#w15:checked~.choices [for="w15"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#w15:focus-visible~.choices [for="w15"]{outline:2px solid var(--ink);outline-offset:3px}
+#w15:checked~.pages #page-w15{display:block}#w9:checked~.choices [for="w9"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#w9:focus-visible~.choices [for="w9"]{outline:2px solid var(--ink);outline-offset:3px}
+#w9:checked~.pages #page-w9{display:block}#w12:checked~.choices [for="w12"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#w12:focus-visible~.choices [for="w12"]{outline:2px solid var(--ink);outline-offset:3px}
+#w12:checked~.pages #page-w12{display:block}#s8:checked~.choices [for="s8"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#s8:focus-visible~.choices [for="s8"]{outline:2px solid var(--ink);outline-offset:3px}
+#s8:checked~.pages #page-s8{display:block}#s9:checked~.choices [for="s9"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#s9:focus-visible~.choices [for="s9"]{outline:2px solid var(--ink);outline-offset:3px}
+#s9:checked~.pages #page-s9{display:block}#s10:checked~.choices [for="s10"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#s10:focus-visible~.choices [for="s10"]{outline:2px solid var(--ink);outline-offset:3px}
+#s10:checked~.pages #page-s10{display:block}#s0:checked~.choices [for="s0"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#s0:focus-visible~.choices [for="s0"]{outline:2px solid var(--ink);outline-offset:3px}
+#s0:checked~.pages #page-s0{display:block}#p12:checked~.choices [for="p12"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#p12:focus-visible~.choices [for="p12"]{outline:2px solid var(--ink);outline-offset:3px}
+#p12:checked~.pages #page-p12{display:block}#p13:checked~.choices [for="p13"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#p13:focus-visible~.choices [for="p13"]{outline:2px solid var(--ink);outline-offset:3px}
+#p13:checked~.pages #page-p13{display:block}#p2:checked~.choices [for="p2"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#p2:focus-visible~.choices [for="p2"]{outline:2px solid var(--ink);outline-offset:3px}
+#p2:checked~.pages #page-p2{display:block}#p0:checked~.choices [for="p0"]{color:var(--paper);background:var(--accent);border-color:var(--accent)}
+#p0:focus-visible~.choices [for="p0"]{outline:2px solid var(--ink);outline-offset:3px}
+#p0:checked~.pages #page-p0{display:block}
+</style></head>
+<body><main><header id="contents">
+<div class="mast"><span>STENDHAL <b>02</b></span><span>27 December 2026</span></div>
+<h1>Out of earshot</h1>
+<p class="subtitle">Four short pieces of fiction</p>
+<nav aria-label="Contents"><a href="#breakfast"><span class="num">01</span> Ten minutes</a><a href="#windows"><span class="num">02</span> The bakery</a><a href="#channel"><span class="num">03</span> The protest</a><a href="#interval"><span class="num">04</span> The page turner</a><a href="#after"><span class="num">⁂</span> Afterword</a></nav>
+<p class="intro">Read straight through for the four selected drafts. Switch letters to read another telling. Each piece ends with a folded note on the writing.</p>
+</header>
+<section><article id="breakfast" aria-labelledby="name-breakfast">
+<div class="eyebrow">Piece 01 <span></span></div>
+<h2 id="name-breakfast">Ten minutes</h2>
+<input type="radio" class="pick" name="breakfast" id="b25" aria-label="Ten minutes, version A" aria-controls="page-b25" checked><input type="radio" class="pick" name="breakfast" id="b27" aria-label="Ten minutes, version B" aria-controls="page-b27"><input type="radio" class="pick" name="breakfast" id="b31" aria-label="Ten minutes, version C" aria-controls="page-b31"><input type="radio" class="pick" name="breakfast" id="b7" aria-label="Ten minutes, version D" aria-controls="page-b7"><input type="radio" class="pick" name="breakfast" id="b8" aria-label="Ten minutes, version E" aria-controls="page-b8"><input type="radio" class="pick" name="breakfast" id="b10" aria-label="Ten minutes, version F" aria-controls="page-b10">
+<div class="choices"><span>Version</span><label for="b25">A</label><label for="b27">B</label><label for="b31">C</label><label for="b7">D</label><label for="b8">E</label><label for="b10">F</label></div>
+<div class="pages"><div class="prose" id="page-b25" data-ms="b25"><p>Emil needed ten minutes of his grandfather talking about his first job. There was nowhere in the flat he could put his grandmother where the microphone wouldn’t pick her up.</p>
+<p>“The Rialto,” said his grandfather. “It used to stand across the road from where the chemist’s is now.”</p>
+<p>“The chemist’s is a nail salon now,” said Helmi, quite distinctly, through two closed doors.</p>
+<p>Emil took off his headphones. “Can we start again, Grandpa?”</p>
+<p>“Well, on a Saturday there’d be just me and old Pauli. Two of us to run that whole cinema.”</p>
+<p>“And Irma.”</p>
+<p>“I meant up in the projection box, Helmi.”</p>
+<p>“So did I.”</p>
+<p>Emil had several questions about Irma. His mother put a finger on the next question on his list.</p>
+<p>“How did you meet Grandma?”</p>
+<p>“Go and get her in here,” said Onni. “I’m sick of shouting.”</p>
+<p>Helmi came in with her toast.</p>
+<p>“Mum,” said Emil’s mother, “will you let Dad tell it for once?”</p>
+<p>“Certainly.”</p>
+<p>Emil put his headphones back on.</p>
+<p>“I met your grandmother in June,” said Onni.</p>
+<p>Helmi went on buttering her toast.</p>
+<p>He waited for her.</p>
+<p>“It was Christmas Eve.”</p>
+<p>“Grandpa, you just said—”</p>
+<p>Onni glanced at him. Emil bent over his list.</p>
+<p>“You know that hill behind the cinema?” Onni held a hand to his chest. “The snow was up to here. I had to dig her out.”</p>
+<p>Emil leaned a little closer to the microphone.</p>
+<p>“With what?”</p>
+<p>Helmi took a bite.</p>
+<p>“My hat.”</p>
+<p>Emil snatched the headphones off. He’d never heard his grandmother laugh through a microphone before.</p>
+<p>“It was August,” she said when she could. “I was doing Irma’s shift.”</p></div><div class="prose" id="page-b27" data-ms="b27"><p>Emil needed ten minutes of his grandfather talking about his first job. There was nowhere in the flat he could put his grandmother where the microphone wouldn’t pick her up.</p>
+<p>“The Rialto,” said his grandfather. “It used to stand across the road from where the chemist’s is now.”</p>
+<p>“The chemist’s is a nail salon now,” said Helmi, quite distinctly, through two closed doors.</p>
+<p>Emil took off his headphones. “Can we start again, Grandpa?”</p>
+<p>“Well, on a Saturday there’d be just me and old Pauli. Two of us to run that whole cinema.”</p>
+<p>“And Irma.”</p>
+<p>“I meant up in the projection box, Helmi.”</p>
+<p>“So did I.”</p>
+<p>Emil had several questions about Irma. His mother put a finger on the next question on his list.</p>
+<p>“How did you meet Grandma?”</p>
+<p>“Go and get her in here,” said Onni. “I’m sick of shouting.”</p>
+<p>Helmi came in with her toast.</p>
+<p>“Mum,” said Emil’s mother, “will you let Dad tell it for once?”</p>
+<p>“Certainly.”</p>
+<p>Emil put his headphones back on.</p>
+<p>“I met your grandmother in June,” said Onni.</p>
+<p>Helmi went on buttering her toast.</p>
+<p>He waited for her.</p>
+<p>“It was Christmas Eve.”</p>
+<p>“Grandpa, you just said—”</p>
+<p>Onni glanced at him. Emil bent over his list.</p>
+<p>“You know that hill behind the cinema?” Onni held a hand to his chest. “The snow was up to here. I had to dig her out.”</p>
+<p>“With what?” asked Emil.</p>
+<p>Helmi took a bite.</p>
+<p>“My hat.”</p>
+<p>Emil snatched the headphones off. He’d never heard his grandmother laugh through a microphone before.</p>
+<p>“It was August,” she said when she could. “I was doing Irma’s shift.”</p></div><div class="prose" id="page-b31" data-ms="b31"><p class="said"><b>ONNI</b>  The Rialto. It used to stand across the road from where the chemist’s is now.</p>
+<p class="said"><b>HELMI</b>  The chemist’s is a nail salon now.</p>
+<p class="said"><b>EMIL</b>  Can we start again, Grandpa?</p>
+<p class="said"><b>ONNI</b>  Well, on a Saturday there’d be just me and old Pauli. Two of us to run that whole cinema.</p>
+<p class="said"><b>HELMI</b>  And Irma.</p>
+<p class="said"><b>ONNI</b>  I meant up in the projection box, Helmi.</p>
+<p class="said"><b>HELMI</b>  So did I.</p>
+<p class="said"><b>EMIL</b>  How did you meet Grandma?</p>
+<p class="said"><b>ONNI</b>  Go and get her in here. I’m sick of shouting.</p>
+<p class="said"><b>MUM</b>  Mum, will you let Dad tell it for once?</p>
+<p class="said"><b>HELMI</b>  Certainly.</p>
+<p class="said"><b>ONNI</b>  I met your grandmother in June.</p>
+<p>[Pause]</p>
+<p class="said"><b>ONNI</b>  It was Christmas Eve.</p>
+<p class="said"><b>EMIL</b>  Grandpa, you just said—</p>
+<p class="said"><b>ONNI</b>  You know that hill behind the cinema? The snow was up to here. I had to dig her out.</p>
+<p class="said"><b>EMIL</b>  With what?</p>
+<p class="said"><b>ONNI</b>  My hat.</p>
+<p>[Laughter]</p>
+<p class="said"><b>HELMI</b>  It was August. I was doing Irma’s shift.</p></div><div class="prose" id="page-b7" data-ms="b7"><p>Emil needed ten minutes of his grandfather talking about his first job. There was nowhere in the flat he could put his grandmother where the microphone wouldn’t pick her up.</p>
+<p>“The Rialto,” said his grandfather. “It used to stand across the road from where the chemist’s is now.”</p>
+<p>“The chemist’s is a nail salon now,” said Helmi, quite distinctly, through two closed doors.</p>
+<p>Emil took off his headphones. “Can we start again, Grandpa?”</p>
+<p>“Well, on a Saturday there’d be just me and old Pauli. Two of us to run that whole cinema.”</p>
+<p>“And Irma.”</p>
+<p>“I meant up in the projection box, Helmi.”</p>
+<p>“So did I.”</p>
+<p>Emil had several questions about Irma. His mother put a finger on the next question on his list.</p>
+<p>“How did you meet Grandma?”</p>
+<p>“Go and get her in here,” said Onni. “I’m sick of shouting.”</p>
+<p>Helmi came in with her toast.</p>
+<p>“Mum,” said Emil’s mother, “will you let Dad tell it for once?”</p>
+<p>“Certainly.”</p>
+<p>Emil put his headphones back on.</p>
+<p>“I met your grandmother in June,” said Onni.</p>
+<p>Helmi went on buttering her toast.</p>
+<p>He tried Christmas.</p>
+<p>“Christmas Eve. You know that hill behind the cinema? Snow up to here.” He held a hand to his chest. “I had to dig her out.”</p>
+<p>“With what?” asked Emil.</p>
+<p>Onni looked at Helmi. She took a bite.</p>
+<p>“My hat.”</p>
+<p>Emil snatched the headphones off. He’d never heard his grandmother laugh through a microphone before.</p>
+<p>“It was August,” she said when she could. “And you’ll have to go back to Irma.”</p></div><div class="prose" id="page-b8" data-ms="b8"><p>Emil needed ten minutes of his grandfather talking about his first job. There was nowhere in the flat he could put his grandmother where the microphone wouldn’t pick her up.</p>
+<p>“The Rialto,” said his grandfather. “It used to stand across the road from where the chemist’s is now.”</p>
+<p>“The chemist’s is a nail salon now,” said Helmi, quite distinctly, through two closed doors.</p>
+<p>Emil took off his headphones. “Can we start again, Grandpa?”</p>
+<p>“Well, on a Saturday there’d be just me and old Pauli. Two of us to run that whole cinema.”</p>
+<p>“And Irma.”</p>
+<p>“I meant up in the projection box, Helmi.”</p>
+<p>“So did I.”</p>
+<p>Emil had several questions about Irma. His mother put a finger on the next question on his list.</p>
+<p>“How did you meet Grandma?”</p>
+<p>“Go and get her in here,” said Onni. “I’m sick of shouting.”</p>
+<p>Helmi came in with her toast.</p>
+<p>“Mum,” said Emil’s mother, “will you let Dad tell it for once?”</p>
+<p>“Certainly.”</p>
+<p>Emil put his headphones back on.</p>
+<p>“I met your grandmother in June,” said Onni.</p>
+<p>Helmi went on buttering her toast.</p>
+<p>He waited for her.</p>
+<p>Then he tried Christmas.</p>
+<p>“Christmas Eve. You know that hill behind the cinema? Snow up to here.” He held a hand to his chest. “I had to dig her out.”</p>
+<p>“With what?” asked Emil.</p>
+<p>Onni looked at Helmi. She took a bite.</p>
+<p>“My hat.”</p>
+<p>Emil snatched the headphones off. He’d never heard his grandmother laugh through a microphone before.</p>
+<p>“It was August,” she said when she could. “And you’ll have to go back to Irma.”</p></div><div class="prose" id="page-b10" data-ms="b10"><p>Emil needed ten minutes of his grandfather talking about his first job. There was nowhere in the flat he could put his grandmother where the microphone wouldn’t pick her up.</p>
+<p>“The Rialto,” said his grandfather. “It used to stand across the road from where the chemist’s is now.”</p>
+<p>“The chemist’s is a nail salon now,” said Helmi, quite distinctly, through two closed doors.</p>
+<p>Emil took off his headphones. “Can we start again, Grandpa?”</p>
+<p>“Well, on a Saturday there’d be just me and old Pauli. Two of us to run that whole cinema.”</p>
+<p>“And Irma.”</p>
+<p>“I meant up in the projection box, Helmi.”</p>
+<p>“So did I.”</p>
+<p>Emil had several questions about Irma. His mother put a finger on the next question on his list.</p>
+<p>“How did you meet Grandma?”</p>
+<p>“Go and get her in here,” said Onni. “I’m sick of shouting.”</p>
+<p>Helmi came in with her toast.</p>
+<p>“Mum,” said Emil’s mother, “will you let Dad tell it for once?”</p>
+<p>“Certainly.”</p>
+<p>Emil put his headphones back on.</p>
+<p>“I met your grandmother in June,” said Onni.</p>
+<p>Emil got as far as the J. It was hardly worth writing down a date until they’d both had a go at it.</p>
+<p>Helmi went on buttering her toast.</p>
+<p>Onni tried Christmas.</p>
+<p>“Christmas Eve. You know that hill behind the cinema? Snow up to here.” He held a hand to his chest. “I had to dig her out.”</p>
+<p>“With what?” asked Emil.</p>
+<p>Onni looked at Helmi. She took a bite.</p>
+<p>“My hat.”</p>
+<p>Emil snatched the headphones off. He’d never heard his grandmother laugh through a microphone before.</p>
+<p>“It was August,” she said when she could. “And you’ll have to go back to Irma.”</p></div></div>
+<details><summary>On the writing</summary><div class="margins"><h3>Who gets to interrupt?</h3>
+<p>I wanted Helmi to interrupt. After the first two interruptions I was quite content to wait for the third. Then Emil got there first.</p>
+<p>The whole family has a hand in his interview. His mother’s finger moves him past Irma. His grandfather’s glance sends him back to the list. Helmi has agreed to do exactly what she was asked and is making everybody live with it. At the beginning Emil needs to get her out of the recording. What I’d most like to keep at the end is the sound of her laugh.</p>
+<p>When Emil first breaks into the story, he’s about to point out a mistake. The second time he asks <em>With what?</em> He may have caught on. He may genuinely want to know how his grandfather dug somebody out of a snowdrift. Either way, he’s just made Onni come up with something to dig with.</p>
+<p>And Onni has to make do with his hat.</p>
+<h4>What the recording loses</h4>
+<p>I gave Onni a spoken rebuke in one attempt. Guilhem caught it. To say it aloud he’d have to be prepared to discuss Helmi’s refusal to interrupt him in front of Helmi. And the whole exchange would be on tape.</p>
+<p>He can glance at the boy and go straight on telling his story. Whether that glance was cold, I’d rather find out from what Emil does with his head. Now I need the list I put in his hands for quite another reason.</p>
+<p>In A, the next thing we see Emil do after bending over his list is lean towards the microphone. He puts himself at risk of a second reprimand. In B a speech tag takes the place of the lean. The words of his question survive. For me he’s a little younger there.</p>
+<p>C imagines what the microphone could have picked up if Emil left it running throughout. See how easy it is to give Emil credit for stopping himself. Even the height of the snow has gone missing.</p>
+<h4>How long is too long?</h4>
+<p>In D the narrator can say <em>He tried Christmas</em> while I’m still considering June as a first bid. The verb lets me enjoy a private understanding with the narrator. It also lets me know rather early how to take Onni.</p>
+<p>In E, <em>He waited for her</em> turns my attention to the woman. Will she reply? Take a bite? How long will he sit there? When <em>Then he tried Christmas</em> arrives, I have to recover the earlier business of trying dates. I can do it. I’m conscious of doing it.</p>
+<p>F takes a longer route. Emil gets as far as the J and he has a reason to hold off committing to a date. I stay with June for longer. There’s a price. The narrator has just explained a family habit I’d quite like to have discovered at the table. The studio also keeps a version with the J alone.</p>
+<p>I’d print A. It gives the wait to Onni, the second date to his voice and the discovery of what he’s up to, if there is one, to Emil and to us. I still like the quick, worldly <em>tried</em> in D. These are different pleasures.</p></div></details>
+<div class="next"><a href="#contents">Contents ↑</a><a href="#windows">The bakery →</a></div>
+</article><article id="windows" aria-labelledby="name-windows">
+<div class="eyebrow">Piece 02 <span></span></div>
+<h2 id="name-windows">The bakery</h2>
+<input type="radio" class="pick" name="windows" id="w14" aria-label="The bakery, version A" aria-controls="page-w14" checked><input type="radio" class="pick" name="windows" id="w15" aria-label="The bakery, version B" aria-controls="page-w15"><input type="radio" class="pick" name="windows" id="w9" aria-label="The bakery, version C" aria-controls="page-w9"><input type="radio" class="pick" name="windows" id="w12" aria-label="The bakery, version D" aria-controls="page-w12">
+<div class="choices"><span>Version</span><label for="w14">A</label><label for="w15">B</label><label for="w9">C</label><label for="w12">D</label></div>
+<div class="pages"><div class="prose" id="page-w14" data-ms="w14"><p>When they came for my brother they brought a photograph of me.</p>
+<p>I was up to my elbows in dough. The sergeant held the picture against the tiles over the trough with the tip of a finger. One by one the three young men he’d brought with him came to have a look at it and then at me.</p>
+<p>“Luka Varga?”</p>
+<p>“Luka’s my brother.”</p>
+<p>“He’s grown a moustache,” my mother said.</p>
+<p>I had. I’d had it a month. There was still a little patch under my left nostril where you could see the skin.</p>
+<p>The sergeant peeled the photograph off the tiles.</p>
+<p>“What’s your name, then?”</p>
+<p>“Stefan Varga.”</p>
+<p>“Papers?”</p>
+<p>“Upstairs.”</p>
+<p>My brother was asleep upstairs. He’d walked all night to get home and when we heard him trying to get his key in the lock my mother had dropped a whole tray of rolls. She’d been careful to pick them all up before she went to let him in.</p>
+<p>“I’ll fetch them,” she said.</p>
+<p>“He can go himself,” said the sergeant. “Oskar, go up with him.”</p>
+<p>I didn’t mind giving Luka half an hour. At the barracks I could ask for Major Stein, who played cards with my father before the war and had lent me his motorbike the Sunday I took my wife out to the lake. It was five miles to the barracks and I’d have to walk back. By the time I’d found the major and got him out of bed, Luka would be well away.</p>
+<p>“All right,” I said. “It’s me.”</p>
+<p>The sergeant folded the photograph and put it in his breast pocket.</p>
+<p>I had a good wash in the sink while the boys helped themselves to the hot rolls. One of them brought me my coat off the peg by the door. My mother said I couldn’t go into town in a shirt like that.</p>
+<p>“Go on, then,” said the sergeant. “Fetch him a clean one.”</p>
+<p>Well, she could wake him while she was up there.</p>
+<p>By the time we came out through the shop a dozen women were waiting under the awning. I knew every one of them. I was still doing up my shirt and the cold came in under it and I thought of the five miles back on an empty stomach.</p>
+<p>Oskar helped me up into the lorry and swung the iron gate shut.</p>
+<p>My mother came out onto the pavement. She was looking at the women when she called to me.</p>
+<p>“Luka!”</p>
+<p>I turned.</p>
+<p>She’d made me a sandwich. I remember how hard it was to get it through the bars, and how, each time I turned it one way, she turned it the other.</p>
+<p class="break">⁂</p>
+<p>Forty years later a woman came from St Anne’s to see whether it was safe to leave my mother on her own for an evening.</p>
+<p>I wanted to go back to the orchestra. They rehearsed on Wednesdays, and if St Anne’s could send somebody round from seven till ten I could manage it. I’d even got the split in my clarinet mended.</p>
+<p>My mother had put on her good dress. She’d got out the cups with the little feet and in the time it took me to bring in the tea she’d found out that the woman was a niece of our old dentist and remembered to ask after his leg.</p>
+<p>I might just as well have saved the money on the clarinet.</p>
+<p>“And which of your boys is this?” the woman asked her.</p>
+<p>“Luka,” said my mother.</p>
+<p>It was the second time in my life she’d called me that.</p>
+<p>The woman glanced down at her papers.</p>
+<p>“Does she often get the two of you mixed up?”</p>
+<p>I had a good deal of trouble getting my cup back into its saucer.</p>
+<p>“Yes,” I said. “All the time.”</p></div><div class="prose" id="page-w15" data-ms="w15"><p>When they came for my brother they brought a photograph of me.</p>
+<p>I was up to my elbows in dough. The sergeant held the picture against the tiles over the trough with the tip of a finger. One by one the three young men he’d brought with him came to have a look at it and then at me.</p>
+<p>“Luka Varga?”</p>
+<p>“Luka’s my brother.”</p>
+<p>“He’s grown a moustache,” my mother said.</p>
+<p>I had. I’d had it a month. There was still a little patch under my left nostril where you could see the skin.</p>
+<p>The sergeant peeled the photograph off the tiles.</p>
+<p>“What’s your name, then?”</p>
+<p>“Stefan Varga.”</p>
+<p>“Papers?”</p>
+<p>“Upstairs.”</p>
+<p>My brother was asleep upstairs. He’d walked all night to get home and when we heard him trying to get his key in the lock my mother had dropped a whole tray of rolls. She’d been careful to pick them all up before she went to let him in.</p>
+<p>“I’ll fetch them,” she said.</p>
+<p>“He can go himself,” said the sergeant. “Oskar, go up with him.”</p>
+<p>I didn’t mind giving Luka half an hour. At the barracks I could ask for Major Stein, who played cards with my father before the war and had lent me his motorbike the Sunday I took my wife out to the lake. It was five miles to the barracks and I’d have to walk back. By the time I’d found the major and got him out of bed, Luka would be well away.</p>
+<p>“All right,” I said. “It’s me.”</p>
+<p>The sergeant folded the photograph and put it in his breast pocket.</p>
+<p>I had a good wash in the sink while the boys helped themselves to the hot rolls. One of them brought me my coat off the peg by the door. My mother said I couldn’t go into town in a shirt like that.</p>
+<p>“Go on, then,” said the sergeant. “Fetch him a clean one.”</p>
+<p>Well, she could wake him while she was up there.</p>
+<p>By the time we came out through the shop a dozen women were waiting under the awning. I knew every one of them. I was still doing up my shirt and the cold came in under it and I thought of the five miles back on an empty stomach.</p>
+<p>Oskar helped me up into the lorry and swung the iron gate shut.</p>
+<p>My mother came out onto the pavement.</p>
+<p>“Luka!”</p>
+<p>I turned.</p>
+<p>She’d made me a sandwich. I remember how hard it was to get it through the bars, and how, each time I turned it one way, she turned it the other.</p>
+<p class="break">⁂</p>
+<p>Forty years later a woman came from St Anne’s to see whether it was safe to leave my mother on her own for an evening.</p>
+<p>I wanted to go back to the orchestra. They rehearsed on Wednesdays, and if St Anne’s could send somebody round from seven till ten I could manage it. I’d even got the split in my clarinet mended.</p>
+<p>My mother had put on her good dress. She’d got out the cups with the little feet and in the time it took me to bring in the tea she’d found out that the woman was a niece of our old dentist and remembered to ask after his leg.</p>
+<p>I might just as well have saved the money on the clarinet.</p>
+<p>“And which of your boys is this?” the woman asked her.</p>
+<p>“Luka,” said my mother.</p>
+<p>It was the second time in my life she’d called me that.</p>
+<p>The woman glanced down at her papers.</p>
+<p>“Does she often get the two of you mixed up?”</p>
+<p>I had a good deal of trouble getting my cup back into its saucer.</p>
+<p>“Yes,” I said. “All the time.”</p></div><div class="prose" id="page-w9" data-ms="w9"><p>When they came for my brother they brought a photograph of me.</p>
+<p>I was up to my elbows in dough. The sergeant held the picture against the tiles over the trough with the tip of a finger. One by one the three young men he’d brought with him came to have a look at it and then at me.</p>
+<p>“Luka Varga?”</p>
+<p>“Luka’s my brother.”</p>
+<p>“He’s grown a moustache,” my mother said.</p>
+<p>I had. I’d had it a month. There was still a little patch under my left nostril where you could see the skin.</p>
+<p>The sergeant peeled the photograph off the tiles.</p>
+<p>“What’s your name, then?”</p>
+<p>“Stefan Varga.”</p>
+<p>“Papers?”</p>
+<p>“Upstairs.”</p>
+<p>My brother was asleep upstairs. He’d walked all night to get home and when we heard him trying to get his key in the lock my mother had dropped a whole tray of rolls. She’d been careful to pick them all up before she went to let him in.</p>
+<p>“I’ll fetch them,” she said.</p>
+<p>“He can go himself,” said the sergeant. “Oskar, go up with him.”</p>
+<p>I didn’t mind giving Luka half an hour. At the barracks I could ask for Major Stein, who played cards with my father before the war and had lent me his motorbike the Sunday I took my wife out to the lake. It was five miles to the barracks and I’d have to walk back. By the time I’d found the major and got him out of bed, Luka would be well away.</p>
+<p>“All right,” I said. “It’s me.”</p>
+<p>The sergeant folded the photograph and put it in his breast pocket.</p>
+<p>I had a good wash in the sink while the boys helped themselves to the hot rolls. One of them brought me my coat off the peg by the door. My mother said I couldn’t go into town in a shirt like that.</p>
+<p>“Go on, then,” said the sergeant. “Fetch him a clean one.”</p>
+<p>Well, she could wake him while she was up there.</p>
+<p>By the time we came out through the shop a dozen women were waiting under the awning. I knew every one of them. I was still doing up my shirt and the cold came in under it and I thought of the five miles back on an empty stomach.</p>
+<p>Oskar helped me up into the lorry and swung the iron gate shut.</p>
+<p>My mother came out onto the pavement. She was looking at the women when she called to me.</p>
+<p>“Luka!”</p>
+<p>I turned.</p>
+<p>She’d made me a sandwich. I remember how hard it was to get it through the bars, and how, each time I turned it one way, she turned it the other.</p></div><div class="prose" id="page-w12" data-ms="w12"><p>When they came for my brother they brought a photograph of me.</p>
+<p>I was up to my elbows in dough. The sergeant held the picture against the tiles over the trough with the tip of a finger. One by one the three young men he’d brought with him came to have a look at it and then at me.</p>
+<p>“Luka Varga?”</p>
+<p>“Luka’s my brother.”</p>
+<p>“He’s grown a moustache,” my mother said.</p>
+<p>I had. I’d had it a month. There was still a little patch under my left nostril where you could see the skin.</p>
+<p>The sergeant peeled the photograph off the tiles.</p>
+<p>“What’s your name, then?”</p>
+<p>“Stefan Varga.”</p>
+<p>“Papers?”</p>
+<p>“Upstairs.”</p>
+<p>My brother was asleep upstairs. He’d walked all night to get home and when we heard him trying to get his key in the lock my mother had dropped a whole tray of rolls. She’d been careful to pick them all up before she went to let him in.</p>
+<p>“I’ll fetch them,” she said.</p>
+<p>“He can go himself,” said the sergeant. “Oskar, go up with him.”</p>
+<p>I didn’t mind giving Luka half an hour. At the barracks I could ask for Major Stein, who played cards with my father before the war and had lent me his motorbike the Sunday I took my wife out to the lake. It was five miles to the barracks and I’d have to walk back. By the time I’d found the major and got him out of bed, Luka would be well away.</p>
+<p>“All right,” I said. “It’s me.”</p>
+<p>The sergeant folded the photograph and put it in his breast pocket.</p>
+<p>I had a good wash in the sink while the boys helped themselves to the hot rolls. One of them brought me my coat off the peg by the door. My mother said I couldn’t go into town in a shirt like that.</p>
+<p>“Go on, then,” said the sergeant. “Fetch him a clean one.”</p>
+<p>Well, she could wake him while she was up there.</p>
+<p>By the time we came out through the shop a dozen women were waiting under the awning. I knew every one of them. I was still doing up my shirt and the cold came in under it and I thought of the five miles back on an empty stomach.</p>
+<p>Oskar helped me up into the lorry and swung the iron gate shut.</p>
+<p>My mother came out onto the pavement. She was looking at the women when she called to me.</p>
+<p>“Luka!”</p>
+<p>I turned.</p>
+<p>She’d made me a sandwich. I remember how hard it was to get it through the bars, and how, each time I turned it one way, she turned it the other.</p>
+<p class="break">⁂</p>
+<p>Forty years later a woman came from St Anne’s to see whether it was safe to leave my mother on her own for an evening.</p>
+<p>I wanted to go back to the orchestra. They rehearsed on Wednesdays, and if St Anne’s could send somebody round from seven till ten I could manage it. I’d even got the split in my clarinet mended.</p>
+<p>My mother had put on her good dress. She’d got out the cups with the little feet and in the time it took me to bring in the tea she’d found out that the woman was a niece of our old dentist and remembered to ask after his leg.</p>
+<p>I might just as well have saved the money on the clarinet.</p>
+<p>“And which of your boys is this?” the woman asked her.</p>
+<p>“Luka,” said my mother.</p>
+<p>The woman glanced down at her papers.</p>
+<p>“Does she often get the two of you mixed up?”</p>
+<p>I had a good deal of trouble getting my cup back into its saucer.</p>
+<p>“Yes,” I said. “All the time.”</p></div></div>
+<details><summary>On the writing</summary><div class="margins"><h3>The name in the street</h3>
+<p>This started with a photograph and a man up to his elbows in dough. I wanted him to calculate the inconvenience of walking home while a reader was beginning to worry about whether he would ever come home. Five miles is quite a walk on an empty stomach.</p>
+<p>For a while I thought the sandwich finished it. In C it still does. The two people turning it in opposite directions are the last thing I want to see of that morning. It matters that she feeds him.</p>
+<p>Then I wanted to know what it would cost Stefan to hear her make the same mistake again.</p>
+<h4>One sentence forty years earlier</h4>
+<p>A and B have identical second scenes. The whole difference is <em>She was looking at the women when she called to me.</em></p>
+<p>The queue knows Stefan. In A I can imagine his mother getting there a fraction ahead of a neighbour who might greet him by his own name. I can also imagine her wanting to know which of them has seen what she’s done. Either would be an appalling reason to look at people she’ll be selling bread to in a minute.</p>
+<p>Take that sentence out. The first call can still protect Luka. It can also be the sort of thing that happens to a woman who’s just dropped a tray of rolls. B gives me more cause to fear a genuine mistake at the tea table.</p>
+<p>Here is what changed my choice. I was interested in how far his mother would go for one son. By the time the woman from St Anne’s came I was interested in what the other son could accept from her.</p>
+<h4>A point at which to be quite explicit</h4>
+<p>In D he simply says she does it all the time. For all we know she does. I had written a lie and left the knowledge that it was a lie in my possession.</p>
+<p><em>It was the second time in my life she’d called me that</em> puts it where the reader can use it. It settles what the son does. Whether he’s come to his mother’s assistance or seized a dreadful opportunity while she’s having real difficulty is still open. One fairly plain sentence buys me that distinction.</p>
+<p>A longer story might already have given the mother a habit of mixing up her sons. I’d give that old scene a reading before touching it. It may be much more precious than this ending. In that case I’d try letting Stefan tell the truth, and see what sort of relief or humiliation that offers him.</p></div></details>
+<div class="next"><a href="#contents">Contents ↑</a><a href="#channel">The protest →</a></div>
+</article><article id="channel" aria-labelledby="name-channel">
+<div class="eyebrow">Piece 03 <span></span></div>
+<h2 id="name-channel">The protest</h2>
+<input type="radio" class="pick" name="channel" id="s8" aria-label="The protest, version A" aria-controls="page-s8" checked><input type="radio" class="pick" name="channel" id="s9" aria-label="The protest, version B" aria-controls="page-s9"><input type="radio" class="pick" name="channel" id="s10" aria-label="The protest, version C" aria-controls="page-s10"><input type="radio" class="pick" name="channel" id="s0" aria-label="The protest, version D" aria-controls="page-s0">
+<div class="choices"><span>Version</span><label for="s8">A</label><label for="s9">B</label><label for="s10">C</label><label for="s0">D</label></div>
+<div class="pages"><div class="prose" id="page-s8" data-ms="s8"><p>I want it down in the minutes that I came second.</p>
+<p>No, I don’t want to give my sister the cup. I want you to take it off me and give it to her yourselves. I’d choke.</p>
+<p>Now, as to your three witnesses. At low water the only way to see the bottom of that ladder from the quay is to lie flat on your belly with your head and a fair bit of your chest sticking out over the edge. When you handed out the prizes yesterday, Mr Bell, you had on a cream linen suit. A beautiful suit. I’d have noticed if you’d been lying in fish guts.</p>
+<p>It’s the first hand on the ladder that counts. You saw my arm come over. I grant you that. My sister swims the last yard on her side, reaching out under the water. Drives me mad. You get yourself level with her cap, you damn near kill yourself getting level with her cap, and there’s a whole arm of her out in front that you never saw.</p>
+<p>We both went for the bottom rung. I got a good firm grip on my sister’s hand. I had to move mine along a bit to get hold of the ladder.</p>
+<p>Yes, I know she’s happy with the result. I was standing three feet away from her when she said it.</p>
+<p>“Oh, do let her have it for once.”</p>
+<p>One year she was so far ahead of me she’d been up the steps to the café and had her tea and come down again and borrowed a boat and rowed out into the harbour to ask me if I wanted a tow. And when I told her where she could stick her boat she stayed with me, all the bloody way in, just dipping an oar, first on one side and then on the other, to keep the boat going slow enough.</p>
+<p>Last year she beat me by eight seconds.</p>
+<p>Yesterday when I came round the end of the pier I could see the bubbles coming off the soles of her feet. I put my head down and I went like hell. I got as far as her knees and then I lost her again and I thought, you silly bitch, you’ve gone too soon.</p>
+<p>But she went wide round the lifeboat slip and I cut in so close I was brushing the weed with my knuckles.</p>
+<p>And when I turned my head to breathe there was my sister turning hers.</p>
+<p>She took one look at me and put her face straight back in the water without getting any air.</p>
+<p>I want you to put her name on that cup.</p>
+<p>Don’t you bloody dare give it to me now. I’ve nearly won it.</p></div><div class="prose" id="page-s9" data-ms="s9"><p>I want it down in the minutes that I came second.</p>
+<p>No, I don’t want to give my sister the cup. I want you to take it off me and give it to her yourselves. I’d choke.</p>
+<p>Now, as to your three witnesses. At low water the only way to see the bottom of that ladder from the quay is to lie flat on your belly with your head and a fair bit of your chest sticking out over the edge. When you handed out the prizes yesterday, Mr Bell, you had on a cream linen suit. A beautiful suit. I’d have noticed if you’d been lying in fish guts.</p>
+<p>It’s the first hand on the ladder that counts. You saw my arm come over. I grant you that. My sister swims the last yard on her side, reaching out under the water. Drives me mad. You get yourself level with her cap, you damn near kill yourself getting level with her cap, and there’s a whole arm of her out in front that you never saw.</p>
+<p>We both went for the bottom rung. I got a good firm grip on my sister’s hand. I had to move mine along a bit to get hold of the ladder.</p>
+<p>Yes, I know she’s happy with the result. I was standing three feet away from her when she said it.</p>
+<p>“Oh, do let her have it for once.”</p>
+<p>One year she was so far ahead of me she’d been up the steps to the café and had her tea and come down again and borrowed a boat and rowed out into the harbour to ask me if I wanted a tow. And when I told her where she could stick her boat she stayed with me, all the bloody way in, just dipping an oar, first on one side and then on the other, to keep the boat going slow enough.</p>
+<p>Last year she beat me by eight seconds.</p>
+<p>Yesterday when I came round the end of the pier I could see the bubbles coming off the soles of her feet. I put my head down and I went like hell. I got as far as her knees and then I lost her again and I thought, you silly bitch, you’ve gone too soon.</p>
+<p>But she went wide round the lifeboat slip and I cut in so close I was brushing the weed with my knuckles.</p>
+<p>And when I turned my head to breathe there was my sister turning hers.</p>
+<p>She grinned at me. Cost her half a stroke, that grin.</p>
+<p>I want you to put her name on that cup.</p>
+<p>Don’t you bloody dare give it to me now. I’ve nearly won it.</p></div><div class="prose" id="page-s10" data-ms="s10"><p>I want it down in the minutes that I came second.</p>
+<p>No, I don’t want to give my sister the cup. I want you to take it off me and give it to her yourselves. I’d choke.</p>
+<p>Now, as to your three witnesses. At low water the only way to see the bottom of that ladder from the quay is to lie flat on your belly with your head and a fair bit of your chest sticking out over the edge. When you handed out the prizes yesterday, Mr Bell, you had on a cream linen suit. A beautiful suit. I’d have noticed if you’d been lying in fish guts.</p>
+<p>It’s the first hand on the ladder that counts. You saw my arm come over. I grant you that. My sister swims the last yard on her side, reaching out under the water. Drives me mad. You get yourself level with her cap, you damn near kill yourself getting level with her cap, and there’s a whole arm of her out in front that you never saw.</p>
+<p>We both went for the bottom rung. I got a good firm grip on my sister’s hand. I had to move mine along a bit to get hold of the ladder.</p>
+<p>Yes, I know she’s happy with the result. I was standing three feet away from her when she said it.</p>
+<p>“Oh, do let her have it for once.”</p>
+<p>One year she was so far ahead of me she’d been up the steps to the café and had her tea and come down again and borrowed a boat and rowed out into the harbour to ask me if I wanted a tow. And when I told her where she could stick her boat she stayed with me, all the bloody way in, just dipping an oar, first on one side and then on the other, to keep the boat going slow enough.</p>
+<p>Last year she beat me by eight seconds.</p>
+<p>Yesterday when I came round the end of the pier I could see the bubbles coming off the soles of her feet. I put my head down and I went like hell. I got as far as her knees and then I lost her again and I thought, you silly bitch, you’ve gone too soon.</p>
+<p>But she went wide round the lifeboat slip and I cut in so close I was brushing the weed with my knuckles.</p>
+<p>And when I turned my head to breathe there was my sister turning hers.</p>
+<p>She took one look at me and put her face straight back in the water without getting any air.</p>
+<p>I want you to put her name on that cup.</p>
+<p>I don’t want it until I’ve earned it.</p></div><div class="prose" id="page-s0" data-ms="s0"><p>I want it down in the minutes that I came second.</p>
+<p>No, I don’t want to give my sister the cup. I want you to take it off me and give it to her yourselves. I’d choke.</p>
+<p>You’ve got three witnesses up on the quay. Well, at low water, if you want to see the bottom of that ladder from up on the quay you have to lie flat on your stomach with your head and a fair bit of your chest hanging over the edge, and when you were presenting the prizes yesterday, Mr Bell, you were wearing a cream linen suit which I remember particularly because of what a beautiful suit it was.</p>
+<p>I had a lovely view. I was coming second.</p>
+<p>We’d both gone for the same rung. I reached out with my right hand and got four fingers of her left. We could have stayed there till the tide came in and I wouldn’t have touched the ladder.</p>
+<p>And I know what she said to you. She said oh for God’s sake let her have it for once.</p>
+<p>I wish she was here.</p>
+<p>Will you just get the book out a minute? Look at the times. You can go right back to when we were girls if you like. Most summers she’d be out and dry and halfway up the steps to the café. One year she’d been up and had her tea and come back down again and met me halfway across in a bloody rowing boat. Oh, I can see her now, the way she’d sit up on the seat, a leg either side, dipping one oar and then the other to keep the boat from getting ahead of me. And did I want a tow.</p>
+<p>Last year it was eight seconds.</p>
+<p>Yesterday when I came round the end of the pier I could see the bubbles coming off the soles of her feet. I put my head down and I went like hell, and there was her knee, and I went on, the breath was burning me, and I could see the side of her suit, the white bit, and then we both came up for air and there was my sister’s great red angry face a foot away from mine.</p>
+<p>I’ve been swimming after that woman for forty years and that’s the first time I’ve ever seen her face in a race.</p>
+<p>Let me have it. The cheek of her. I’m catching her.</p></div></div>
+<details><summary>On the writing</summary><div class="margins"><h3>What she’ll concede</h3>
+<p>An earlier brief asked for the furious loser of a village swimming race. I tried giving her the one decision that could bring her before a committee in such a state. They’d let her win.</p>
+<p>I like her best in the bit about the linen suit. The compliment has to be sincere. She can account for the state of his trousers because she took such pleasure in the sight of him in that suit. I gave her the sentence <em>A beautiful suit</em> to make him stand there and accept it.</p>
+<h4>The length of an oar stroke</h4>
+<p>Listen to the length of the sentence about the boat. There’s the climb to the café, the tea, the descent, the borrowing, the rowing out. She can afford another <em>and</em> at every stage. Somewhere out in the harbour she’s still swimming.</p>
+<p>When the boat reaches her, the little dips of the oar keep them together. She’s being insufferable. She’s also going to stay out there with her sister however long it takes. I’d miss either possibility. I tried putting a piece of toast in her hand as well and made it needlessly difficult to row the boat.</p>
+<h4>Which face does she see?</h4>
+<p>In B a grin costs half a stroke. It gives me a sister who can still spare her that much. A uses the breath instead. The woman out in front is suddenly willing to go without air. For the first time in the piece there may be something at stake for her too.</p>
+<p>C keeps the objection and gives it an honourable conclusion. D is an early, angrier account in which she asks to see the book of times. Listen to the loss of temper in A on the word <em>now</em>. She’s been prepared to put up with losing for years. Imagine having it all spoiled the very summer you’re about to win.</p></div></details>
+<div class="next"><a href="#contents">Contents ↑</a><a href="#interval">The page turner →</a></div>
+</article><article id="interval" aria-labelledby="name-interval">
+<div class="eyebrow">Piece 04 <span></span></div>
+<h2 id="name-interval">The page turner</h2>
+<input type="radio" class="pick" name="interval" id="p12" aria-label="The page turner, version A" aria-controls="page-p12" checked><input type="radio" class="pick" name="interval" id="p13" aria-label="The page turner, version B" aria-controls="page-p13"><input type="radio" class="pick" name="interval" id="p2" aria-label="The page turner, version C" aria-controls="page-p2"><input type="radio" class="pick" name="interval" id="p0" aria-label="The page turner, version D" aria-controls="page-p0">
+<div class="choices"><span>Version</span><label for="p12">A</label><label for="p13">B</label><label for="p2">C</label><label for="p0">D</label></div>
+<div class="pages"><div class="prose" id="page-p12" data-ms="p12"><p>The girl who’d just played the sonata offered to stay and turn the pages for Clara. She’d been wonderful. Clara would have liked a little longer to hate her.</p>
+<p>The judges were still writing about the girl when Clara began.</p>
+<p>Halfway down the first page, underneath all the showing off the right hand was doing, the left had a tune of its own.</p>
+<p>The girl beside Clara was playing it on her knee.</p>
+<p>Clara held one of the notes a little longer than usual, just to see. The girl’s little finger stayed pressed into the green velvet of her skirt until Clara lifted hers.</p>
+<p>They went up the scale together. At the top the girl took a great breath, as though she were going to sing, and Clara waited for her.</p>
+<p>Somebody at the long table looked up.</p>
+<p>Down they came in a glorious rush.</p>
+<p>The girl stood up to turn the page.</p>
+<p>Clara, quite unprepared to finish the tune by herself, came down between two keys and got them both.</p>
+<p>When the girl sat down she folded her hands in her lap.</p>
+<p><i>Oh, please,</i> thought Clara. <i>Go on.</i></p>
+<p>Clara played the next half page as well as she knew how.</p>
+<p>At last a finger began to stir on the green velvet.</p>
+<p>On the next page there was a bar for the left hand alone. Clara reached up with her right and turned the page a whole line early.</p>
+<p>They played that line from memory.</p></div><div class="prose" id="page-p13" data-ms="p13"><p>The girl who’d just played the sonata offered to stay and turn the pages for Clara. She’d been wonderful. Clara would have liked a little longer to hate her.</p>
+<p>The judges were still writing about the girl when Clara began.</p>
+<p>Halfway down the first page, underneath all the showing off the right hand was doing, the left had a tune of its own.</p>
+<p>The girl beside Clara was playing it on her knee.</p>
+<p>Clara held one of the notes a little longer than usual, just to see. The girl’s little finger stayed pressed into the green velvet of her skirt until Clara lifted hers.</p>
+<p>They went up the scale together. At the top Clara took a great breath, as though she were going to sing, and the girl waited for her.</p>
+<p>Somebody at the long table looked up.</p>
+<p>Down they came in a glorious rush.</p>
+<p>The girl stood up to turn the page.</p>
+<p>Clara, quite unprepared to finish the tune by herself, came down between two keys and got them both.</p>
+<p>When the girl sat down she folded her hands in her lap.</p>
+<p><i>Oh, please,</i> thought Clara. <i>Go on.</i></p>
+<p>Clara played the next half page as well as she knew how.</p>
+<p>At last a finger began to stir on the green velvet.</p>
+<p>On the next page there was a bar for the left hand alone. Clara reached up with her right and turned the page a whole line early.</p>
+<p>They played that line from memory.</p></div><div class="prose" id="page-p2" data-ms="p2"><p>The girl who’d just played the sonata offered to stay and turn the pages for Clara. She’d been wonderful. Clara would have liked a little longer to hate her.</p>
+<p>The judges were still writing about the girl when Clara began.</p>
+<p>There was a tune in the left hand that Clara had spent the best part of a month learning to play quietly enough to please her teacher. Some days she could hardly hear it herself.</p>
+<p>The girl was playing it on her knee.</p>
+<p>At the top of the tune Clara held a note a little longer than usual, just to see. The girl’s little finger sank into the green velvet of her skirt and stayed there till Clara lifted hers.</p>
+<p>Clara let the tune out. Up it went again, quite loud this time, and down they came together in a great delicious hurry.</p>
+<p>At the foot of the page the girl stood up to turn it and Clara, quite unprepared to play the rest of the tune by herself, struck two keys at once.</p>
+<p>When the girl sat down she put both hands under her thighs.</p>
+<p>Oh, please, thought Clara.</p>
+<p>For half a page she played as well as she knew how.</p>
+<p>Then a hand came out.</p>
+<p>The next time Clara had a moment free she reached up and turned the page herself. There was a whole line left to play.</p>
+<p>They played it from memory.</p></div><div class="prose" id="page-p0" data-ms="p0"><p>The girl who’d just played the sonata offered to stay and turn the pages for Clara. She’d been wonderful. Clara would have liked a little longer to hate her.</p>
+<p>The judges were still writing about the girl when Clara began.</p>
+<p>Halfway down the first page, under a great deal of showing off in the right hand, the left had a little tune in thirds. Something stirred on the green velvet skirt beside her. The girl was playing the thirds on her knee.</p>
+<p>Clara had never heard the tune so distinctly. She let it come through a little more and they went up in thirds and came down in sixths and just as they came to the leap in the bass the girl stood up to turn the page and Clara missed it.</p>
+<p>The next time, a whole line early, Clara reached up and turned the page herself.</p>
+<p>For the length of that line they played from memory.</p></div></div>
+<details><summary>On the writing</summary><div class="margins"><h3>The other audition</h3>
+<p>In D, the earlier page turn, the sentence about thirds and sixths had to keep the music moving, stand the girl up, reach a difficult passage and make Clara miss it. I could feel how exciting it would be to play. I had to go back to find out what had happened.</p>
+<p>I kept the upward run. I wanted the descent to be a pleasure, and I wanted to have to wait for it.</p>
+<h4>Who gives the cue?</h4>
+<p>At first Clara can make the other girl keep a finger pressed into her skirt by holding a note. In A, a few seconds later, the girl takes a breath. Clara waits. Somebody at the table looks up. I can let an entire paragraph pass and the note still sounds in my head.</p>
+<p>In B, Clara takes the breath and the girl waits. The playing can be just as good. There’s a greater distance between a girl following every move you make and a girl who can make you wait for her. I prefer to feel the loss of that second girl when she gets up.</p>
+<h4>The half page</h4>
+<p>The sentence I’d hate to lose is <em>Clara played the next half page as well as she knew how.</em></p>
+<p>Move it to the beginning and it tells me how much Clara wants to impress the judges. Put it between two movements of a hand on a skirt and I think I know whom she’s playing for. In an early version I had a hand disappear under a thigh and come back out. C has that version. I liked how impatient it made me. I had a little too much time to picture the business of extracting the hand.</p>
+<p>I’ve let <em>They played</em> stand at the end. There’s only one piano and by now I can see exactly what the other player is doing.</p></div></details>
+<div class="next"><a href="#contents">Contents ↑</a><a href="#after">Afterword →</a></div>
+</article>
+<footer id="after"><div class="eyebrow">Afterword <span></span></div>
+<h3>What survives the cut</h3>
+<p>There’s a point in revising a piece when I know it best and am least fit to read it. I remember the question I once gave Emil. I can still hear a sentence I took out this morning. I even remember the hesitation I meant the comma to make you hear. You have the comma.</p>
+<p>That disadvantage is useful while writing. I can take a line away from a man and find that I still want him to do something about the situation that made him speak. What did he stand to lose by speaking? At breakfast there’s a live microphone, and Helmi is sitting right there. A discovery about who Onni is can stay with me after I delete his line. The proof of it has to be made again, in the room.</p>
+<h4>Something a sentence can change behind it</h4>
+<p>I gave Emil’s mother a finger on a list to get the interview moving. That was all I needed of her. Much later the boy began to object to the two dates. When he bent over the list I had a use for the earlier finger I hadn’t had when I put it there. I’d leave that first sentence alone.</p>
+<p>A change can travel backwards a long way without a word going back with it. Sometimes it does need to travel in the wording. In the bakery it mattered which way somebody was looking forty years earlier. It cost a sentence. Suppose I’d already spent a chapter establishing that Stefan’s mother couldn’t recognise her neighbours from three feet away. I’d be in for a different afternoon’s work.</p>
+<h4>What to do with two hundred reasons</h4>
+<p>Consider <em>I’d choke.</em> The woman is answering an unheard suggestion. The first <em>No</em> lets me hear the committee intervene. Two words at the end of her reply close that discussion. You can feel the effort it would take to congratulate her sister. An actor can let the word catch or spit it out with a laugh. Much later, the swimmer willing to give up a breath turns out to be the other one. I’d take the line for its spite alone. The distant echo may be mine.</p>
+<p>I wouldn’t offer all those observations to the writer as an assignment. A writer might get to those two words by trying to make a decent speech of congratulation and failing halfway through it. An editor can try <em>I couldn’t</em> in the very same place. That one leaves me room to hear embarrassment. I lose some spite. If I wanted to take the race in a gentler direction I might keep it and have another listen to the woman in the boat.</p>
+<p>There’s plenty of exact work to do here without making the sentence display how much work went into it.</p>
+<p class="colophon">A working edition for Guilhem · 27 December 2026<br>New fiction and editorial readings by ChatGPT, developed in conversation. The last alternate of <i>The page turner</i> is the earlier STENDHAL 01 text. The pieces and their readings are provisional. No independent reader has assessed these drafts.</p>
+<div class="next"><a href="#contents">Contents ↑</a><span>STENDHAL &nbsp; 02</span></div></footer>
+</section></main></body></html>

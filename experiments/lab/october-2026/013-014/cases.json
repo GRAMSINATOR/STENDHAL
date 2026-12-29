@@ -1,0 +1,504 @@
+{
+  "cases": [
+    {
+      "id": "pianist",
+      "initial_intention": "Expose scene conditions and emotional pressure, allowing deliberately redundant source material.",
+      "versions": {
+        "surplus": {
+          "purpose": "Exploratory surplus; deliberately repeats facts and properties.",
+          "text": "The room was cold. The piano was cold. The keys were cold. Her hands were cold. Her heart was beating quickly. She played quickly, faster and faster. She was nervous and frightened. The judges sat beyond the stage lights. There was a rest in the music.",
+          "beats": [
+            {
+              "evidence": "room was cold",
+              "concept": "thermal",
+              "change": "same",
+              "kind": "surplus",
+              "role": "setting"
+            },
+            {
+              "evidence": "piano was cold",
+              "concept": "thermal",
+              "change": "same",
+              "kind": "surplus",
+              "role": "setting"
+            },
+            {
+              "evidence": "keys were cold",
+              "concept": "thermal",
+              "change": "same",
+              "kind": "surplus",
+              "role": "object"
+            },
+            {
+              "evidence": "hands were cold",
+              "concept": "thermal",
+              "change": "same",
+              "kind": "surplus",
+              "role": "body"
+            },
+            {
+              "evidence": "heart was beating quickly",
+              "concept": "acceleration",
+              "change": "body",
+              "kind": "assert",
+              "role": "somatic"
+            },
+            {
+              "evidence": "played quickly, faster and faster",
+              "concept": "acceleration",
+              "change": "music",
+              "kind": "assert",
+              "role": "action"
+            },
+            {
+              "evidence": "nervous and frightened",
+              "concept": "fear",
+              "change": "explicit",
+              "kind": "assert",
+              "role": "state"
+            },
+            {
+              "evidence": "judges sat beyond the stage lights",
+              "concept": "judges",
+              "change": "establish",
+              "kind": "assert",
+              "role": "stakes"
+            },
+            {
+              "evidence": "rest in the music",
+              "concept": "rest",
+              "change": "seed",
+              "kind": "assert",
+              "role": "future interruption"
+            }
+          ]
+        },
+        "direct": {
+          "purpose": "Direct, readable baseline; no novelty requirement.",
+          "text": "The piano had come from an unheated loading bay. Clara could barely see the judges. Her heart beat faster as her hands raced across the cold keys. A pause was coming in the score, and she was afraid to stop.",
+          "beats": [
+            {
+              "evidence": "unheated loading bay",
+              "concept": "thermal",
+              "change": "grounded",
+              "kind": "assert",
+              "role": "physical setup"
+            },
+            {
+              "evidence": "barely see the judges",
+              "concept": "audience",
+              "change": "distance",
+              "kind": "assert",
+              "role": "stakes"
+            },
+            {
+              "evidence": "heart beat faster",
+              "concept": "acceleration",
+              "change": "physiological",
+              "kind": "assert",
+              "role": "state"
+            },
+            {
+              "evidence": "hands raced across the cold keys",
+              "concept": "acceleration",
+              "change": "musical and tactile",
+              "kind": "assert",
+              "role": "action"
+            },
+            {
+              "evidence": "afraid to stop",
+              "concept": "rest",
+              "change": "fear",
+              "kind": "assert",
+              "role": "future pressure"
+            }
+          ]
+        },
+        "fusion": {
+          "purpose": "Transfer coldness and pulse to moving hands and instrument; physical reading remains ambiguous.",
+          "text": "The porter had left the fire door open. Clara touched the keys and lifted her fingers. Beyond the lights the judges waited. Her hands raced cold across the keys. The piano beating faster and faster beneath them.",
+          "beats": [
+            {
+              "evidence": "fire door open",
+              "concept": "thermal",
+              "change": "environmental hint",
+              "kind": "assert",
+              "role": "setup"
+            },
+            {
+              "evidence": "touched the keys and lifted her fingers",
+              "concept": "contact",
+              "change": "tested and withdrew",
+              "kind": "assert",
+              "role": "body"
+            },
+            {
+              "evidence": "judges waited",
+              "concept": "audience",
+              "change": "waiting",
+              "kind": "assert",
+              "role": "stakes"
+            },
+            {
+              "evidence": "hands raced cold",
+              "concept": "thermal",
+              "change": "transferred to action",
+              "kind": "transferred",
+              "role": "tactile projection"
+            },
+            {
+              "evidence": "piano beating faster and faster",
+              "concept": "acceleration",
+              "change": "transferred to piano",
+              "kind": "transferred",
+              "role": "bodily-musical fusion"
+            }
+          ]
+        },
+        "reframed": {
+          "purpose": "Changes the creative aim toward incapacity to stop, potentially adding facts.",
+          "text": "The porter had left the fire door open. Clara touched the keys and lifted her fingers. Beyond the lights the judges waited. Her hands raced cold across the keys. The piano beating faster and faster beneath them. Two bars of rest arrived at the bottom of the page. She played through both.",
+          "beats": [
+            {
+              "evidence": "fire door open",
+              "concept": "thermal",
+              "change": "environmental hint",
+              "kind": "assert",
+              "role": "setup"
+            },
+            {
+              "evidence": "lifted her fingers",
+              "concept": "contact",
+              "change": "tested and withdrew",
+              "kind": "assert",
+              "role": "body"
+            },
+            {
+              "evidence": "judges waited",
+              "concept": "audience",
+              "change": "waiting",
+              "kind": "assert",
+              "role": "stakes"
+            },
+            {
+              "evidence": "hands raced cold",
+              "concept": "thermal",
+              "change": "transferred to action",
+              "kind": "transferred",
+              "role": "tactile projection"
+            },
+            {
+              "evidence": "piano beating faster and faster",
+              "concept": "acceleration",
+              "change": "transferred to piano",
+              "kind": "transferred",
+              "role": "bodily-musical fusion"
+            },
+            {
+              "evidence": "Two bars of rest arrived",
+              "concept": "rest",
+              "change": "new demand",
+              "kind": "new_question",
+              "role": "musical interruption"
+            },
+            {
+              "evidence": "She played through both",
+              "concept": "rest",
+              "change": "rejected pause",
+              "kind": "assert",
+              "role": "new event / altered intention"
+            }
+          ]
+        },
+        "incantation": {
+          "purpose": "Repetition is intentionally retained and changes valence.",
+          "text": "The room was cold. The piano was cold. The keys were cold. And then, when she put her hands down, they were warm. Warm enough to tremble. Warm enough to fail.",
+          "beats": [
+            {
+              "evidence": "room was cold",
+              "concept": "thermal",
+              "change": "setting",
+              "kind": "assert",
+              "role": "accumulation"
+            },
+            {
+              "evidence": "piano was cold",
+              "concept": "thermal",
+              "change": "contact approaches",
+              "kind": "assert",
+              "role": "accumulation"
+            },
+            {
+              "evidence": "keys were cold",
+              "concept": "thermal",
+              "change": "touch imminence",
+              "kind": "assert",
+              "role": "accumulation"
+            },
+            {
+              "evidence": "they were warm",
+              "concept": "thermal",
+              "change": "inversion",
+              "kind": "assert",
+              "role": "turn"
+            },
+            {
+              "evidence": "Warm enough to tremble",
+              "concept": "warm",
+              "change": "anxiety",
+              "kind": "assert",
+              "role": "escalation"
+            },
+            {
+              "evidence": "Warm enough to fail",
+              "concept": "warm",
+              "change": "consequence",
+              "kind": "assert",
+              "role": "stakes"
+            }
+          ]
+        }
+      },
+      "trajectory": [
+        {
+          "version": "surplus",
+          "operation": "START"
+        },
+        {
+          "version": "fusion",
+          "operation": "FUSE",
+          "new_intention": "Make the pianist experience body and instrument as a single unstable field; preserve possible ambiguities."
+        },
+        {
+          "version": "reframed",
+          "operation": "SEED_CONTEXT",
+          "new_intention": "Explore refusal to pause as a distinct narrative possibility; not merely explain fear."
+        }
+      ],
+      "alternatives": [
+        "direct",
+        "incantation"
+      ]
+    },
+    {
+      "id": "bus-report",
+      "initial_intention": "Report observed ridership and punctuality changes truthfully, then decide what question they make relevant.",
+      "versions": {
+        "thin": {
+          "purpose": "Verbal change without directional movement.",
+          "text": "Bus ridership increased. More people rode the buses. Bus use climbed. The number of riders was higher. It was a rise in how many people took the bus.",
+          "beats": [
+            {
+              "evidence": "Bus ridership increased",
+              "concept": "ridership",
+              "change": "increase",
+              "kind": "assert",
+              "role": "number claim"
+            },
+            {
+              "evidence": "More people rode the buses",
+              "concept": "ridership",
+              "change": "increase",
+              "kind": "assert",
+              "role": "same claim"
+            },
+            {
+              "evidence": "Bus use climbed",
+              "concept": "ridership",
+              "change": "increase",
+              "kind": "assert",
+              "role": "same claim"
+            },
+            {
+              "evidence": "number of riders was higher",
+              "concept": "ridership",
+              "change": "increase",
+              "kind": "assert",
+              "role": "same claim"
+            },
+            {
+              "evidence": "rise in how many people took the bus",
+              "concept": "ridership",
+              "change": "increase",
+              "kind": "assert",
+              "role": "same claim"
+            }
+          ]
+        },
+        "false_paradox": {
+          "purpose": "Artificial cleverness: posits a contradiction without establishing expected covariance.",
+          "text": "Ridership rose by 20 percent, but punctuality fell from 95 to 90 percent. It seems contradictory that more people rode when fewer buses were on time. The figures do not contradict one another.",
+          "established_premises": [],
+          "beats": [
+            {
+              "evidence": "Ridership rose by 20 percent",
+              "concept": "ridership",
+              "change": "measured change",
+              "kind": "assert",
+              "role": "fact"
+            },
+            {
+              "evidence": "punctuality fell from 95 to 90 percent",
+              "concept": "punctuality",
+              "change": "measured change",
+              "kind": "assert",
+              "role": "fact"
+            },
+            {
+              "evidence": "It seems contradictory",
+              "concept": "paradox",
+              "change": "unsupported expected covariance",
+              "kind": "assert",
+              "role": "false conflict",
+              "requires": [
+                "ridership_and_punctuality_must_covaried"
+              ]
+            },
+            {
+              "evidence": "figures do not contradict one another",
+              "concept": "paradox",
+              "change": "denial",
+              "kind": "assert",
+              "role": "manufactured resolution"
+            }
+          ]
+        },
+        "factual": {
+          "purpose": "Claims quantitative differences and makes no ungrounded causal attribution.",
+          "text": "Boardings increased from 10,000 to 12,000. On-time trips fell from 95% to 90%. Those figures measure demand and reliability, two different aspects of service. Neither figure establishes why ridership changed.",
+          "beats": [
+            {
+              "evidence": "10,000 to 12,000",
+              "concept": "ridership",
+              "change": "20% quantitative change",
+              "kind": "assert",
+              "role": "fact"
+            },
+            {
+              "evidence": "95% to 90%",
+              "concept": "reliability",
+              "change": "5 percentage-point change",
+              "kind": "assert",
+              "role": "fact"
+            },
+            {
+              "evidence": "measure demand and reliability",
+              "concept": "distinction",
+              "change": "separate dimensions",
+              "kind": "assert",
+              "role": "interpretation"
+            },
+            {
+              "evidence": "Neither figure establishes why",
+              "concept": "causal",
+              "change": "limit",
+              "kind": "assert",
+              "role": "epistemic guard"
+            }
+          ]
+        },
+        "directional": {
+          "purpose": "Move from data to the next justified operational question without manufacturing contradiction.",
+          "text": "Boardings increased from 10,000 to 12,000. On-time trips fell from 95% to 90%. These are separate measures: one records demand, the other reliability. The next question is whether the extra boardings were concentrated on routes where punctuality changed. The figures alone cannot answer it.",
+          "beats": [
+            {
+              "evidence": "10,000 to 12,000",
+              "concept": "ridership",
+              "change": "20% quantified",
+              "kind": "assert",
+              "role": "fact"
+            },
+            {
+              "evidence": "95% to 90%",
+              "concept": "reliability",
+              "change": "5 percentage-points",
+              "kind": "assert",
+              "role": "fact"
+            },
+            {
+              "evidence": "separate measures",
+              "concept": "distinction",
+              "change": "different dimensions",
+              "kind": "assert",
+              "role": "frame"
+            },
+            {
+              "evidence": "whether the extra boardings were concentrated",
+              "concept": "distribution",
+              "change": "new question",
+              "kind": "new_question",
+              "role": "possible next study"
+            },
+            {
+              "evidence": "figures alone cannot answer it",
+              "concept": "limits",
+              "change": "no route-level data",
+              "kind": "assert",
+              "role": "epistemic boundary"
+            }
+          ]
+        },
+        "refrain": {
+          "purpose": "Purposeful recurrence could create pressure rather than extra data; context-dependent.",
+          "text": "More people boarded. More people waited. More people called the number on the timetable and heard it ring. Yet the report still offered no route-level breakdown.",
+          "beats": [
+            {
+              "evidence": "More people boarded",
+              "concept": "people",
+              "change": "boarding",
+              "kind": "assert",
+              "role": "anaphora 1"
+            },
+            {
+              "evidence": "More people waited",
+              "concept": "people",
+              "change": "waiting",
+              "kind": "assert",
+              "role": "anaphora 2",
+              "requires": [
+                "evidence_passengers_waited"
+              ]
+            },
+            {
+              "evidence": "More people called",
+              "concept": "people",
+              "change": "complaint",
+              "kind": "assert",
+              "role": "anaphora 3",
+              "requires": [
+                "evidence_passengers_called"
+              ]
+            },
+            {
+              "evidence": "no route-level breakdown",
+              "concept": "evidence",
+              "change": "missing",
+              "kind": "assert",
+              "role": "limitation"
+            }
+          ]
+        }
+      },
+      "trajectory": [
+        {
+          "version": "thin",
+          "operation": "START"
+        },
+        {
+          "version": "factual",
+          "operation": "COLLAPSE",
+          "new_intention": "Report two independent measured dimensions and preserve epistemic limits."
+        },
+        {
+          "version": "directional",
+          "operation": "REFRAME_INTENTION",
+          "new_intention": "Use the reliable measurements to pose the next researchable operational question."
+        }
+      ],
+      "alternatives": [
+        "false_paradox",
+        "refrain"
+      ]
+    }
+  ]
+}

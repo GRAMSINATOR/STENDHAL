@@ -1,0 +1,141 @@
+import json
+from pathlib import Path
+
+def b(e,c,change='new',kind='assert',role='',requires=None):
+    d={'evidence':e,'concept':c,'change':change,'kind':kind}
+    if role:d['role']=role
+    if requires:d['requires']=requires
+    return d
+
+cases=[
+  {
+    'id':'pianist',
+    'initial_intention':'Expose scene conditions and emotional pressure, allowing deliberately redundant source material.',
+    'versions':{
+      'surplus':{
+        'purpose':'Exploratory surplus; deliberately repeats facts and properties.',
+        'text':'The room was cold. The piano was cold. The keys were cold. Her hands were cold. Her heart was beating quickly. She played quickly, faster and faster. She was nervous and frightened. The judges sat beyond the stage lights. There was a rest in the music.',
+        'beats':[
+          b('room was cold','thermal','same','surplus','setting'),
+          b('piano was cold','thermal','same','surplus','setting'),
+          b('keys were cold','thermal','same','surplus','object'),
+          b('hands were cold','thermal','same','surplus','body'),
+          b('heart was beating quickly','acceleration','body','assert','somatic'),
+          b('played quickly, faster and faster','acceleration','music','assert','action'),
+          b('nervous and frightened','fear','explicit','assert','state'),
+          b('judges sat beyond the stage lights','judges','establish','assert','stakes'),
+          b('rest in the music','rest','seed','assert','future interruption')]
+      },
+      'direct':{
+        'purpose':'Direct, readable baseline; no novelty requirement.',
+        'text':'The piano had come from an unheated loading bay. Clara could barely see the judges. Her heart beat faster as her hands raced across the cold keys. A pause was coming in the score, and she was afraid to stop.',
+        'beats':[
+          b('unheated loading bay','thermal','grounded','assert','physical setup'),
+          b('barely see the judges','audience','distance','assert','stakes'),
+          b('heart beat faster','acceleration','physiological','assert','state'),
+          b('hands raced across the cold keys','acceleration','musical and tactile','assert','action'),
+          b('afraid to stop','rest','fear','assert','future pressure')]
+      },
+      'fusion':{
+        'purpose':'Transfer coldness and pulse to moving hands and instrument; physical reading remains ambiguous.',
+        'text':'The porter had left the fire door open. Clara touched the keys and lifted her fingers. Beyond the lights the judges waited. Her hands raced cold across the keys. The piano beating faster and faster beneath them.',
+        'beats':[
+          b('fire door open','thermal','environmental hint','assert','setup'),
+          b('touched the keys and lifted her fingers','contact','tested and withdrew','assert','body'),
+          b('judges waited','audience','waiting','assert','stakes'),
+          b('hands raced cold','thermal','transferred to action','transferred','tactile projection'),
+          b('piano beating faster and faster','acceleration','transferred to piano','transferred','bodily-musical fusion')]
+      },
+      'reframed':{
+        'purpose':'Changes the creative aim toward incapacity to stop, potentially adding facts.',
+        'text':'The porter had left the fire door open. Clara touched the keys and lifted her fingers. Beyond the lights the judges waited. Her hands raced cold across the keys. The piano beating faster and faster beneath them. Two bars of rest arrived at the bottom of the page. She played through both.',
+        'beats':[
+          b('fire door open','thermal','environmental hint','assert','setup'),
+          b('lifted her fingers','contact','tested and withdrew','assert','body'),
+          b('judges waited','audience','waiting','assert','stakes'),
+          b('hands raced cold','thermal','transferred to action','transferred','tactile projection'),
+          b('piano beating faster and faster','acceleration','transferred to piano','transferred','bodily-musical fusion'),
+          b('Two bars of rest arrived','rest','new demand','new_question','musical interruption'),
+          b('She played through both','rest','rejected pause','assert','new event / altered intention')]
+      },
+      'incantation':{
+        'purpose':'Repetition is intentionally retained and changes valence.',
+        'text':'The room was cold. The piano was cold. The keys were cold. And then, when she put her hands down, they were warm. Warm enough to tremble. Warm enough to fail.',
+        'beats':[
+          b('room was cold','thermal','setting','assert','accumulation'),
+          b('piano was cold','thermal','contact approaches','assert','accumulation'),
+          b('keys were cold','thermal','touch imminence','assert','accumulation'),
+          b('they were warm','thermal','inversion','assert','turn'),
+          b('Warm enough to tremble','warm','anxiety','assert','escalation'),
+          b('Warm enough to fail','warm','consequence','assert','stakes')]
+      }
+    },
+    'trajectory':[
+      {'version':'surplus','operation':'START'},
+      {'version':'fusion','operation':'FUSE','new_intention':'Make the pianist experience body and instrument as a single unstable field; preserve possible ambiguities.'},
+      {'version':'reframed','operation':'SEED_CONTEXT','new_intention':'Explore refusal to pause as a distinct narrative possibility; not merely explain fear.'}
+    ],
+    'alternatives':['direct','incantation']
+  },
+  {
+    'id':'bus-report',
+    'initial_intention':'Report observed ridership and punctuality changes truthfully, then decide what question they make relevant.',
+    'versions':{
+      'thin':{
+        'purpose':'Verbal change without directional movement.',
+        'text':'Bus ridership increased. More people rode the buses. Bus use climbed. The number of riders was higher. It was a rise in how many people took the bus.',
+        'beats':[
+          b('Bus ridership increased','ridership','increase','assert','number claim'),
+          b('More people rode the buses','ridership','increase','assert','same claim'),
+          b('Bus use climbed','ridership','increase','assert','same claim'),
+          b('number of riders was higher','ridership','increase','assert','same claim'),
+          b('rise in how many people took the bus','ridership','increase','assert','same claim')]
+      },
+      'false_paradox':{
+        'purpose':'Artificial cleverness: posits a contradiction without establishing expected covariance.',
+        'text':'Ridership rose by 20 percent, but punctuality fell from 95 to 90 percent. It seems contradictory that more people rode when fewer buses were on time. The figures do not contradict one another.',
+        'established_premises':[],
+        'beats':[
+          b('Ridership rose by 20 percent','ridership','measured change','assert','fact'),
+          b('punctuality fell from 95 to 90 percent','punctuality','measured change','assert','fact'),
+          b('It seems contradictory','paradox','unsupported expected covariance','assert','false conflict',requires=['ridership_and_punctuality_must_covaried']),
+          b('figures do not contradict one another','paradox','denial','assert','manufactured resolution')]
+      },
+      'factual':{
+        'purpose':'Claims quantitative differences and makes no ungrounded causal attribution.',
+        'text':'Boardings increased from 10,000 to 12,000. On-time trips fell from 95% to 90%. Those figures measure demand and reliability, two different aspects of service. Neither figure establishes why ridership changed.',
+        'beats':[
+          b('10,000 to 12,000','ridership','20% quantitative change','assert','fact'),
+          b('95% to 90%','reliability','5 percentage-point change','assert','fact'),
+          b('measure demand and reliability','distinction','separate dimensions','assert','interpretation'),
+          b('Neither figure establishes why','causal','limit','assert','epistemic guard')]
+      },
+      'directional':{
+        'purpose':'Move from data to the next justified operational question without manufacturing contradiction.',
+        'text':'Boardings increased from 10,000 to 12,000. On-time trips fell from 95% to 90%. These are separate measures: one records demand, the other reliability. The next question is whether the extra boardings were concentrated on routes where punctuality changed. The figures alone cannot answer it.',
+        'beats':[
+          b('10,000 to 12,000','ridership','20% quantified','assert','fact'),
+          b('95% to 90%','reliability','5 percentage-points','assert','fact'),
+          b('separate measures','distinction','different dimensions','assert','frame'),
+          b('whether the extra boardings were concentrated','distribution','new question','new_question','possible next study'),
+          b('figures alone cannot answer it','limits','no route-level data','assert','epistemic boundary')]
+      },
+      'refrain':{
+        'purpose':'Purposeful recurrence could create pressure rather than extra data; context-dependent.',
+        'text':'More people boarded. More people waited. More people called the number on the timetable and heard it ring. Yet the report still offered no route-level breakdown.',
+        'beats':[
+          b('More people boarded','people','boarding','assert','anaphora 1'),
+          b('More people waited','people','waiting','assert','anaphora 2',requires=['evidence_passengers_waited']),
+          b('More people called','people','complaint','assert','anaphora 3',requires=['evidence_passengers_called']),
+          b('no route-level breakdown','evidence','missing','assert','limitation')]
+      }
+    },
+    'trajectory':[
+      {'version':'thin','operation':'START'},
+      {'version':'factual','operation':'COLLAPSE','new_intention':'Report two independent measured dimensions and preserve epistemic limits.'},
+      {'version':'directional','operation':'REFRAME_INTENTION','new_intention':'Use the reliable measurements to pose the next researchable operational question.'}
+    ],
+    'alternatives':['false_paradox','refrain']
+  }
+]
+Path('/mnt/data/stendhal_process_proto/cases.json').write_text(json.dumps({'cases':cases},indent=2,ensure_ascii=False)+'\n')

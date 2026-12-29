@@ -1,0 +1,56 @@
+.tool{display:none}.ready .tool{display:block}
+:root{color-scheme:light dark;--paper:#fbf8ef;--ink:#22231e;--accent:#95321d;--grey:#626153;--hair:#d1cbbb;--panel:#fffdf7;--sans:'Avenir Next','Segoe UI',system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:clamp(18px,1.3vw + 7px,22px)/1.53 Charter,"Iowan Old Style",Georgia,serif;-webkit-text-size-adjust:100%}
+main{width:min(92%,68rem);margin:auto;padding:2rem 0 7rem}
+.mast,header,.kicker,nav,summary,footer,.work{font:500 .84rem/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.mast,header{display:flex;justify-content:space-between;align-items:center;color:var(--grey);border-top:1px solid var(--hair);padding-top:.8rem}
+.mast{border-top:3px solid var(--ink);gap:.5em;flex-wrap:wrap}
+.mast b{font:700 .95rem var(--sans);color:var(--ink);letter-spacing:.21em}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover,summary:hover{color:var(--ink)}
+.opening,header,h2,.piece,.intro,summary,.essay,footer{max-width:39rem;margin-inline:auto}
+.opening{padding-top:clamp(2rem,4vw,4rem)}
+h1,h2{font-weight:normal;line-height:1.04;letter-spacing:-.043em;text-wrap:balance}
+h1{font-size:clamp(3.2rem,7.8vw,5.45rem);margin:.7rem 0 1.4rem}
+i,.kicker,header span,nav span{color:var(--accent)}
+.kicker,header span{font-size:.77rem;letter-spacing:.12em;text-transform:uppercase}
+p{margin:0 0 .84em}
+.opening p,.intro{color:var(--grey);font-size:.98em}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:0 1.4rem;margin-top:1.6rem}
+nav a{text-decoration:none;display:block;padding:.56rem 0;border-top:1px solid var(--hair);color:var(--ink)}
+nav a:hover{text-decoration:underline}
+nav span{margin-right:.5rem;font-size:.73rem}
+article,#reading,footer{margin-top:5rem;scroll-margin-top:1rem}
+h2{font-size:clamp(2.4rem,5vw,3.55rem);margin-block:1.35rem 2rem}
+.piece{margin-bottom:2.1rem}
+#a .piece p:nth-child(3n){font-size:.92em;margin-bottom:1.5rem;padding-bottom:1.3rem;border-bottom:1px solid var(--hair)}
+#a .piece p:last-child{border:0}
+details{margin-top:0}
+summary{padding:1rem 0;list-style:none;border-top:1px solid var(--hair);color:var(--accent);cursor:pointer;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary:before{display:inline-block;content:'+';width:1.55rem}
+details[open]>summary:before{content:'−'}
+small{float:right;color:var(--grey);font-weight:400;font-size:.8rem}
+.essay{padding:0 0 1.5rem;font-size:.94em;line-height:1.59;overflow-wrap:anywhere}
+h4{font:650 .97rem/1.4 var(--sans);margin:1.5rem 0 .6rem}
+blockquote{border-left:2px solid var(--accent);margin:1rem 0;padding-left:1rem;font-style:italic}
+.work{padding:1.1rem;background:var(--panel);border:1px solid var(--hair);margin:0 auto 2rem;max-width:68rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.8rem}
+select,button{font:inherit;padding:.6rem;border:1px solid var(--hair);color:var(--ink);background:var(--paper);border-radius:3px;cursor:pointer;min-height:44px}
+select{max-width:100%;width:100%;font-size:1rem}
+button:hover{border-color:var(--accent)}
+.work pre,.work textarea{white-space:pre-wrap;overflow-wrap:anywhere;font:1.11rem/1.53 Charter,Georgia,serif}
+.work pre{margin:.85rem 0 1.2rem}
+textarea{width:100%;background:var(--paper);color:var(--ink);padding:.8rem;min-height:16rem;border:1px solid var(--hair);resize:vertical;margin:.5rem 0}
+.work label{display:block;color:var(--grey);margin:.45rem 0}
+.actions{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;padding-top:.7rem;border-top:1px solid var(--hair)}
+.actions span,.parent{color:var(--grey);font-weight:400}
+.parent{margin:.45em 0}
+.work p{margin:1em 0 0;color:var(--grey)}
+button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+footer{color:var(--grey);line-height:1.65;padding-top:1rem;border-top:1px solid var(--hair)}
+@media(max-width:720px){main{width:89%}.grid{grid-template-columns:minmax(0,1fr);gap:.5rem}.mast{font-size:.73rem}.mast b{font-size:.82rem}nav{gap:0 .5rem}nav a{font-size:.82rem}nav span{margin-right:.17rem}.work{padding:.75rem}article,#reading,footer{margin-top:3.75rem}}
+@media(max-width:375px){nav{grid-template-columns:1fr}}
+@media(prefers-color-scheme:dark){:root{--paper:#1d211f;--ink:#f7f3e7;--accent:#ffac8f;--grey:#c0c3ba;--hair:#505550;--panel:#222825}}
+@media print{body{font-size:12pt}.mast,header{break-after:avoid}.tool,nav,summary:before,header a{display:none}article,#reading{break-before:page;margin-top:0}.essay{display:block}details{break-inside:auto}p{orphans:3;widows:3}}

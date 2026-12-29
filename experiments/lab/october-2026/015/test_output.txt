@@ -1,0 +1,25 @@
+test_bounded_raw_and_structured_versions (test_studio.TestDecisionHarness.test_bounded_raw_and_structured_versions) ... ok
+test_conflicting_decision_and_world_model_flagged (test_studio.TestDecisionHarness.test_conflicting_decision_and_world_model_flagged) ... ok
+test_duplicate_question_rejected (test_studio.TestDecisionHarness.test_duplicate_question_rejected) ... ok
+test_explicit_intention_refactoring (test_studio.TestDecisionHarness.test_explicit_intention_refactoring) ... ok
+test_hard_scifi_metaphor_no_physical_reality_breach (test_studio.TestDecisionHarness.test_hard_scifi_metaphor_no_physical_reality_breach) ... ok
+test_invalid_order_refused (test_studio.TestDecisionHarness.test_invalid_order_refused) ... ok
+test_local_character_tone_not_universal_law (test_studio.TestDecisionHarness.test_local_character_tone_not_universal_law) ... ok
+test_magic_world_literal_no_hard_physics_breach (test_studio.TestDecisionHarness.test_magic_world_literal_no_hard_physics_breach) ... ok
+test_no_colour_layer_when_deferred (test_studio.TestDecisionHarness.test_no_colour_layer_when_deferred) ... ok
+test_no_scope_when_no_constraints (test_studio.TestDecisionHarness.test_no_scope_when_no_constraints) ... ok
+test_order_is_reconfigurable_without_code_change (test_studio.TestDecisionHarness.test_order_is_reconfigurable_without_code_change) ... ok
+test_orders_respect_dependencies (test_studio.TestDecisionHarness.test_orders_respect_dependencies) ... ok
+test_preserving_intention (test_studio.TestDecisionHarness.test_preserving_intention) ... ok
+test_question_insertable_with_declared_dependencies (test_studio.TestDecisionHarness.test_question_insertable_with_declared_dependencies) ... ok
+test_question_precedence_after_context (test_studio.TestDecisionHarness.test_question_precedence_after_context) ... ok
+test_report_literal_breach_recorded_not_vetoed (test_studio.TestDecisionHarness.test_report_literal_breach_recorded_not_vetoed) ... ok
+test_tragic_rupture_not_auto_rejected (test_studio.TestDecisionHarness.test_tragic_rupture_not_auto_rejected) ... ok
+test_transfer_actually_alters_text (test_studio.TestDecisionHarness.test_transfer_actually_alters_text) ... ok
+test_unknown_option_refused (test_studio.TestDecisionHarness.test_unknown_option_refused) ... ok
+test_unwitnessed_anomaly_not_counted (test_studio.TestDecisionHarness.test_unwitnessed_anomaly_not_counted) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.005s
+
+OK

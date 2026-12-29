@@ -1,0 +1,74 @@
+{
+  "p12": {
+    "basis": [],
+    "source": "STENDHAL 02, studio P12. Model text. The external study’s ancestry is outside this example."
+  },
+  "p13": {
+    "basis": [
+      "p12"
+    ],
+    "source": "STENDHAL 02, studio P13. Contrast with P12, not a claim about its drafting order."
+  },
+  "early12": {
+    "basis": [
+      "p12"
+    ],
+    "source": "New model opening. The private word follows the playing."
+  },
+  "late12": {
+    "basis": [
+      "early12"
+    ],
+    "source": "Same language. Move the insult to the end of the exchange."
+  },
+  "early13": {
+    "basis": [
+      "early12",
+      "p13"
+    ],
+    "source": "Combine the earlier insult with the reversed cue in P13."
+  },
+  "late13": {
+    "basis": [
+      "late12",
+      "p13"
+    ],
+    "source": "Combine the later insult with the reversed cue in P13."
+  },
+  "ring": {
+    "basis": [
+      "early12"
+    ],
+    "source": "A different wording can propose similar work. Who controls the pause is less secure."
+  },
+  "missing": {
+    "basis": [
+      "early12"
+    ],
+    "source": "A deletion for comparison. No judgement of the new effect."
+  },
+  "window0": {
+    "basis": [
+      "late12"
+    ],
+    "source": "New unfinished rival situation. Changes the facts and the ambition."
+  },
+  "window": {
+    "basis": [
+      "window0"
+    ],
+    "source": "The page turns must carry more of the embarrassment."
+  },
+  "wait": {
+    "basis": [
+      "window"
+    ],
+    "source": "A rival continuation. Clara takes a risk before they go on stage."
+  },
+  "both": {
+    "basis": [
+      "wait"
+    ],
+    "source": "New model study. An idle quantity becomes an exact question. Reopened the walk from the hall and the first exchange."
+  }
+}

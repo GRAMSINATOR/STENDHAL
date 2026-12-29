@@ -1,0 +1,68 @@
+[
+  {
+    "id": "pleasure",
+    "question": "What has Clara just heard when she insults the other pianist?",
+    "routes": [
+      {"name": "after the playing", "chain": ["the whole summer", "as if she’d just thought of it.", "Bitch.", "That was beautiful"]},
+      {"name": "after the smile", "chain": ["the whole summer", "as if she’d just thought of it.", "That was beautiful", "a lovely warm smile.", "Bitch."]}
+    ],
+    "reading": "An insult after effortless playing could include admiration. After a smile it can impugn the smile or protest the girl's kindness.",
+    "opposition": "Some readers may hear the narrator insult Clara. A hostile word before either girl speaks can also set a harder tone than the later duet can sustain.",
+    "return": "Read the whole exchange aloud with an entirely sincere smile. Try letting the artist ask the other pianist a technical question instead."
+  },
+  {
+    "id": "risk",
+    "question": "Is the girl who first follows Clara capable of leading her?",
+    "routes": [
+      {"name": "Clara waits", "chain": ["stayed pressed", "the girl took a great breath", "Clara waited for her.", "Somebody at the long table looked up."]},
+      {"name": "the held note", "chain": ["stayed pressed", "Clara let the note ring until the girl breathed in.", "Somebody at the long table looked up."]}
+    ],
+    "reading": "The delay may be an invitation to a silent partner in a public test. A look from the table makes the exposure available.",
+    "opposition": "The second route can also make Clara sound like an experimenter waiting for a response. The look gives no evidence of approval or disapproval.",
+    "return": "Carry the pause through the wrong notes and the second page turn. Reconsider the opening rivalry if the pause now sounds like defiance."
+  },
+  {
+    "id": "following",
+    "question": "Could Clara enjoy exercising control right up to the mistake?",
+    "routes": [
+      {"name": "Clara leads twice", "chain": ["stayed pressed", "Clara took a great breath", "the girl waited for her.", "The girl stood up to turn the page."]}
+    ],
+    "reading": "The apparently compliant performer can withdraw simply by doing the job she was given.",
+    "opposition": "Following closely may be a very active form of musicianship. The pianist may value it as such.",
+    "return": "Keep the identical close. Whose musical judgement would Clara now miss?"
+  },
+  {
+    "id": "early-turn",
+    "question": "Does doing the girl's job for her amount to asking her to stay?",
+    "routes": [
+      {"name": "reported offer", "chain": ["offered to stay and turn the pages", "playing it on her knee.", "stood up to turn the page.", "between two keys", "folded her hands", "a finger began to stir", "turned the page a whole line early.", "They played that line from memory."]},
+      {"name": "spoken offer", "chain": ["Would you like me to turn the pages?", "playing it on her knee.", "stood up to turn the page.", "between two keys", "folded her hands", "a finger began to stir", "turned the page a whole line early.", "They played that line from memory."]}
+    ],
+    "reading": "The early turn could keep a second player's hands free. Whether Clara has learnt to take a cue matters even though that cue isn't among these words.",
+    "opposition": "Clara may simply fear another distraction. The two players may differ about what the gesture means.",
+    "return": "Read the last paragraph both as an invitation and as a dismissal. Go back to who chose the helper. Let the next attempt change the offer.",
+    "related": ["risk", "following", "pleasure"]
+  },
+  {
+    "id": "estimate",
+    "question": "What converts a polite approximation into two things Clara has to answer for?",
+    "routes": [
+      {"name": "at the window", "chain": ["Only in a couple of places.", "“Where?”", {"quote":"“Here?”","occurrence":1}, "The girl turned the page.", {"quote":"“Here?”","occurrence":2}, "I made it up,", "Both places?"]}
+    ],
+    "reading": "The second question can change the scale of the first unkindness. She has made another person search.",
+    "opposition": "The precision of 'both' could advertise the author's joke. The pianist may be seeking reassurance, taking revenge, or finding a way back into their usual teasing.",
+    "return": "Let the girl mark the score in pencil. Try another version in which Clara takes her first opportunity to escape. Revisit the earlier handholding."
+  },
+  {
+    "id": "offer",
+    "question": "Does help become harder to accept after a small injury?",
+    "routes": [
+      {"name":"unresolved", "chain":["a couple of places.", "“Where?”", "The girl turned the page.", "Do you want me to turn for you?"]},
+      {"name":"after the admission", "chain":["a couple of places.", "I made it up,", "Both places?", "Who’s turning your pages?", "Well, wait for me."]}
+    ],
+    "reading": "With no admission Clara can still get away with it. After the admission the girl makes a choice with fresh information.",
+    "opposition": "An offer might be simple habit. A reader might distrust the speed of forgiveness or wonder whether the girl plans to spoil the performance.",
+    "return": "Stay on the stairs if the unsettled offer is the ending. If the story continues, write the first moment the score has to be entrusted to this particular player.",
+    "related": ["estimate"]
+  }
+]

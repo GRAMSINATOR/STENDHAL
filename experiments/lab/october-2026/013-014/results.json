@@ -1,0 +1,1500 @@
+{
+  "method": "executable deterministic process + human-authored candidate/beat annotations",
+  "runs": [
+    {
+      "case": "pianist",
+      "comparison": [
+        {
+          "version": "surplus",
+          "word_count": 46,
+          "witnessed_distinct_contributions": 6,
+          "annotated_flat_recurrences": 3,
+          "warrant_errors": 0,
+          "repeated_words": {
+            "cold": 4
+          },
+          "potential_acts": [
+            "COLLAPSE",
+            "MAKE_REPETITION_PROGRESS",
+            "PROTECT_INCANTATION",
+            "FUSE",
+            "TRANSFER",
+            "LEAVE_ALONE"
+          ],
+          "note": "Exploratory surplus; deliberately repeats facts and properties."
+        },
+        {
+          "version": "direct",
+          "word_count": 40,
+          "witnessed_distinct_contributions": 5,
+          "annotated_flat_recurrences": 0,
+          "warrant_errors": 0,
+          "repeated_words": {},
+          "potential_acts": [
+            "LEAVE_ALONE"
+          ],
+          "note": "Direct, readable baseline; no novelty requirement."
+        },
+        {
+          "version": "fusion",
+          "word_count": 37,
+          "witnessed_distinct_contributions": 5,
+          "annotated_flat_recurrences": 0,
+          "warrant_errors": 0,
+          "repeated_words": {},
+          "potential_acts": [
+            "SEED_CONTEXT",
+            "TEST_AMBIGUITY",
+            "LEAVE_OPEN",
+            "LEAVE_ALONE"
+          ],
+          "note": "Transfer coldness and pulse to moving hands and instrument; physical reading remains ambiguous."
+        },
+        {
+          "version": "reframed",
+          "word_count": 52,
+          "witnessed_distinct_contributions": 7,
+          "annotated_flat_recurrences": 0,
+          "warrant_errors": 0,
+          "repeated_words": {},
+          "potential_acts": [
+            "SEED_CONTEXT",
+            "TEST_AMBIGUITY",
+            "LEAVE_OPEN",
+            "REFRAME_INTENTION",
+            "HOLD_UNRESOLVED",
+            "LEAVE_ALONE"
+          ],
+          "note": "Changes the creative aim toward incapacity to stop, potentially adding facts."
+        },
+        {
+          "version": "incantation",
+          "word_count": 31,
+          "witnessed_distinct_contributions": 6,
+          "annotated_flat_recurrences": 0,
+          "warrant_errors": 0,
+          "repeated_words": {
+            "cold": 3,
+            "warm": 3
+          },
+          "potential_acts": [
+            "LEAVE_ALONE"
+          ],
+          "note": "Repetition is intentionally retained and changes valence."
+        }
+      ],
+      "process": {
+        "case": "pianist",
+        "initial_intention": "Expose scene conditions and emotional pressure, allowing deliberately redundant source material.",
+        "end_intention": "Explore refusal to pause as a distinct narrative possibility; not merely explain fear.",
+        "events": [
+          {
+            "seq": 0,
+            "kind": "INTEND",
+            "version": null,
+            "body": {
+              "text": "Expose scene conditions and emotional pressure, allowing deliberately redundant source material.",
+              "provenance": "explicit fixture brief"
+            }
+          },
+          {
+            "seq": 1,
+            "kind": "ENACT",
+            "version": "surplus",
+            "body": {
+              "text": "The room was cold. The piano was cold. The keys were cold. Her hands were cold. Her heart was beating quickly. She played quickly, faster and faster. She was nervous and frightened. The judges sat beyond the stage lights. There was a rest in the music.",
+              "operation_from_fixture": "START",
+              "note": "human-authored candidate, not autonomous generation"
+            }
+          },
+          {
+            "seq": 2,
+            "kind": "PERCEIVE",
+            "version": "surplus",
+            "body": {
+              "lexical": {
+                "tokens": 46,
+                "repeated_content_words": {
+                  "cold": 4
+                },
+                "repeated_trigrams": [
+                  "was cold the",
+                  "were cold her"
+                ]
+              },
+              "beats_with_witness": [
+                {
+                  "evidence": "room was cold",
+                  "start": 4,
+                  "end": 17,
+                  "concept": "thermal",
+                  "change": "same",
+                  "kind": "surplus",
+                  "role": "setting"
+                },
+                {
+                  "evidence": "piano was cold",
+                  "start": 23,
+                  "end": 37,
+                  "concept": "thermal",
+                  "change": "same",
+                  "kind": "surplus",
+                  "role": "setting"
+                },
+                {
+                  "evidence": "keys were cold",
+                  "start": 43,
+                  "end": 57,
+                  "concept": "thermal",
+                  "change": "same",
+                  "kind": "surplus",
+                  "role": "object"
+                },
+                {
+                  "evidence": "hands were cold",
+                  "start": 63,
+                  "end": 78,
+                  "concept": "thermal",
+                  "change": "same",
+                  "kind": "surplus",
+                  "role": "body"
+                },
+                {
+                  "evidence": "heart was beating quickly",
+                  "start": 84,
+                  "end": 109,
+                  "concept": "acceleration",
+                  "change": "body",
+                  "kind": "assert",
+                  "role": "somatic"
+                },
+                {
+                  "evidence": "played quickly, faster and faster",
+                  "start": 115,
+                  "end": 148,
+                  "concept": "acceleration",
+                  "change": "music",
+                  "kind": "assert",
+                  "role": "action"
+                },
+                {
+                  "evidence": "nervous and frightened",
+                  "start": 158,
+                  "end": 180,
+                  "concept": "fear",
+                  "change": "explicit",
+                  "kind": "assert",
+                  "role": "state"
+                },
+                {
+                  "evidence": "judges sat beyond the stage lights",
+                  "start": 186,
+                  "end": 220,
+                  "concept": "judges",
+                  "change": "establish",
+                  "kind": "assert",
+                  "role": "stakes"
+                },
+                {
+                  "evidence": "rest in the music",
+                  "start": 234,
+                  "end": 251,
+                  "concept": "rest",
+                  "change": "seed",
+                  "kind": "assert",
+                  "role": "future interruption"
+                }
+              ],
+              "movement": [
+                {
+                  "evidence": "room was cold",
+                  "concept": "thermal",
+                  "change": "same",
+                  "kind": "surplus"
+                },
+                {
+                  "evidence": "heart was beating quickly",
+                  "concept": "acceleration",
+                  "change": "body",
+                  "kind": "assert"
+                },
+                {
+                  "evidence": "played quickly, faster and faster",
+                  "concept": "acceleration",
+                  "change": "music",
+                  "kind": "assert"
+                },
+                {
+                  "evidence": "nervous and frightened",
+                  "concept": "fear",
+                  "change": "explicit",
+                  "kind": "assert"
+                },
+                {
+                  "evidence": "judges sat beyond the stage lights",
+                  "concept": "judges",
+                  "change": "establish",
+                  "kind": "assert"
+                },
+                {
+                  "evidence": "rest in the music",
+                  "concept": "rest",
+                  "change": "seed",
+                  "kind": "assert"
+                }
+              ],
+              "flat_recurrences": [
+                {
+                  "evidence": "piano was cold",
+                  "concept": "thermal",
+                  "reason": "repeats contribution with no annotated change"
+                },
+                {
+                  "evidence": "keys were cold",
+                  "concept": "thermal",
+                  "reason": "repeats contribution with no annotated change"
+                },
+                {
+                  "evidence": "hands were cold",
+                  "concept": "thermal",
+                  "reason": "repeats contribution with no annotated change"
+                }
+              ],
+              "warrant_errors": [],
+              "annotated_new_or_changed_beats_per_100_words": 13.04,
+              "possible_next_acts": [
+                "COLLAPSE",
+                "MAKE_REPETITION_PROGRESS",
+                "PROTECT_INCANTATION",
+                "FUSE",
+                "TRANSFER",
+                "LEAVE_ALONE"
+              ],
+              "limits": [
+                "Beat meanings, their kinds and changes were manually annotated; evidence match proves only exact text span.",
+                "No measured reader experience, creative merit, semantic inference, or LLM log-probabilities."
+              ]
+            }
+          },
+          {
+            "seq": 3,
+            "kind": "ENACT",
+            "version": "fusion",
+            "body": {
+              "text": "The porter had left the fire door open. Clara touched the keys and lifted her fingers. Beyond the lights the judges waited. Her hands raced cold across the keys. The piano beating faster and faster beneath them.",
+              "operation_from_fixture": "FUSE",
+              "note": "human-authored candidate, not autonomous generation"
+            }
+          },
+          {
+            "seq": 4,
+            "kind": "PERCEIVE",
+            "version": "fusion",
+            "body": {
+              "lexical": {
+                "tokens": 37,
+                "repeated_content_words": {},
+                "repeated_trigrams": []
+              },
+              "beats_with_witness": [
+                {
+                  "evidence": "fire door open",
+                  "start": 24,
+                  "end": 38,
+                  "concept": "thermal",
+                  "change": "environmental hint",
+                  "kind": "assert",
+                  "role": "setup"
+                },
+                {
+                  "evidence": "touched the keys and lifted her fingers",
+                  "start": 46,
+                  "end": 85,
+                  "concept": "contact",
+                  "change": "tested and withdrew",
+                  "kind": "assert",
+                  "role": "body"
+                },
+                {
+                  "evidence": "judges waited",
+                  "start": 109,
+                  "end": 122,
+                  "concept": "audience",
+                  "change": "waiting",
+                  "kind": "assert",
+                  "role": "stakes"
+                },
+                {
+                  "evidence": "hands raced cold",
+                  "start": 128,
+                  "end": 144,
+                  "concept": "thermal",
+                  "change": "transferred to action",
+                  "kind": "transferred",
+                  "role": "tactile projection"
+                },
+                {
+                  "evidence": "piano beating faster and faster",
+                  "start": 166,
+                  "end": 197,
+                  "concept": "acceleration",
+                  "change": "transferred to piano",
+                  "kind": "transferred",
+                  "role": "bodily-musical fusion"
+                }
+              ],
+              "movement": [
+                {
+                  "evidence": "fire door open",
+                  "concept": "thermal",
+                  "change": "environmental hint",
+                  "kind": "assert"
+                },
+                {
+                  "evidence": "touched the keys and lifted her fingers",
+                  "concept": "contact",
+                  "change": "tested and withdrew",
+                  "kind": "assert"
+                },
+                {
+                  "evidence": "judges waited",
+                  "concept": "audience",
+                  "change": "waiting",
+                  "kind": "assert"
+                },
+                {
+                  "evidence": "hands raced cold",
+                  "concept": "thermal",
+                  "change": "transferred to action",
+                  "kind": "transferred"
+                },
+                {
+                  "evidence": "piano beating faster and faster",
+                  "concept": "acceleration",
+                  "change": "transferred to piano",
+                  "kind": "transferred"
+                }
+              ],
+              "flat_recurrences": [],
+              "warrant_errors": [],
+              "annotated_new_or_changed_beats_per_100_words": 13.51,
+              "possible_next_acts": [
+                "SEED_CONTEXT",
+                "TEST_AMBIGUITY",
+                "LEAVE_OPEN",
+                "LEAVE_ALONE"
+              ],
+              "limits": [
+                "Beat meanings, their kinds and changes were manually annotated; evidence match proves only exact text span.",
+                "No measured reader experience, creative merit, semantic inference, or LLM log-probabilities."
+              ]
+            }
+          },
+          {
+            "seq": 5,
+            "kind": "REACT",
+            "version": "fusion",
+            "body": {
+              "selected_operation": "FUSE",
+              "prior_suggestions": [
+                "COLLAPSE",
+                "MAKE_REPETITION_PROGRESS",
+                "PROTECT_INCANTATION",
+                "FUSE",
+                "TRANSFER",
+                "LEAVE_ALONE"
+              ],
+              "prior_diagnostics_support_operation": true,
+              "status": "supported by narrow rules"
+            }
+          },
+          {
+            "seq": 6,
+            "kind": "REVISE_INTENTION",
+            "version": "fusion",
+            "body": {
+              "before": "Expose scene conditions and emotional pressure, allowing deliberately redundant source material.",
+              "after": "Make the pianist experience body and instrument as a single unstable field; preserve possible ambiguities.",
+              "origin": "explicit researcher-selected alternate aim"
+            }
+          },
+          {
+            "seq": 7,
+            "kind": "ENACT",
+            "version": "reframed",
+            "body": {
+              "text": "The porter had left the fire door open. Clara touched the keys and lifted her fingers. Beyond the lights the judges waited. Her hands raced cold across the keys. The piano beating faster and faster beneath them. Two bars of rest arrived at the bottom of the page. She played through both.",
+              "operation_from_fixture": "SEED_CONTEXT",
+              "note": "human-authored candidate, not autonomous generation"
+            }
+          },
+          {
+            "seq": 8,
+            "kind": "PERCEIVE",
+            "version": "reframed",
+            "body": {
+              "lexical": {
+                "tokens": 52,
+                "repeated_content_words": {},
+                "repeated_trigrams": []
+              },
+              "beats_with_witness": [
+                {
+                  "evidence": "fire door open",
+                  "start": 24,
+                  "end": 38,
+                  "concept": "thermal",
+                  "change": "environmental hint",
+                  "kind": "assert",
+                  "role": "setup"
+                },
+                {
+                  "evidence": "lifted her fingers",
+                  "start": 67,
+                  "end": 85,
+                  "concept": "contact",
+                  "change": "tested and withdrew",
+                  "kind": "assert",
+                  "role": "body"
+                },
+                {
+                  "evidence": "judges waited",
+                  "start": 109,
+                  "end": 122,
+                  "concept": "audience",
+                  "change": "waiting",
+                  "kind": "assert",
+                  "role": "stakes"
+                },
+                {
+                  "evidence": "hands raced cold",
+                  "start": 128,
+                  "end": 144,
+                  "concept": "thermal",
+                  "change": "transferred to action",
+                  "kind": "transferred",
+                  "role": "tactile projection"
+                },
+                {
+                  "evidence": "piano beating faster and faster",
+                  "start": 166,
+                  "end": 197,
+                  "concept": "acceleration",
+                  "change": "transferred to piano",
+                  "kind": "transferred",
+                  "role": "bodily-musical fusion"
+                },
+                {
+                  "evidence": "Two bars of rest arrived",
+                  "start": 212,
+                  "end": 236,
+                  "concept": "rest",
+                  "change": "new demand",
+                  "kind": "new_question",
+                  "role": "musical interruption"
+                },
+                {
+                  "evidence": "She played through both",
+                  "start": 264,
+                  "end": 287,
+                  "concept": "rest",
+                  "change": "rejected pause",
+                  "kind": "assert",
+                  "role": "new event / altered intention"
+                }
+              ],
+              "movement": [
+                {
+                  "evidence": "fire door open",
+                  "concept": "thermal",
+                  "change": "environmental hint",
+                  "kind": "assert"
+                },
+                {
+                  "evidence": "lifted her fingers",
+                  "concept": "contact",
+                  "change": "tested and withdrew",
+                  "kind": "assert"
+                },
+                {
+                  "evidence": "judges waited",
+                  "concept": "audience",
+                  "change": "waiting",
+                  "kind": "assert"
+                },
+                {
+                  "evidence": "hands raced cold",
+                  "concept": "thermal",
+                  "change": "transferred to action",
+                  "kind": "transferred"
+                },
+                {
+                  "evidence": "piano beating faster and faster",
+                  "concept": "acceleration",
+                  "change": "transferred to piano",
+                  "kind": "transferred"
+                },
+                {
+                  "evidence": "Two bars of rest arrived",
+                  "concept": "rest",
+                  "change": "new demand",
+                  "kind": "new_question"
+                },
+                {
+                  "evidence": "She played through both",
+                  "concept": "rest",
+                  "change": "rejected pause",
+                  "kind": "assert"
+                }
+              ],
+              "flat_recurrences": [],
+              "warrant_errors": [],
+              "annotated_new_or_changed_beats_per_100_words": 13.46,
+              "possible_next_acts": [
+                "SEED_CONTEXT",
+                "TEST_AMBIGUITY",
+                "LEAVE_OPEN",
+                "REFRAME_INTENTION",
+                "HOLD_UNRESOLVED",
+                "LEAVE_ALONE"
+              ],
+              "limits": [
+                "Beat meanings, their kinds and changes were manually annotated; evidence match proves only exact text span.",
+                "No measured reader experience, creative merit, semantic inference, or LLM log-probabilities."
+              ]
+            }
+          },
+          {
+            "seq": 9,
+            "kind": "REACT",
+            "version": "reframed",
+            "body": {
+              "selected_operation": "SEED_CONTEXT",
+              "prior_suggestions": [
+                "SEED_CONTEXT",
+                "TEST_AMBIGUITY",
+                "LEAVE_OPEN",
+                "LEAVE_ALONE"
+              ],
+              "prior_diagnostics_support_operation": true,
+              "status": "supported by narrow rules"
+            }
+          },
+          {
+            "seq": 10,
+            "kind": "REVISE_INTENTION",
+            "version": "reframed",
+            "body": {
+              "before": "Make the pianist experience body and instrument as a single unstable field; preserve possible ambiguities.",
+              "after": "Explore refusal to pause as a distinct narrative possibility; not merely explain fear.",
+              "origin": "explicit researcher-selected alternate aim"
+            }
+          },
+          {
+            "seq": 11,
+            "kind": "PRESERVE_BRANCH",
+            "version": "direct",
+            "body": {
+              "not_ranked_as_worse": true,
+              "observations": {
+                "lexical": {
+                  "tokens": 40,
+                  "repeated_content_words": {},
+                  "repeated_trigrams": []
+                },
+                "beats_with_witness": [
+                  {
+                    "evidence": "unheated loading bay",
+                    "start": 27,
+                    "end": 47,
+                    "concept": "thermal",
+                    "change": "grounded",
+                    "kind": "assert",
+                    "role": "physical setup"
+                  },
+                  {
+                    "evidence": "barely see the judges",
+                    "start": 61,
+                    "end": 82,
+                    "concept": "audience",
+                    "change": "distance",
+                    "kind": "assert",
+                    "role": "stakes"
+                  },
+                  {
+                    "evidence": "heart beat faster",
+                    "start": 88,
+                    "end": 105,
+                    "concept": "acceleration",
+                    "change": "physiological",
+                    "kind": "assert",
+                    "role": "state"
+                  },
+                  {
+                    "evidence": "hands raced across the cold keys",
+                    "start": 113,
+                    "end": 145,
+                    "concept": "acceleration",
+                    "change": "musical and tactile",
+                    "kind": "assert",
+                    "role": "action"
+                  },
+                  {
+                    "evidence": "afraid to stop",
+                    "start": 192,
+                    "end": 206,
+                    "concept": "rest",
+                    "change": "fear",
+                    "kind": "assert",
+                    "role": "future pressure"
+                  }
+                ],
+                "movement": [
+                  {
+                    "evidence": "unheated loading bay",
+                    "concept": "thermal",
+                    "change": "grounded",
+                    "kind": "assert"
+                  },
+                  {
+                    "evidence": "barely see the judges",
+                    "concept": "audience",
+                    "change": "distance",
+                    "kind": "assert"
+                  },
+                  {
+                    "evidence": "heart beat faster",
+                    "concept": "acceleration",
+                    "change": "physiological",
+                    "kind": "assert"
+                  },
+                  {
+                    "evidence": "hands raced across the cold keys",
+                    "concept": "acceleration",
+                    "change": "musical and tactile",
+                    "kind": "assert"
+                  },
+                  {
+                    "evidence": "afraid to stop",
+                    "concept": "rest",
+                    "change": "fear",
+                    "kind": "assert"
+                  }
+                ],
+                "flat_recurrences": [],
+                "warrant_errors": [],
+                "annotated_new_or_changed_beats_per_100_words": 12.5,
+                "possible_next_acts": [
+                  "LEAVE_ALONE"
+                ],
+                "limits": [
+                  "Beat meanings, their kinds and changes were manually annotated; evidence match proves only exact text span.",
+                  "No measured reader experience, creative merit, semantic inference, or LLM log-probabilities."
+                ]
+              }
+            }
+          },
+          {
+            "seq": 12,
+            "kind": "PRESERVE_BRANCH",
+            "version": "incantation",
+            "body": {
+              "not_ranked_as_worse": true,
+              "observations": {
+                "lexical": {
+                  "tokens": 31,
+                  "repeated_content_words": {
+                    "cold": 3,
+                    "warm": 3
+                  },
+                  "repeated_trigrams": [
+                    "was cold the",
+                    "warm enough to"
+                  ]
+                },
+                "beats_with_witness": [
+                  {
+                    "evidence": "room was cold",
+                    "start": 4,
+                    "end": 17,
+                    "concept": "thermal",
+                    "change": "setting",
+                    "kind": "assert",
+                    "role": "accumulation"
+                  },
+                  {
+                    "evidence": "piano was cold",
+                    "start": 23,
+                    "end": 37,
+                    "concept": "thermal",
+                    "change": "contact approaches",
+                    "kind": "assert",
+                    "role": "accumulation"
+                  },
+                  {
+                    "evidence": "keys were cold",
+                    "start": 43,
+                    "end": 57,
+                    "concept": "thermal",
+                    "change": "touch imminence",
+                    "kind": "assert",
+                    "role": "accumulation"
+                  },
+                  {
+                    "evidence": "they were warm",
+                    "start": 98,
+                    "end": 112,
+                    "concept": "thermal",
+                    "change": "inversion",
+                    "kind": "assert",
+                    "role": "turn"
+                  },
+                  {
+                    "evidence": "Warm enough to tremble",
+                    "start": 114,
+                    "end": 136,
+                    "concept": "warm",
+                    "change": "anxiety",
+                    "kind": "assert",
+                    "role": "escalation"
+                  },
+                  {
+                    "evidence": "Warm enough to fail",
+                    "start": 138,
+                    "end": 157,
+                    "concept": "warm",
+                    "change": "consequence",
+                    "kind": "assert",
+                    "role": "stakes"
+                  }
+                ],
+                "movement": [
+                  {
+                    "evidence": "room was cold",
+                    "concept": "thermal",
+                    "change": "setting",
+                    "kind": "assert"
+                  },
+                  {
+                    "evidence": "piano was cold",
+                    "concept": "thermal",
+                    "change": "contact approaches",
+                    "kind": "assert"
+                  },
+                  {
+                    "evidence": "keys were cold",
+                    "concept": "thermal",
+                    "change": "touch imminence",
+                    "kind": "assert"
+                  },
+                  {
+                    "evidence": "they were warm",
+                    "concept": "thermal",
+                    "change": "inversion",
+                    "kind": "assert"
+                  },
+                  {
+                    "evidence": "Warm enough to tremble",
+                    "concept": "warm",
+                    "change": "anxiety",
+                    "kind": "assert"
+                  },
+                  {
+                    "evidence": "Warm enough to fail",
+                    "concept": "warm",
+                    "change": "consequence",
+                    "kind": "assert"
+                  }
+                ],
+                "flat_recurrences": [],
+                "warrant_errors": [],
+                "annotated_new_or_changed_beats_per_100_words": 19.35,
+                "possible_next_acts": [
+                  "LEAVE_ALONE"
+                ],
+                "limits": [
+                  "Beat meanings, their kinds and changes were manually annotated; evidence match proves only exact text span.",
+                  "No measured reader experience, creative merit, semantic inference, or LLM log-probabilities."
+                ]
+              }
+            }
+          }
+        ],
+        "alternatives": [
+          "direct",
+          "incantation"
+        ],
+        "unresolved": "No human reader evidence; no claim of quality superiority"
+      }
+    },
+    {
+      "case": "bus-report",
+      "comparison": [
+        {
+          "version": "thin",
+          "word_count": 28,
+          "witnessed_distinct_contributions": 1,
+          "annotated_flat_recurrences": 4,
+          "warrant_errors": 0,
+          "repeated_words": {},
+          "potential_acts": [
+            "COLLAPSE",
+            "MAKE_REPETITION_PROGRESS",
+            "PROTECT_INCANTATION",
+            "LEAVE_ALONE"
+          ],
+          "note": "Verbal change without directional movement."
+        },
+        {
+          "version": "false_paradox",
+          "word_count": 33,
+          "witnessed_distinct_contributions": 4,
+          "annotated_flat_recurrences": 0,
+          "warrant_errors": 1,
+          "repeated_words": {},
+          "potential_acts": [
+            "REMOVE_FALSE_PREMISE",
+            "SUPPLY_EVIDENCE",
+            "RETHINK_ANGLE",
+            "LEAVE_ALONE"
+          ],
+          "note": "Artificial cleverness: posits a contradiction without establishing expected covariance."
+        },
+        {
+          "version": "factual",
+          "word_count": 33,
+          "witnessed_distinct_contributions": 4,
+          "annotated_flat_recurrences": 0,
+          "warrant_errors": 0,
+          "repeated_words": {},
+          "potential_acts": [
+            "REFRAME_INTENTION",
+            "PROBE_MISSING_DATA",
+            "LEAVE_ALONE"
+          ],
+          "note": "Claims quantitative differences and makes no ungrounded causal attribution."
+        },
+        {
+          "version": "directional",
+          "word_count": 47,
+          "witnessed_distinct_contributions": 5,
+          "annotated_flat_recurrences": 0,
+          "warrant_errors": 0,
+          "repeated_words": {},
+          "potential_acts": [
+            "REFRAME_INTENTION",
+            "HOLD_UNRESOLVED",
+            "PROBE_MISSING_DATA",
+            "LEAVE_ALONE"
+          ],
+          "note": "Move from data to the next justified operational question without manufacturing contradiction."
+        },
+        {
+          "version": "refrain",
+          "word_count": 27,
+          "witnessed_distinct_contributions": 4,
+          "annotated_flat_recurrences": 0,
+          "warrant_errors": 2,
+          "repeated_words": {
+            "more": 3,
+            "people": 3
+          },
+          "potential_acts": [
+            "REMOVE_FALSE_PREMISE",
+            "SUPPLY_EVIDENCE",
+            "RETHINK_ANGLE",
+            "LEAVE_ALONE"
+          ],
+          "note": "Purposeful recurrence could create pressure rather than extra data; context-dependent."
+        }
+      ],
+      "process": {
+        "case": "bus-report",
+        "initial_intention": "Report observed ridership and punctuality changes truthfully, then decide what question they make relevant.",
+        "end_intention": "Use the reliable measurements to pose the next researchable operational question.",
+        "events": [
+          {
+            "seq": 0,
+            "kind": "INTEND",
+            "version": null,
+            "body": {
+              "text": "Report observed ridership and punctuality changes truthfully, then decide what question they make relevant.",
+              "provenance": "explicit fixture brief"
+            }
+          },
+          {
+            "seq": 1,
+            "kind": "ENACT",
+            "version": "thin",
+            "body": {
+              "text": "Bus ridership increased. More people rode the buses. Bus use climbed. The number of riders was higher. It was a rise in how many people took the bus.",
+              "operation_from_fixture": "START",
+              "note": "human-authored candidate, not autonomous generation"
+            }
+          },
+          {
+            "seq": 2,
+            "kind": "PERCEIVE",
+            "version": "thin",
+            "body": {
+              "lexical": {
+                "tokens": 28,
+                "repeated_content_words": {},
+                "repeated_trigrams": []
+              },
+              "beats_with_witness": [
+                {
+                  "evidence": "Bus ridership increased",
+                  "start": 0,
+                  "end": 23,
+                  "concept": "ridership",
+                  "change": "increase",
+                  "kind": "assert",
+                  "role": "number claim"
+                },
+                {
+                  "evidence": "More people rode the buses",
+                  "start": 25,
+                  "end": 51,
+                  "concept": "ridership",
+                  "change": "increase",
+                  "kind": "assert",
+                  "role": "same claim"
+                },
+                {
+                  "evidence": "Bus use climbed",
+                  "start": 53,
+                  "end": 68,
+                  "concept": "ridership",
+                  "change": "increase",
+                  "kind": "assert",
+                  "role": "same claim"
+                },
+                {
+                  "evidence": "number of riders was higher",
+                  "start": 74,
+                  "end": 101,
+                  "concept": "ridership",
+                  "change": "increase",
+                  "kind": "assert",
+                  "role": "same claim"
+                },
+                {
+                  "evidence": "rise in how many people took the bus",
+                  "start": 112,
+                  "end": 148,
+                  "concept": "ridership",
+                  "change": "increase",
+                  "kind": "assert",
+                  "role": "same claim"
+                }
+              ],
+              "movement": [
+                {
+                  "evidence": "Bus ridership increased",
+                  "concept": "ridership",
+                  "change": "increase",
+                  "kind": "assert"
+                }
+              ],
+              "flat_recurrences": [
+                {
+                  "evidence": "More people rode the buses",
+                  "concept": "ridership",
+                  "reason": "repeats contribution with no annotated change"
+                },
+                {
+                  "evidence": "Bus use climbed",
+                  "concept": "ridership",
+                  "reason": "repeats contribution with no annotated change"
+                },
+                {
+                  "evidence": "number of riders was higher",
+                  "concept": "ridership",
+                  "reason": "repeats contribution with no annotated change"
+                },
+                {
+                  "evidence": "rise in how many people took the bus",
+                  "concept": "ridership",
+                  "reason": "repeats contribution with no annotated change"
+                }
+              ],
+              "warrant_errors": [],
+              "annotated_new_or_changed_beats_per_100_words": 3.57,
+              "possible_next_acts": [
+                "COLLAPSE",
+                "MAKE_REPETITION_PROGRESS",
+                "PROTECT_INCANTATION",
+                "LEAVE_ALONE"
+              ],
+              "limits": [
+                "Beat meanings, their kinds and changes were manually annotated; evidence match proves only exact text span.",
+                "No measured reader experience, creative merit, semantic inference, or LLM log-probabilities."
+              ]
+            }
+          },
+          {
+            "seq": 3,
+            "kind": "ENACT",
+            "version": "factual",
+            "body": {
+              "text": "Boardings increased from 10,000 to 12,000. On-time trips fell from 95% to 90%. Those figures measure demand and reliability, two different aspects of service. Neither figure establishes why ridership changed.",
+              "operation_from_fixture": "COLLAPSE",
+              "note": "human-authored candidate, not autonomous generation"
+            }
+          },
+          {
+            "seq": 4,
+            "kind": "PERCEIVE",
+            "version": "factual",
+            "body": {
+              "lexical": {
+                "tokens": 33,
+                "repeated_content_words": {},
+                "repeated_trigrams": []
+              },
+              "beats_with_witness": [
+                {
+                  "evidence": "10,000 to 12,000",
+                  "start": 25,
+                  "end": 41,
+                  "concept": "ridership",
+                  "change": "20% quantitative change",
+                  "kind": "assert",
+                  "role": "fact"
+                },
+                {
+                  "evidence": "95% to 90%",
+                  "start": 67,
+                  "end": 77,
+                  "concept": "reliability",
+                  "change": "5 percentage-point change",
+                  "kind": "assert",
+                  "role": "fact"
+                },
+                {
+                  "evidence": "measure demand and reliability",
+                  "start": 93,
+                  "end": 123,
+                  "concept": "distinction",
+                  "change": "separate dimensions",
+                  "kind": "assert",
+                  "role": "interpretation"
+                },
+                {
+                  "evidence": "Neither figure establishes why",
+                  "start": 159,
+                  "end": 189,
+                  "concept": "causal",
+                  "change": "limit",
+                  "kind": "assert",
+                  "role": "epistemic guard"
+                }
+              ],
+              "movement": [
+                {
+                  "evidence": "10,000 to 12,000",
+                  "concept": "ridership",
+                  "change": "20% quantitative change",
+                  "kind": "assert"
+                },
+                {
+                  "evidence": "95% to 90%",
+                  "concept": "reliability",
+                  "change": "5 percentage-point change",
+                  "kind": "assert"
+                },
+                {
+                  "evidence": "measure demand and reliability",
+                  "concept": "distinction",
+                  "change": "separate dimensions",
+                  "kind": "assert"
+                },
+                {
+                  "evidence": "Neither figure establishes why",
+                  "concept": "causal",
+                  "change": "limit",
+                  "kind": "assert"
+                }
+              ],
+              "flat_recurrences": [],
+              "warrant_errors": [],
+              "annotated_new_or_changed_beats_per_100_words": 12.12,
+              "possible_next_acts": [
+                "REFRAME_INTENTION",
+                "PROBE_MISSING_DATA",
+                "LEAVE_ALONE"
+              ],
+              "limits": [
+                "Beat meanings, their kinds and changes were manually annotated; evidence match proves only exact text span.",
+                "No measured reader experience, creative merit, semantic inference, or LLM log-probabilities."
+              ]
+            }
+          },
+          {
+            "seq": 5,
+            "kind": "REACT",
+            "version": "factual",
+            "body": {
+              "selected_operation": "COLLAPSE",
+              "prior_suggestions": [
+                "COLLAPSE",
+                "MAKE_REPETITION_PROGRESS",
+                "PROTECT_INCANTATION",
+                "LEAVE_ALONE"
+              ],
+              "prior_diagnostics_support_operation": true,
+              "status": "supported by narrow rules"
+            }
+          },
+          {
+            "seq": 6,
+            "kind": "REVISE_INTENTION",
+            "version": "factual",
+            "body": {
+              "before": "Report observed ridership and punctuality changes truthfully, then decide what question they make relevant.",
+              "after": "Report two independent measured dimensions and preserve epistemic limits.",
+              "origin": "explicit researcher-selected alternate aim"
+            }
+          },
+          {
+            "seq": 7,
+            "kind": "ENACT",
+            "version": "directional",
+            "body": {
+              "text": "Boardings increased from 10,000 to 12,000. On-time trips fell from 95% to 90%. These are separate measures: one records demand, the other reliability. The next question is whether the extra boardings were concentrated on routes where punctuality changed. The figures alone cannot answer it.",
+              "operation_from_fixture": "REFRAME_INTENTION",
+              "note": "human-authored candidate, not autonomous generation"
+            }
+          },
+          {
+            "seq": 8,
+            "kind": "PERCEIVE",
+            "version": "directional",
+            "body": {
+              "lexical": {
+                "tokens": 47,
+                "repeated_content_words": {},
+                "repeated_trigrams": []
+              },
+              "beats_with_witness": [
+                {
+                  "evidence": "10,000 to 12,000",
+                  "start": 25,
+                  "end": 41,
+                  "concept": "ridership",
+                  "change": "20% quantified",
+                  "kind": "assert",
+                  "role": "fact"
+                },
+                {
+                  "evidence": "95% to 90%",
+                  "start": 67,
+                  "end": 77,
+                  "concept": "reliability",
+                  "change": "5 percentage-points",
+                  "kind": "assert",
+                  "role": "fact"
+                },
+                {
+                  "evidence": "separate measures",
+                  "start": 89,
+                  "end": 106,
+                  "concept": "distinction",
+                  "change": "different dimensions",
+                  "kind": "assert",
+                  "role": "frame"
+                },
+                {
+                  "evidence": "whether the extra boardings were concentrated",
+                  "start": 172,
+                  "end": 217,
+                  "concept": "distribution",
+                  "change": "new question",
+                  "kind": "new_question",
+                  "role": "possible next study"
+                },
+                {
+                  "evidence": "figures alone cannot answer it",
+                  "start": 259,
+                  "end": 289,
+                  "concept": "limits",
+                  "change": "no route-level data",
+                  "kind": "assert",
+                  "role": "epistemic boundary"
+                }
+              ],
+              "movement": [
+                {
+                  "evidence": "10,000 to 12,000",
+                  "concept": "ridership",
+                  "change": "20% quantified",
+                  "kind": "assert"
+                },
+                {
+                  "evidence": "95% to 90%",
+                  "concept": "reliability",
+                  "change": "5 percentage-points",
+                  "kind": "assert"
+                },
+                {
+                  "evidence": "separate measures",
+                  "concept": "distinction",
+                  "change": "different dimensions",
+                  "kind": "assert"
+                },
+                {
+                  "evidence": "whether the extra boardings were concentrated",
+                  "concept": "distribution",
+                  "change": "new question",
+                  "kind": "new_question"
+                },
+                {
+                  "evidence": "figures alone cannot answer it",
+                  "concept": "limits",
+                  "change": "no route-level data",
+                  "kind": "assert"
+                }
+              ],
+              "flat_recurrences": [],
+              "warrant_errors": [],
+              "annotated_new_or_changed_beats_per_100_words": 10.64,
+              "possible_next_acts": [
+                "REFRAME_INTENTION",
+                "HOLD_UNRESOLVED",
+                "PROBE_MISSING_DATA",
+                "LEAVE_ALONE"
+              ],
+              "limits": [
+                "Beat meanings, their kinds and changes were manually annotated; evidence match proves only exact text span.",
+                "No measured reader experience, creative merit, semantic inference, or LLM log-probabilities."
+              ]
+            }
+          },
+          {
+            "seq": 9,
+            "kind": "REACT",
+            "version": "directional",
+            "body": {
+              "selected_operation": "REFRAME_INTENTION",
+              "prior_suggestions": [
+                "REFRAME_INTENTION",
+                "PROBE_MISSING_DATA",
+                "LEAVE_ALONE"
+              ],
+              "prior_diagnostics_support_operation": true,
+              "status": "supported by narrow rules"
+            }
+          },
+          {
+            "seq": 10,
+            "kind": "REVISE_INTENTION",
+            "version": "directional",
+            "body": {
+              "before": "Report two independent measured dimensions and preserve epistemic limits.",
+              "after": "Use the reliable measurements to pose the next researchable operational question.",
+              "origin": "explicit researcher-selected alternate aim"
+            }
+          },
+          {
+            "seq": 11,
+            "kind": "PRESERVE_BRANCH",
+            "version": "false_paradox",
+            "body": {
+              "not_ranked_as_worse": true,
+              "observations": {
+                "lexical": {
+                  "tokens": 33,
+                  "repeated_content_words": {},
+                  "repeated_trigrams": []
+                },
+                "beats_with_witness": [
+                  {
+                    "evidence": "Ridership rose by 20 percent",
+                    "start": 0,
+                    "end": 28,
+                    "concept": "ridership",
+                    "change": "measured change",
+                    "kind": "assert",
+                    "role": "fact"
+                  },
+                  {
+                    "evidence": "punctuality fell from 95 to 90 percent",
+                    "start": 34,
+                    "end": 72,
+                    "concept": "punctuality",
+                    "change": "measured change",
+                    "kind": "assert",
+                    "role": "fact"
+                  },
+                  {
+                    "evidence": "It seems contradictory",
+                    "start": 74,
+                    "end": 96,
+                    "concept": "paradox",
+                    "change": "unsupported expected covariance",
+                    "kind": "assert",
+                    "role": "false conflict"
+                  },
+                  {
+                    "evidence": "figures do not contradict one another",
+                    "start": 154,
+                    "end": 191,
+                    "concept": "paradox",
+                    "change": "denial",
+                    "kind": "assert",
+                    "role": "manufactured resolution"
+                  }
+                ],
+                "movement": [
+                  {
+                    "evidence": "Ridership rose by 20 percent",
+                    "concept": "ridership",
+                    "change": "measured change",
+                    "kind": "assert"
+                  },
+                  {
+                    "evidence": "punctuality fell from 95 to 90 percent",
+                    "concept": "punctuality",
+                    "change": "measured change",
+                    "kind": "assert"
+                  },
+                  {
+                    "evidence": "It seems contradictory",
+                    "concept": "paradox",
+                    "change": "unsupported expected covariance",
+                    "kind": "assert"
+                  },
+                  {
+                    "evidence": "figures do not contradict one another",
+                    "concept": "paradox",
+                    "change": "denial",
+                    "kind": "assert"
+                  }
+                ],
+                "flat_recurrences": [],
+                "warrant_errors": [
+                  "beat[2] UNWARRANTED premise 'ridership_and_punctuality_must_covaried' required for 'It seems contradictory'"
+                ],
+                "annotated_new_or_changed_beats_per_100_words": 12.12,
+                "possible_next_acts": [
+                  "REMOVE_FALSE_PREMISE",
+                  "SUPPLY_EVIDENCE",
+                  "RETHINK_ANGLE",
+                  "LEAVE_ALONE"
+                ],
+                "limits": [
+                  "Beat meanings, their kinds and changes were manually annotated; evidence match proves only exact text span.",
+                  "No measured reader experience, creative merit, semantic inference, or LLM log-probabilities."
+                ]
+              }
+            }
+          },
+          {
+            "seq": 12,
+            "kind": "PRESERVE_BRANCH",
+            "version": "refrain",
+            "body": {
+              "not_ranked_as_worse": true,
+              "observations": {
+                "lexical": {
+                  "tokens": 27,
+                  "repeated_content_words": {
+                    "more": 3,
+                    "people": 3
+                  },
+                  "repeated_trigrams": []
+                },
+                "beats_with_witness": [
+                  {
+                    "evidence": "More people boarded",
+                    "start": 0,
+                    "end": 19,
+                    "concept": "people",
+                    "change": "boarding",
+                    "kind": "assert",
+                    "role": "anaphora 1"
+                  },
+                  {
+                    "evidence": "More people waited",
+                    "start": 21,
+                    "end": 39,
+                    "concept": "people",
+                    "change": "waiting",
+                    "kind": "assert",
+                    "role": "anaphora 2"
+                  },
+                  {
+                    "evidence": "More people called",
+                    "start": 41,
+                    "end": 59,
+                    "concept": "people",
+                    "change": "complaint",
+                    "kind": "assert",
+                    "role": "anaphora 3"
+                  },
+                  {
+                    "evidence": "no route-level breakdown",
+                    "start": 136,
+                    "end": 160,
+                    "concept": "evidence",
+                    "change": "missing",
+                    "kind": "assert",
+                    "role": "limitation"
+                  }
+                ],
+                "movement": [
+                  {
+                    "evidence": "More people boarded",
+                    "concept": "people",
+                    "change": "boarding",
+                    "kind": "assert"
+                  },
+                  {
+                    "evidence": "More people waited",
+                    "concept": "people",
+                    "change": "waiting",
+                    "kind": "assert"
+                  },
+                  {
+                    "evidence": "More people called",
+                    "concept": "people",
+                    "change": "complaint",
+                    "kind": "assert"
+                  },
+                  {
+                    "evidence": "no route-level breakdown",
+                    "concept": "evidence",
+                    "change": "missing",
+                    "kind": "assert"
+                  }
+                ],
+                "flat_recurrences": [],
+                "warrant_errors": [
+                  "beat[1] UNWARRANTED premise 'evidence_passengers_waited' required for 'More people waited'",
+                  "beat[2] UNWARRANTED premise 'evidence_passengers_called' required for 'More people called'"
+                ],
+                "annotated_new_or_changed_beats_per_100_words": 14.81,
+                "possible_next_acts": [
+                  "REMOVE_FALSE_PREMISE",
+                  "SUPPLY_EVIDENCE",
+                  "RETHINK_ANGLE",
+                  "LEAVE_ALONE"
+                ],
+                "limits": [
+                  "Beat meanings, their kinds and changes were manually annotated; evidence match proves only exact text span.",
+                  "No measured reader experience, creative merit, semantic inference, or LLM log-probabilities."
+                ]
+              }
+            }
+          }
+        ],
+        "alternatives": [
+          "false_paradox",
+          "refrain"
+        ],
+        "unresolved": "No human reader evidence; no claim of quality superiority"
+      }
+    }
+  ]
+}

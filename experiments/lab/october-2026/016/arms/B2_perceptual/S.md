@@ -1,0 +1,3 @@
+After the last swimmer had gone, Ivo checked the changing rooms, then made his way along the pool. A blue wristband floated at the shallow end. He would need the net from the plant room. He turned off the lights one by one, leaving only the strip over the water, and came back with the long handle under his arm.
+
+The wristband was still where he'd seen it. Everything else on the surface had travelled towards the filters. He put the net beneath it, took it out, and waited while the water ran through the mesh. When he opened his hand the plastic had curled into the shape of someone's wrist. There was no mystery about that. Ivo laid it on the lost-property shelf, beside the towels people had forgotten to collect. The ventilation kept running in the dark.

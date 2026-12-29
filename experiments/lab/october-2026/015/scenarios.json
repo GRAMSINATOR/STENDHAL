@@ -1,0 +1,43 @@
+[
+  {
+    "id":"hard_sf_expressionist_perception",
+    "strategy":"constraints_first",
+    "intention":"Preserve physics; let an overwhelmed musician perceive an impossible piano motion",
+    "reframed_intention":"Use the impossible motion to embody distress, without asserting new machine physics",
+    "layers":{"world.physics":"strict","world.engineering":"high_realism","emotion.expression":"metaphorical","character.Jax.voice":"absurd_deadpan"},
+    "answers":{"constrain":"yes","scope":"layered","world_rules":"strict","stylistic_colouring":"yes","expressive_layer":"multiple","claim_status":"character_perception","operator":"INVERT","realization":"raw","response":"reframe_intention"},
+    "witnesses":[{"span":"piano raced over the keys","kind":"physically_impossible_actor_motion"}]
+  },
+  {
+    "id":"strict_reportage_collision",
+    "strategy":"constraints_first",
+    "intention":"State ordinary instrument geometry without inventing an event",
+    "layers":{"world.physics":"strict","voice.register":"factual"},
+    "answers":{"constrain":"yes","scope":"global","world_rules":"strict","stylistic_colouring":"no","claim_status":"literal","operator":"INVERT","realization":"raw","response":"branch"},
+    "witnesses":[{"span":"piano raced over the keys","kind":"physically_impossible_actor_motion"}]
+  },
+  {
+    "id":"absurd_world_literal",
+    "strategy":"voice_first",
+    "intention":"Let objects behave autonomously and let comedy remain deadpan",
+    "layers":{"world.physics":"permissive","character.Jax.voice":"absurd_deadpan"},
+    "answers":{"stylistic_colouring":"yes","expressive_layer":"world","constrain":"yes","scope":"scene","world_rules":"permissive","claim_status":"literal","operator":"INVERT","realization":"raw","response":"preserve"},
+    "witnesses":[{"span":"piano raced over the keys","kind":"physically_impossible_actor_motion"}]
+  },
+  {
+    "id":"serious_rupture_unprepared",
+    "strategy":"voice_first",
+    "intention":"Test a sudden tonal rupture without compulsory foreshadowing",
+    "layers":{"world.physics":"strict","narrator.register":"austere","scene.prior_absurdism":"none"},
+    "answers":{"stylistic_colouring":"yes","expressive_layer":"voice","constrain":"yes","scope":"global","world_rules":"strict","claim_status":"unresolved","operator":"INVERT","realization":"raw","response":"prepare_context"},
+    "witnesses":[{"span":"piano raced over the keys","kind":"physically_impossible_actor_motion"}]
+  },
+  {
+    "id":"no_constraint_explore",
+    "strategy":"constraints_first",
+    "intention":"Make one local variation without committing to final tone",
+    "layers":{"world.physics":"undetermined"},
+    "answers":{"constrain":"no","stylistic_colouring":"defer","claim_status":"unresolved","operator":"TRANSFER","response":"branch"},
+    "witnesses":[{"span":"Her hands raced cold","kind":"transferred_temperature"}]
+  }
+]

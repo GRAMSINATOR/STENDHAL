@@ -1,0 +1,21 @@
+test_all_intentions_revised (__main__.ExperimentChecks.test_all_intentions_revised) ... ok
+test_all_nine_texts_exist (__main__.ExperimentChecks.test_all_nine_texts_exist) ... ok
+test_article_no_obvious_fake_new_stats (__main__.ExperimentChecks.test_article_no_obvious_fake_new_stats) ... ok
+test_body_to_piano_transfer_enacted (__main__.ExperimentChecks.test_body_to_piano_transfer_enacted) ... ok
+test_full_archive_json_serializable (__main__.ExperimentChecks.test_full_archive_json_serializable) ... ok
+test_long_briefs_marked_as_scaled_pilot (__main__.ExperimentChecks.test_long_briefs_marked_as_scaled_pilot) ... ok
+test_no_fabricated_external_ratings (__main__.ExperimentChecks.test_no_fabricated_external_ratings) ... ok
+test_perception_witnesses_original_text (__main__.ExperimentChecks.test_perception_witnesses_original_text) ... ok
+test_process_contains_refactoring (__main__.ExperimentChecks.test_process_contains_refactoring) ... ok
+test_quote_exact_in_all_articles (__main__.ExperimentChecks.test_quote_exact_in_all_articles) ... ok
+test_rewrite_novel_real_world_physics (__main__.ExperimentChecks.test_rewrite_novel_real_world_physics) ... ok
+test_short_paragraph_within_target (__main__.ExperimentChecks.test_short_paragraph_within_target) ... ok
+test_source_statistics_protected (__main__.ExperimentChecks.test_source_statistics_protected) ... ok
+test_string_witness_negative_control (__main__.ExperimentChecks.test_string_witness_negative_control) ... ok
+test_synthetic_article_character_anchor (__main__.ExperimentChecks.test_synthetic_article_character_anchor) ... ok
+test_three_distinct_arms (__main__.ExperimentChecks.test_three_distinct_arms) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.080s
+
+OK

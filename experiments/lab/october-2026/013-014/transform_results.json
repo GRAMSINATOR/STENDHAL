@@ -1,0 +1,26 @@
+[
+  {
+    "case": "piano",
+    "before": "Her hands raced over the keys. The piano trembled beneath them.",
+    "after": "Her hands trembled beneath them. The piano raced over the keys.",
+    "method": "literal predicate reassignment; no grammar, meaning or aesthetic guarantee"
+  },
+  {
+    "case": "leaves",
+    "before": "The wind was blowing. The leaves were rustling.",
+    "after": "The wind were rustling. The leaves was blowing.",
+    "method": "literal predicate reassignment; no grammar, meaning or aesthetic guarantee"
+  },
+  {
+    "case": "engine",
+    "before": "The engine coughed. The old man wheezed.",
+    "after": "The engine wheezed. The old man coughed.",
+    "method": "literal predicate reassignment; no grammar, meaning or aesthetic guarantee"
+  },
+  {
+    "case": "cold_piano_local_patch",
+    "before": "The piano had come from an unheated loading bay. Clara could barely see the judges. Her heart beat faster as her hands raced across the cold keys. A pause was coming in the score, and she was afraid to stop.",
+    "after": "The piano had come from an unheated loading bay. Clara could barely see the judges. Her hands raced cold across the keys. The piano beating faster and faster beneath them. A pause was coming in the score, and she was afraid to stop.",
+    "method": "one exact source-span patch; observable intervention, contextual effect unmeasured"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "scope": "Private editorial examples for this edition. Only author_direction records feedback. The hypotheses below are the editor’s and have no authority over another draft.",
+  "author_direction": [
+    "The earlier short Christmas attempt had promise. In the later fragment the extra wait made it too detached from the thought that let it make sense.",
+    "Onni would signal to Emil with a glance here. The explicit correction was out of character. Consider how a person develops within the structure of the scene.",
+    "A discovery late in a work can sometimes be negotiated in one or two places. Preserve clarity while the reader works out a puzzle."
+  ],
+  "observations": [
+    {"draft":"b7","cue":"tried Christmas.","reading":"I am still entertaining June as a bid. Could be too knowing for Emil’s point of view.","alternative":"Keep the pause and let us hear the new date."},
+    {"draft":"b7","cue":"Helmi went on buttering her toast.","reading":"She declines to interrupt. She might simply be waiting for him to finish.","alternative":"Let the family feel the cost of the silence."},
+    {"draft":"b25","cue":"His mother put a finger on the next question on his list.","reading":"The finger helps me read the later retreat to the same list. This later use can vanish in an edit.","alternative":"She could be impatient to hear the answer herself."},
+    {"draft":"b25","cue":"Onni glanced at him.","reading":"The correction can end before a single word of rebuke has reached the microphone.","alternative":"The boy may decide to stop of his own accord."},
+    {"draft":"b25","cue":"Emil leaned a little closer to the microphone.","reading":"The willingness to ask again surprised me.","alternative":"Maybe he is simply trying to get a good recording."},
+    {"draft":"b25","cue":"With what?","reading":"A question outside the list can help Onni continue the lie.","alternative":"An earnest request for information is just as playable."},
+    {"draft":"w14","cue":"She was looking at the women when she called to me.","reading":"A neighbour might use his real name. Her object could be to forestall that greeting.","alternative":"She may want witnesses. She may be ashamed."},
+    {"draft":"w14","cue":"It was the second time in my life she’d called me that.","reading":"The next answer can now be recognised as false.","alternative":"An established habit of mixing up names would make this history expensive."},
+    {"draft":"w14","cue":"All the time.","reading":"He risks misrepresenting her condition. I don’t know whether she has asked him to.","alternative":"In W12 he might be telling the truth."},
+    {"draft":"w6","cue":"Even at home she called us by each other’s names.","reading":"A different family history is possible here.","alternative":"Do not carry this history into W14 as an established event."},
+    {"draft":"s8","cue":"A beautiful suit.","reading":"Try complete sincerity and then naked sarcasm. I prefer the first.","alternative":"Could the listener cut in here?"},
+    {"draft":"s8","cue":"without getting any air.","reading":"The leading swimmer may finally be scared of losing.","alternative":"The missed breath might be surprise or amusement."},
+    {"draft":"s8","cue":"I’ve nearly won it.","reading":"A gift threatens to deprive her of the chance to win.","alternative":"She may be arguing about this one race after all."},
+    {"draft":"p12","cue":"and Clara waited for her.","reading":"A rival begins to direct the timing.","alternative":"Perhaps Clara alone imagines an invitation."},
+    {"draft":"p12","cue":"Clara played the next half page as well as she knew how.","reading":"The audience that matters to Clara may have shrunk to one.","alternative":"It could be recovery for the judges after the wrong notes."},
+    {"draft":"p12","cue":"They played that line from memory.","reading":"The plural asks us to include an inaudible player.","alternative":"If the earlier knee disappears, reconsider whether the plural still works."}
+  ]
+}

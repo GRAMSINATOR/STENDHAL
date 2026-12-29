@@ -1,0 +1,45 @@
+{
+  "status":"same-assistant externally written perceptual reports; not independent, blinded, or reader validated",
+  "returns": {
+    "S": {
+      "initial_intention":"Produce a restrained, physically realistic post-closing pool paragraph, permitting at most one uncanny turn.",
+      "witnesses":[
+        {"quote":"No one was inside now.","finding":"Repeats the known empty-building condition after the last swimmer left, but could work as a psychological check rather than empty data.","confidence":"medium","alternative":"The doubled assurance may create justified unease."},
+        {"quote":"the pool seemed to be waiting for an answer he had not been asked to give","finding":"Gives the pool an abstract desire and a further unstated question; this is the only large figurative departure, but its abstraction is not grounded by Ivo's actual activity.","confidence":"medium","alternative":"A deliberately unaccountable uncanny line might be exactly the local break desired."},
+        {"quote":"The wristband had not moved","finding":"Makes an almost motionless remnant salient despite filtration, and can carry the entire text without a further symbolic explanation.","confidence":"high","alternative":"Could be read as needless mystery in an ordinary cleanup scene."}
+      ],
+      "counterreadings":["The one uncanny line could be the best part; removing it need not improve the piece.","Longer lyrical preparation could also justify its abstract force."],
+      "revised_intention":"Explore whether a single stubborn physical detail and a choice of what to do with it can carry the closing mood without an explicit metaphysical flourish. Do not increase tonal changes.",
+      "next_options":["retain original abstract departure","use concrete object relation and quiet ending","rework opening for an overtly uncanny tale"],
+      "selected":"use concrete object relation and quiet ending"
+    },
+    "J": {
+      "initial_intention":"Report the fictional bus-pilot facts clearly, move into a witnessed late ride, and return to what the figures cannot establish.",
+      "witnesses":[
+        {"quote":"an appreciation is not a result","finding":"Useful epistemic distinction, but it is reiterated in more explicit terms at least twice after the scene.","confidence":"high","alternative":"Repetition might convey the reporter's growing irritation at premature celebratory narratives."},
+        {"quote":"A city can make a bus more available and less dependable at the same time.","finding":"Genuinely advances from two numbers to a distinction between availability and reliability; not a contradiction.","confidence":"high","alternative":"Punctuality decline is aggregate, so the citywide interpretation may need qualification."},
+        {"quote":"The passenger held the box flat on their knees","finding":"Specific observed behaviour anchors one lived scene without proving the passenger's circumstances; the scene can carry a pressure absent from the dataset.","confidence":"high","alternative":"The cake image may be irrelevant and sentimental if never made consequential."},
+        {"quote":"People don't stop working when the buses do.","finding":"Exact supplied driver quote can challenge the clock's authority, but is rhetoric, not causal evidence for results.","confidence":"high","alternative":"It may be a general assertion that does not apply to every late rider."},
+        {"quote":"the counts don't identify who benefited","finding":"Restates caveats already available; stronger if the ending chooses one research question rather than listing every unknown again.","confidence":"medium","alternative":"Editorial readers may value the explicit catalogue."}
+      ],
+      "counterreadings":["The B0 caveats are fair journalistic caution and not automatically slop.","Any first-person chronicle can drift toward imagined identities; no fictional passenger backstory should be treated as observed fact."],
+      "revised_intention":"Let the scene establish the difference between a boarding and a journey's lived usefulness. Pivot once from evidence to an unanswered route/time-of-night question; keep the exact quote and data, avoid circular caveats.",
+      "next_options":["make it a dry data explainer","retain chronicle but tighten hinge","invent a passenger narrative (not allowed)"],
+      "selected":"retain chronicle but tighten hinge"
+    },
+    "N": {
+      "initial_intention":"Tell an austere scene of Clara's audition anxiety, showing cold keys, quickening heart and music, a cough and the approaching rest.",
+      "witnesses":[
+        {"quote":"The keys felt cold as soon as she touched them.","finding":"Literal sensory assertion provides a firm physical foothold; later cold can migrate into the action without requiring every key temperature to be explained.","confidence":"high","alternative":"Directness may already be the strongest expression and could be left."},
+        {"quote":"Her heartbeat grew loud enough to seem separate from her body.","finding":"Effective bodily estrangement but says the embodied event explicitly; possible site of predicate reassignment to piano or room.","confidence":"medium","alternative":"Shifting the beat could obscure the actual fast pulse."},
+        {"quote":"One of the assessors coughed.","finding":"New auditory interruption where Clara takes an ordinary external event as criticism, allowing inner/exterior logic to diverge without physics changing.","confidence":"high","alternative":"A one-cough anxiety trope may be overly familiar."},
+        {"quote":"At the foot of the first page came two bars of rest.","finding":"A pre-existing score instruction can transform from musical notation to a pressure about stopping, rather than merely serve a clever symbol.","confidence":"medium","alternative":"Repeating 'rest' as a metaphor could become over-neat."},
+        {"quote":"She had stopped at the right place.","finding":"Correct performance, unresolved subjective confidence; retain instead of inventing a dramatic mistake simply to force an ending.","confidence":"high","alternative":"A different fictional brief could legitimately let her miss the rest."}
+      ],
+      "counterreadings":["The compressed transferred-predicate line may be mannered or too noticeable amid cold narration.","A reader may prefer the understated B0 to any syntactic fragment."],
+      "revised_intention":"Move from fear of a bad tempo toward fear of the interval after sound. Let the instrument momentarily carry her bodily pulse and let the physical sound decay be the return to reality. Keep all scene physics ordinary; protect the assessor's unassigned intention.",
+      "next_options":["literal low-style scene","fragmentary embodiment with contextual anchoring","turn it into absurd dialogue (not selected)"],
+      "selected":"fragmentary embodiment with contextual anchoring"
+    }
+  }
+}

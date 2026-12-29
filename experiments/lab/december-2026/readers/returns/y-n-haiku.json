@@ -1,0 +1,94 @@
+{
+  "passage-1": {
+    "what_happens": "Emil is trying to record his grandfather's memories of his first job at a cinema, but the grandmother keeps interrupting from the next room. When Emil asks how the grandparents met, Onni gives a snow story that Helmi corrects: it was August, and Onni has to go back to Irma.",
+    "stops": [
+      {
+        "quote": "And Irma.",
+        "trying_to_work_out": "Who Irma is, and whether she is a colleague at the cinema or a joke between the two of them. Her name comes up before she is introduced, and 'So did I' suggests a private history.",
+        "severity": "minor"
+      },
+      {
+        "quote": "“Christmas Eve. You know that hill behind the cinema? Snow up to here.”",
+        "trying_to_work_out": "Whether the snow story is meant to be taken literally, and what the joke is before 'My hat' arrives.",
+        "severity": "minor"
+      },
+      {
+        "quote": "“And you’ll have to go back to Irma.”",
+        "trying_to_work_out": "Who Irma is to Onni. The ending depends on her, and the passage has not yet told me why she matters.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The household squabble is funny and quick, and I wanted to know what the Irma joke was. The scene is short, so the ending felt like the start of a longer story rather than a complete one.",
+    "one_change": "nothing"
+  },
+  "passage-2": {
+    "what_happens": "Clara plays in a competition beside a girl who has just played a sonata, and the girl quietly plays the left-hand tune on her knee. They play together, Clara goes wrong at the end of a phrase, and then she turns a page early so they can play the next line from memory.",
+    "stops": [
+      {
+        "quote": "The girl stood up to turn the page.",
+        "trying_to_work_out": "Whether the girl is still playing or has stopped to turn pages, and so who is doing the tune on the knee at this point.",
+        "severity": "minor"
+      },
+      {
+        "quote": "Clara, quite unprepared to finish the tune by herself, came down between two keys and got them both.",
+        "trying_to_work_out": "Which hand is doing what in this moment and whether Clara has been playing alone since the girl stood up. I had to reread the sentence to be sure.",
+        "severity": "real"
+      },
+      {
+        "quote": "Clara reached up with her right and turned the page a whole line early.",
+        "trying_to_work_out": "How Clara can turn a page with her right hand while the right hand is supposed to be playing. The gesture is clear enough, but the physical logic took a moment.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The quiet exchange between the two players, the girl's finger on the velvet, and the rivalry turning into cooperation all made me want to see how it resolves. The passage is compact and the last line gives a clear emotional turn.",
+    "one_change": "nothing"
+  },
+  "passage-3": {
+    "what_happens": "Olarc, a dealer in a ruined underground city, meets a stranger with a bright light whose torch has just failed him. He talks business about fuel and fighters, then unlocks a door while the stranger stands behind him on the stairs and screams come from inside.",
+    "stops": [
+      {
+        "quote": "Strong of stature, somehow seemed familiar.",
+        "trying_to_work_out": "Who the stranger is. The fragment tells me Olarc recognises him, but not from where, and it comes too early for me to care yet.",
+        "severity": "minor"
+      },
+      {
+        "quote": "Better be with that weird man than with Ozymandias when he had one of his bouts.",
+        "trying_to_work_out": "Whether Ozymandias and the Boss are the same person. The passage has used both names for the one who is in a frenzy, and I could not tell if that was intended.",
+        "severity": "real"
+      },
+      {
+        "quote": "He precipitated his keys into the lock in a sigh and opened the door.",
+        "trying_to_work_out": "What 'precipitated' is doing here. It seems to mean 'pushed' or 'fitted', which is not what the word means, and it stopped me at the climax.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "somewhat",
+    "why": "The atmosphere of the ruined city and the bargaining over fuel give the passage a clear setting, and I wanted to know what is behind the door. But the stranger and the Boss/Ozymandias relationship are unclear, and the wording at the end breaks the tension.",
+    "one_change": "Replace 'precipitated his keys into the lock' with a plainer verb such as 'fitted his keys into the lock', and make clear whether Ozymandias and the Boss are the same person."
+  },
+  "passage-4": {
+    "what_happens": "A woman contests a close harbour race against her sister, describing how she reached the ladder first and how her sister overtook her at the end. She rejects the cup her sister has been given and asks that her own name be recorded as the second-place finisher.",
+    "stops": [
+      {
+        "quote": "I want it down in the minutes that I came second.",
+        "trying_to_work_out": "What setting this is. 'The minutes' suggests a committee or inquiry, and it took me a moment to see that the speaker is disputing a result.",
+        "severity": "minor"
+      },
+      {
+        "quote": "It’s the first hand on the ladder that counts. You saw my arm come over. I grant you that.",
+        "trying_to_work_out": "Who touched the ladder first, and what the dispute turns on. The argument about hands and the sister's arm under the water needed a second reading.",
+        "severity": "minor"
+      },
+      {
+        "quote": "And when I turned my head to breathe there was my sister turning hers.",
+        "trying_to_work_out": "Whether this is the same race described earlier or a separate moment. I wanted to know whether the sister was level with her at the end.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The voice is strong and cutting, and the race is rebuilt from the water and the ladder in a way that makes the dispute vivid. The sister's final move gives the passage a clear end, and I wanted to hear more of their rivalry.",
+    "one_change": "nothing"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "passage-1": {
+    "what_happens": "Emil is trying to record his grandfather Onni's story about his first job, but his grandmother Helmi keeps interrupting through the walls and the room. Onni's story of how he met Helmi shifts from June to a snowy Christmas Eve with a hat as the digging tool, and Helmi finally says it was August and sends him back to Irma.",
+    "stops": [
+      {
+        "quote": "He tried Christmas.",
+        "trying_to_work_out": "Whether Emil was testing the timeline on purpose, and so whether Onni's June story had already been contradicted or only shifted.",
+        "severity": "minor"
+      },
+      {
+        "quote": "My hat.",
+        "trying_to_work_out": "What the hat was doing there, a joke about a tool for digging rather than a literal claim, and whether the story was meant to be taken as true.",
+        "severity": "minor"
+      },
+      {
+        "quote": "It was August,",
+        "trying_to_work_out": "Whether Helmi was correcting the date or just joining in, and how the Irma line that closes the passage related to everything before it.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The bickering between the couple is funny, and each false or shifting detail in Onni's story makes me want to know which version is the real one. The closing line pays off Irma from early on.",
+    "one_change": "nothing"
+  },
+  "passage-2": {
+    "what_happens": "Clara plays a piano piece at a competition beside the girl who has just played the sonata. The girl quietly takes up the left-hand tune on her knee, the two of them play it together, Clara stumbles and recovers, and by the end they are playing the line from memory with the girl's finger stirring again.",
+    "stops": [
+      {
+        "quote": "The girl beside Clara was playing it on her knee.",
+        "trying_to_work_out": "Whether this is the same girl who offered to turn the pages, since the passage has just named her as the one who had played the sonata.",
+        "severity": "minor"
+      },
+      {
+        "quote": "Clara, quite unprepared to finish the tune by herself, came down between two keys and got them both.",
+        "trying_to_work_out": "What 'got them both' means, two keys struck at once or two notes landed on, and whether the slip was a fall or a deliberate catch.",
+        "severity": "minor"
+      },
+      {
+        "quote": "Clara reached up with her right and turned the page a whole line early.",
+        "trying_to_work_out": "Why turning a page early matters at that moment, and how the left-hand-only bar connects to the decision to start the line from memory.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The quiet rivalry turns into a shared secret between two players, and the small physical details (the finger on the velvet, the held note, the early page turn) keep the tension working without being spelled out. I wanted to see whether the two would finish the piece together.",
+    "one_change": "nothing"
+  },
+  "passage-3": {
+    "what_happens": "In a ruined underground city, the dealer Olarc climbs the stairs with a torch that dies just as he meets a calm, chilling stranger who has a brighter light. They talk business about gasoline and fighters, and Olarc, uneasy about the violence behind the door downstairs, goes down with the stranger behind him and opens it.",
+    "stops": [
+      {
+        "quote": "Strong of stature, somehow seemed familiar.",
+        "trying_to_work_out": "Who the stranger is supposed to be, since the sentence has no subject and it is unclear whether Olarc recognises him or the narrator is hinting at something.",
+        "severity": "minor"
+      },
+      {
+        "quote": "before he could make up his face the light suddenly died on him.",
+        "trying_to_work_out": "What 'make up his face' means, whether it is an expression, a disguise or a way of seeing him, and so what Olarc was about to see.",
+        "severity": "minor"
+      },
+      {
+        "quote": "He precipitated his keys into the lock in a sigh and opened the door.",
+        "trying_to_work_out": "What physical action 'precipitated' describes, since it reads as a wrong or unusual verb for fumbling keys into a lock, and so what Olarc is doing with his hands at the door.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The stranger's ambiguous menace and the dealer's calculating greed make me want to know what the man is and what is behind the door. The narration has a few awkward word choices and typos, which slowed me down in places, but the scene kept pulling me forward.",
+    "one_change": "Replace 'precipitated his keys into the lock' with a plainer verb that shows a fumble."
+  },
+  "passage-4": {
+    "what_happens": "A swimmer insists that she came second to her sister in a race to a harbour ladder, arguing that her sister, who had earlier been ahead and waited for her, reached the ladder first with a hand under the water. She refuses the cup and tells the officials to give it to her sister, then changes tack and says she has nearly won it.",
+    "stops": [
+      {
+        "quote": "Now, as to your three witnesses.",
+        "trying_to_work_out": "Who is being addressed and in what setting (a committee, a hearing, a race inquiry), so I know what kind of account the speaker is making.",
+        "severity": "minor"
+      },
+      {
+        "quote": "You get yourself level with her cap, you damn near kill yourself getting level with her cap",
+        "trying_to_work_out": "Whether 'cap' means a swimming cap or the sister's head, and where the sister's hidden arm actually was at the moment of the finish.",
+        "severity": "minor"
+      },
+      {
+        "quote": "I’ve nearly won it.",
+        "trying_to_work_out": "Whether the speaker is claiming to have won or ironically still losing, since the passage insists she came second and then asks for the cup to go to her sister.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The voice is sharp and the rivalry, with its hidden arms and the sister's kindness and cruelty, is compelling. The ending snagged, though, because the speaker's position flips in the final lines, and I wanted to see how that contradiction would be resolved.",
+    "one_change": "nothing"
+  }
+}

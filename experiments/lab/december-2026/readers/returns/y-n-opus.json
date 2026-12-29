@@ -1,0 +1,79 @@
+{
+  "passage-1": {
+    "what_happens": "Emil tries to record his grandfather talking about his first job at a cinema and how he met Emil's grandmother, but she keeps correcting him, first through the doors and then in the room. His story of digging her out of the snow makes her laugh, and she says it was August and that he will have to go back to Irma.",
+    "stops": [
+      {
+        "quote": "“Go and get her in here,” said Onni.",
+        "trying_to_work_out": "Who Onni was. He had only been called the grandfather until then, so I had to check it was not another person in the room.",
+        "severity": "minor"
+      },
+      {
+        "quote": "He tried Christmas.",
+        "trying_to_work_out": "Whether 'he' was Emil trying another question or Onni trying another date for the meeting. The next line settles it as Onni.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "Helmi's last line reopens Irma, whom everyone has been steering around, and I wanted to hear what Irma had to do with how they met. Helmi's silence over the toast is funny and makes her the one to watch.",
+    "one_change": "Give the grandfather's name, Onni, earlier, so it does not arrive in the middle of the exchange."
+  },
+  "passage-2": {
+    "what_happens": "Clara plays the piano before judges while the rival who has just played turns her pages and silently fingers the left-hand tune on her knee. Clara comes to depend on this company, stumbles when the girl has to stand up to turn, and later turns a page early herself so that they can go on playing together.",
+    "stops": [
+      {
+        "quote": "Clara, quite unprepared to finish the tune by herself, came down between two keys and got them both.",
+        "trying_to_work_out": "Why she was suddenly by herself, since she had been the only one sounding the notes. I had to connect it to the girl's hand leaving her knee to turn the page.",
+        "severity": "minor"
+      },
+      {
+        "quote": "Clara reached up with her right and turned the page a whole line early.",
+        "trying_to_work_out": "Why she would turn early. It took a moment to see that it saved the girl from standing up and stopping, and that the last line was now out of sight.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "somewhat",
+    "why": "The move from wanting to hate the girl to needing her is a pleasure to follow, and I was curious how the judges would take it. But the last line feels like a finished ending, so I was satisfied more than pulled on.",
+    "one_change": "nothing"
+  },
+  "passage-3": {
+    "what_happens": "In a ruined city, Olarc meets a tall stranger on the stairs of an underground bunker who wants gasoline and fighters to hire. After his torch fails, Olarc leads him down by the stranger's own light to a door behind which the boss, Ozymandias, is in a violent frenzy.",
+    "stops": [
+      {
+        "quote": "A tall leather coat, medium length platinum hair, before he could make up his face the light suddenly died on him.",
+        "trying_to_work_out": "What 'make up his face' meant, and whose face. I decided it should be 'make out'.",
+        "severity": "real"
+      },
+      {
+        "quote": "He seemed to want some gazoline and was looking to hire some fighters, his voice was calm and chilling.",
+        "trying_to_work_out": "How they had got so far into a conversation already, when the man had just been an unidentified shadow and nobody had been heard to speak.",
+        "severity": "minor"
+      },
+      {
+        "quote": "The man had lit his own light, given how sharp it was, something Pretorian probably.",
+        "trying_to_work_out": "What Pretorian was, a place, a people or a make of equipment, and then who 'they' were in 'if they came from this far' when there was only one man.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "somewhat",
+    "why": "The door opening on the boss's rage, with an unsettling stranger behind, is a decent hook. The slips in wording and the run-on sentences kept making me repair the text instead of following it.",
+    "one_change": "Let the stranger speak his request aloud instead of summarising it, so that his calm, chilling voice is heard."
+  },
+  "passage-4": {
+    "what_happens": "A swimmer addresses the officials of a harbour race, insisting that their sister touched the ladder first and that the cup awarded to them must go to her. They describe years of losing to her and how, in yesterday's race, they nearly caught her for the first time.",
+    "stops": [
+      {
+        "quote": "I got a good firm grip on my sister’s hand.",
+        "trying_to_work_out": "The positions at the ladder. I had to see that the sister's hand was already on the rung under the water, and that this is the proof she came first.",
+        "severity": "minor"
+      },
+      {
+        "quote": "“Oh, do let her have it for once.”",
+        "trying_to_work_out": "Who was speaking. For a moment I was unsure whether it was the sister or an official, then the line before made it the sister.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The voice is angry, funny and exact, and the last line turns the whole complaint round into pride at having nearly won. I would gladly have heard the committee's reply or next year's race, though the ending is complete.",
+    "one_change": "nothing"
+  }
+}

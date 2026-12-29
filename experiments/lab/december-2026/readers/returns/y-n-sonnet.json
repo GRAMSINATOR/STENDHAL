@@ -1,0 +1,43 @@
+{
+  "passage-1": {
+    "what_happens": "Emil tries to record his grandfather Onni talking about his past, but his grandmother Helmi keeps correcting him, so she is brought into the room. Onni tells a tall tale about digging her out of snow with his hat, she laughs, and then says it was actually August and he still has to explain Irma.",
+    "stops": [
+      {"quote": "His mother put a finger on the next question on his list.", "trying_to_work_out": "Where the mother had come from, whose list it was, and whether this meant she was steering him away from asking about Irma.", "severity": "minor"},
+      {"quote": "He tried Christmas.", "trying_to_work_out": "Who 'he' was and what trying Christmas meant, until I saw that Onni was offering a new date after June got no reaction.", "severity": "minor"}
+    ],
+    "want_more": "yes",
+    "why": "Irma is still unexplained, and the last line promises that Helmi is about to make Onni deal with her.",
+    "one_change": "Make it a touch clearer that 'He tried Christmas' is Onni fishing for Helmi's reaction."
+  },
+  "passage-2": {
+    "what_happens": "While playing in a competition, Clara notices that her rival, turning pages for her, is silently playing the left-hand tune on her knee, and the two begin playing it together. When the girl stops, Clara wins her back and turns the page early so the girl can't check the music and they share the line from memory.",
+    "stops": [
+      {"quote": "Clara held one of the notes a little longer than usual, just to see.", "trying_to_work_out": "What exactly Clara was testing, which the next sentence about the little finger answered.", "severity": "minor"},
+      {"quote": "Clara reached up with her right and turned the page a whole line early.", "trying_to_work_out": "Why turning early would help, and whether it was to take away the page-turner's job or to free the girl to play.", "severity": "real"}
+    ],
+    "want_more": "yes",
+    "why": "The silent duet is tense and delightful, and I wanted to know what the judges made of it and what the two would say afterwards.",
+    "one_change": "nothing"
+  },
+  "passage-3": {
+    "what_happens": "Olarc meets a mysterious stranger outside a bunker in a ruined city who wants gasoline and fighters for hire. Olarc leads him down the stairs to the door, behind which his boss Ozymandias is still raging.",
+    "stops": [
+      {"quote": "Olarc climbed up the stairs lazily, there would surely be fresh blood for the fighting pits.", "trying_to_work_out": "How the two halves of the sentence connect and where Olarc was in relation to the city just described.", "severity": "minor"},
+      {"quote": "before he could make up his face the light suddenly died on him.", "trying_to_work_out": "Whether 'make up' meant 'make out', and whose face and whose light were meant.", "severity": "real"},
+      {"quote": "He precipitated his keys into the lock in a sigh and opened the door.", "trying_to_work_out": "What 'precipitated' could mean here and why he sighed when he was supposed to be anxious.", "severity": "real"}
+    ],
+    "want_more": "somewhat",
+    "why": "The stranger and the raging boss are about to meet, which has some pull, but the errors and familiar post-apocalyptic furniture kept me at a distance.",
+    "one_change": "Proofread it closely, fixing the comma splices, 'gazoline', 'tripled checked', 'make up' and 'precipitated'."
+  },
+  "passage-4": {
+    "what_happens": "A swimmer tells race officials that they came second and that the cup belongs to their sister, explaining that she touched the ladder first where the witnesses couldn't see. They recall years of losing to her and how close this race finally was.",
+    "stops": [
+      {"quote": "I got a good firm grip on my sister’s hand.", "trying_to_work_out": "Why the speaker was holding a hand at the finish, until the next sentence showed that the sister had reached the ladder first.", "severity": "minor"},
+      {"quote": "Don’t you bloody dare give it to me now. I’ve nearly won it.", "trying_to_work_out": "What 'nearly won it' meant, and I took it to be that a near-win is worth more to them than a cup handed over wrongly.", "severity": "minor"}
+    ],
+    "want_more": "yes",
+    "why": "The voice is so sharp and the rivalry so affectionate that I'd happily have heard more, though it also feels complete where it stops.",
+    "one_change": "nothing"
+  }
+}

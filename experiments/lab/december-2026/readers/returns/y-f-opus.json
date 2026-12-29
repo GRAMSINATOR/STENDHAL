@@ -1,0 +1,79 @@
+{
+  "passage-1": {
+    "what_happens": "Emil tries to record his grandfather Onni talking about his first job at a cinema, but his grandmother Helmi keeps correcting him from another room, so they bring her in. Onni then tells a false, snowy story of how they met, which makes her laugh, and she sends him back to the subject of Irma.",
+    "stops": [
+      {
+        "quote": "He tried Christmas.",
+        "trying_to_work_out": "Who 'he' was, Emil or Onni, and what trying Christmas meant. The next line showed it was Onni offering another date because Helmi's silence over the toast had told him June was wrong.",
+        "severity": "minor"
+      },
+      {
+        "quote": "“It was August,” she said when she could. “And you’ll have to go back to Irma.”",
+        "trying_to_work_out": "Whether going back to Irma meant that Irma is part of how they met, or just that Helmi wasn't letting him off. I half enjoyed not knowing.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "Irma was planted early, dodged, and then handed back by Helmi as something that has to be told, so I wanted that story. I also liked that Helmi's silence corrected Onni as effectively as her interruptions had.",
+    "one_change": "Make it 'Onni tried Christmas', so the joke lands without a check on who is speaking."
+  },
+  "passage-2": {
+    "what_happens": "At a piano competition, Clara plays while the rival who has just played wonderfully turns her pages, and she notices the girl silently fingering the left-hand tune on her knee. Clara comes to depend on that company, loses it when the girl stops, and turns a page herself so that they can go on playing together.",
+    "stops": [
+      {
+        "quote": "Clara, quite unprepared to finish the tune by herself, came down between two keys and got them both.",
+        "trying_to_work_out": "Why the page turn threw her, since she had been the only one actually sounding the notes. I saw a moment later that the girl's hand had left her knee and Clara had been leaning on it.",
+        "severity": "minor"
+      },
+      {
+        "quote": "Clara reached up with her right and turned the page a whole line early.",
+        "trying_to_work_out": "The mechanics: that the right hand was free because the bar was for left hand alone, and that turning early spared the girl from standing up but hid the line they still had to play. The last sentence confirmed it.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "somewhat",
+    "why": "The change from wanting to hate the girl to silently begging her to go on held me all the way, and the early page turn felt like a complete answer to it. I was satisfied more than hungry, though I was a little curious about the judges and what the two would say afterwards.",
+    "one_change": "nothing"
+  },
+  "passage-3": {
+    "what_happens": "In a ruined city, Olarc meets a tall stranger at the entrance to an underground bunker who wants gasoline and fighters. His torch fails, so he leads the man down by the man's own light to a door behind which his boss Ozymandias is raging, and opens it.",
+    "stops": [
+      {
+        "quote": "A tall leather coat, medium length platinum hair, before he could make up his face the light suddenly died on him.",
+        "trying_to_work_out": "What 'make up his face' meant (make out, I decided), and whose light had died. The description and the event run together in one sentence.",
+        "severity": "real"
+      },
+      {
+        "quote": "He seemed to want some gazoline and was looking to hire some fighters, his voice was calm and chilling.",
+        "trying_to_work_out": "What the man had actually said. I was told the voice was chilling but the conversation was summarised, so I had nothing to hear it in.",
+        "severity": "minor"
+      },
+      {
+        "quote": "He was standing in the staircase, silent, his head cut off by the shadows.",
+        "trying_to_work_out": "How his head could be in shadow when he was the one carrying a blindingly bright light, and for a second whether 'cut off' was literal.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "somewhat",
+    "why": "Being squeezed between a silent stranger and a boss smashing furniture is a good spot, and I did want to see what was behind the door. The clumsy sentences and the generic wasteland furnishings kept making me work on the wording instead of the danger.",
+    "one_change": "Replace the summary of the conversation with two or three lines of the stranger actually speaking in the dark while Olarc fumbles for batteries."
+  },
+  "passage-4": {
+    "what_happens": "A swimmer argues to the race committee that they wrongly awarded them the cup, because their sister's hand reached the ladder first, under the water where the witnesses couldn't see. They want the cup given to her because, after years of losing to her, they have nearly beaten her and won't take a false win.",
+    "stops": [
+      {
+        "quote": "Now, as to your three witnesses.",
+        "trying_to_work_out": "What the contest was and what the witnesses were supposed to have seen. The ladder and quay came before I knew this was a swimming race, which became clear in the next paragraph.",
+        "severity": "minor"
+      },
+      {
+        "quote": "“Oh, do let her have it for once.”",
+        "trying_to_work_out": "Who said it and who 'her' was. I had to join it to the line before to see that it was the sister speaking about the narrator, and then it stung.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The voice is furious, funny and exact, and the sister turning to breathe and then going without air told me she was at last frightened of being caught. The final line explains the whole odd request and made me want next year's race.",
+    "one_change": "nothing"
+  }
+}

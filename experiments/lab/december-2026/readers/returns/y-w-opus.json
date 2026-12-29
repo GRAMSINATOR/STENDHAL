@@ -1,0 +1,84 @@
+{
+  "passage-1": {
+    "what_happens": "Emil tries to record his grandfather talking about his first job at a cinema, while his grandmother keeps correcting the story from elsewhere in the flat and is finally brought in. The grandfather gets the story of how they met wrong until his joke about digging her out of the snow with his hat makes her laugh, and she says they will have to go back to Irma.",
+    "stops": [
+      {
+        "quote": "“I met your grandmother in June,” said Onni.",
+        "trying_to_work_out": "Whether he had really forgotten or was teasing her; the buttering, then \"He tried Christmas\", told me he was guessing and watching her for the answer.",
+        "severity": "minor"
+      },
+      {
+        "quote": "He’d never heard his grandmother laugh through a microphone before.",
+        "trying_to_work_out": "Whether he pulled the headphones off because the laugh was painfully loud or because it surprised him. I settled on loud.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "Irma was dropped in early, pushed aside by the mother, and then handed back by Helmi herself, so I wanted to hear what Irma had to do with that August.",
+    "one_change": "I would make the line about never having heard her laugh through a microphone plainer, because it explains the moment a little when the snatched headphones already show it."
+  },
+  "passage-2": {
+    "what_happens": "Clara plays a sonata for judges while the rival who has just played it wonderfully turns her pages and fingers the left-hand tune on her knee. Clara starts playing with her, misses her when she stops, and turns a page early herself so that the girl's hands stay free and they can play a line together from memory.",
+    "stops": [
+      {
+        "quote": "Clara, quite unprepared to finish the tune by herself, came down between two keys and got them both.",
+        "trying_to_work_out": "Why she was suddenly alone; I had to go back to the girl standing to turn the page and realise that her hand had left her knee.",
+        "severity": "minor"
+      },
+      {
+        "quote": "Clara reached up with her right and turned the page a whole line early.",
+        "trying_to_work_out": "Why turn it early. It took me a moment to see that it saved the girl from having to stop and stand up.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "somewhat",
+    "why": "I was caught up in whether the girl's finger would start again, and the early page turn answered that so well that the passage felt finished. I was only mildly curious about the judges and what the two would say afterwards.",
+    "one_change": "nothing"
+  },
+  "passage-3": {
+    "what_happens": "In a ruined city, Olarc goes up from an underground bunker to meet a stranger who wants fuel and fighters, and his torch dies before he can see the man's face. The stranger lights the way down to a door behind which the Boss is in a violent rage, and Olarc nervously unlocks it.",
+    "stops": [
+      {
+        "quote": "Olarc climbed up the stairs lazily, there would surely be fresh blood for the fighting pits.",
+        "trying_to_work_out": "How the engines, the stairs and the fresh blood connected, and whether Olarc was going to meet arrivals or prisoners.",
+        "severity": "minor"
+      },
+      {
+        "quote": "The man had lit his own light, given how sharp it was, something Pretorian probably.",
+        "trying_to_work_out": "What Pretorian meant, a people, a place or a make of equipment, and why it meant the man came from far away.",
+        "severity": "real"
+      },
+      {
+        "quote": "He precipitated his keys into the lock in a sigh and opened the door.",
+        "trying_to_work_out": "What the action was; \"precipitated\" is the wrong word and I had to translate it into rushing or jamming the key in.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "somewhat",
+    "why": "I wanted to know who the familiar, faceless man was and what would happen when he met the raging Boss. The loose sentences and stock details kept slowing me down.",
+    "one_change": "I would cut most of the battery-fumbling paragraph, so that the failed torch and the stranger's sudden light come close together."
+  },
+  "passage-4": {
+    "what_happens": "A swimmer who has been given the cup in a harbour race tells the committee that their sister's hand reached the ladder first and that the witnesses could not have seen it. The swimmer insists the sister's name go on the cup, because this near win was real and a gift would spoil it.",
+    "stops": [
+      {
+        "quote": "No, I don’t want to give my sister the cup. I want you to take it off me and give it to her yourselves.",
+        "trying_to_work_out": "Who held the cup and why someone would argue against their own win; I was not yet sure whether this was generosity or pride.",
+        "severity": "minor"
+      },
+      {
+        "quote": "“Oh, do let her have it for once.”",
+        "trying_to_work_out": "Who was speaking, and to whom. I went back a line to confirm it was the sister, speaking to the judges.",
+        "severity": "minor"
+      },
+      {
+        "quote": "She took one look at me and put her face straight back in the water without getting any air.",
+        "trying_to_work_out": "What that meant to the speaker, and then I saw it: the sister was frightened of losing and was properly racing for the first time.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The voice was funny and furious, and the last line turned the whole argument round, so I wanted to hear the committee's answer and see next year's race. It also ends very completely, so I wanted more of the speaker's company rather than needing anything resolved.",
+    "one_change": "nothing"
+  }
+}

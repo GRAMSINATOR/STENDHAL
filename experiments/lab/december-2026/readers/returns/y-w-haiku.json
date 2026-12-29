@@ -1,0 +1,94 @@
+{
+  "passage-1": {
+    "what_happens": "Emil is trying to record his grandfather Onni talking about his first cinema job, but his grandmother Helmi keeps interjecting through the closed doors. The talk drifts into how Onni met Helmi, and Onni's snow-and-hat story is undercut when Helmi says it was August.",
+    "stops": [
+      {
+        "quote": "And Irma.",
+        "trying_to_work_out": "Who Irma is, and whether she is a colleague at the cinema or a rival for Helmi's position. The projection-box correction reads as a joke, but I was still unsure what the Irma thread was.",
+        "severity": "minor"
+      },
+      {
+        "quote": "He tried Christmas.",
+        "trying_to_work_out": "Whether Emil is now asking a new question or steering Onni back to the meeting story. The short line made me pause over what Emil is doing.",
+        "severity": "minor"
+      },
+      {
+        "quote": "And you’ll have to go back to Irma.",
+        "trying_to_work_out": "How the August correction and this Irma line fit together, and whether Irma is the reason Onni invented the Christmas story.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The overheard domestic comedy, with the grandmother answering through walls, makes me want to know the Irma story and whether the August correction is the real answer. The ending leaves a thread open.",
+    "one_change": "nothing"
+  },
+  "passage-2": {
+    "what_happens": "Clara plays a competition piece while the girl who played the sonata sits beside her turning pages. The girl quietly plays the left-hand tune on her knee, the two of them play through a passage together, and Clara ends up turning a page early so they can play the line from memory.",
+    "stops": [
+      {
+        "quote": "The girl beside Clara was playing it on her knee.",
+        "trying_to_work_out": "Whether the girl is actually playing a silent duet or miming on her knee at the keyboard. I had to settle the staging before the rest made sense.",
+        "severity": "real"
+      },
+      {
+        "quote": "Clara, quite unprepared to finish the tune by herself, came down between two keys and got them both.",
+        "trying_to_work_out": "What exactly went wrong and whether Clara has lost the thread or is recovering from a slip. The sentence is clear, but I was checking the mistake against the earlier duet.",
+        "severity": "minor"
+      },
+      {
+        "quote": "Oh, please, thought Clara. Go on.",
+        "trying_to_work_out": "Whether Clara is pleading with the girl, with the music, or with herself. The address was not immediately clear.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The restrained rivalry and the quiet exchange through the music make me want to see whether the girl responds and how the performance recovers. The last image of playing from memory gives a reason to go on.",
+    "one_change": "nothing"
+  },
+  "passage-3": {
+    "what_happens": "Olarc, in the underground bunkers of a dead city, meets a stranger whose light is brighter than his own failed torch. They discuss fuel and fighters, then go down to a door behind which the Boss is raging, and Olarc unlocks it.",
+    "stops": [
+      {
+        "quote": "Strong of stature, somehow seemed familiar.",
+        "trying_to_work_out": "Whether Olarc has met this man before or whether the reader is meant to recognise him. The sentence has no subject, so I was trying to decide who finds him familiar.",
+        "severity": "minor"
+      },
+      {
+        "quote": "Better be with that weird man than with Ozymandias when he had one of his bouts.",
+        "trying_to_work_out": "Whether the Boss and Ozymandias are the same person. The passage names both in the same scene and I could not tell whether one is a title for the other.",
+        "severity": "real"
+      },
+      {
+        "quote": "He precipitated his keys into the lock in a sigh",
+        "trying_to_work_out": "What the verb is doing here. I took it to mean he pushed or plunged the keys in, but the word did not fit the physical action cleanly.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The stranger's light, the failed torch and the screams behind the door all push me forward, and the closing image of the door opening makes me want the next scene. The Boss and Ozymandias confusion slowed me down, though.",
+    "one_change": "Clarify or cut the Boss and Ozymandias sentence, so it is clear whether they are one person."
+  },
+  "passage-4": {
+    "what_happens": "A woman who came second in a harbour swimming race refuses to hand her sister the cup. She describes the finish at the ladder, the rowing-alongside she once did, and this year's close race, and ends by demanding that her sister's name go on the cup.",
+    "stops": [
+      {
+        "quote": "You get yourself level with her cap, you damn near kill yourself getting level with her cap, and there’s a whole arm of her out in front that you never saw.",
+        "trying_to_work_out": "The finish geometry: where each swimmer's head and arm were relative to the ladder. I was trying to picture the touch and could not quite place the sister's arm.",
+        "severity": "real"
+      },
+      {
+        "quote": "Oh, do let her have it for once.",
+        "trying_to_work_out": "Who said this line and whether it is a quote from the sister or from someone else in the hall. I had to check the attribution against the earlier lines.",
+        "severity": "minor"
+      },
+      {
+        "quote": "Don’t you bloody dare give it to me now. I’ve nearly won it.",
+        "trying_to_work_out": "Whether 'nearly won it' is an ironic claim to a moral victory or a contradiction of her earlier demand that the sister's name go on the cup. The ending turns on this and I was unsure of its tone.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The voice is sharp and the race detail makes me want to hear the committee's verdict and whether the cup goes to the sister. The closing reversal gives a strong reason to read on.",
+    "one_change": "nothing"
+  }
+}

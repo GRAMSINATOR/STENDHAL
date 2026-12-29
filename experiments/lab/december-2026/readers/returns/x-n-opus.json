@@ -1,0 +1,107 @@
+{
+  "passage-1": {
+    "what_happens": "Emil tries to record his grandfather Onni talking about his first job at a cinema, while his grandmother Helmi keeps correcting the story, first through the doors and then in the room. When Onni invents a snowy Christmas meeting she laughs, says it was August, and says they'll have to go back to Irma.",
+    "stops": [
+      {
+        "quote": "“Go and get her in here,” said Onni.",
+        "trying_to_work_out": "Who Onni was. It is the first use of the name, and it took a moment to settle that he was the grandfather.",
+        "severity": "minor"
+      },
+      {
+        "quote": "Then he tried Christmas.",
+        "trying_to_work_out": "Whether he had really forgotten when they met or was making up wrong answers on purpose to get her to correct him.",
+        "severity": "minor"
+      },
+      {
+        "quote": "“And you’ll have to go back to Irma.”",
+        "trying_to_work_out": "What Irma has to do with how the grandparents met: whether he was with Irma at the time, or Helmi met him through her.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The last line promises the real story, and Helmi is the one who will tell it. The hat and her laugh made me like both of them.",
+    "one_change": "Tie the name Onni to the grandfather when it first appears, or keep calling him his grandfather."
+  },
+  "passage-2": {
+    "what_happens": "Clara plays the sonata in a competition with the rival who has just played it wonderfully turning her pages. She notices the girl fingering a left-hand tune on her knee, starts bringing it out, misses a leap when the girl stands to turn, and next time turns the page herself early so that the two of them play on from memory.",
+    "stops": [
+      {
+        "quote": "Something stirred on the green velvet skirt beside her.",
+        "trying_to_work_out": "What was moving. For a second I thought of an animal or an object before the next sentence gave me the girl's hand.",
+        "severity": "minor"
+      },
+      {
+        "quote": "just as they came to the leap in the bass the girl stood up to turn the page and Clara missed it",
+        "trying_to_work_out": "Whether 'it' was the leap or the page turn, and whether she missed because the girl's hand had left her knee.",
+        "severity": "minor"
+      },
+      {
+        "quote": "For the length of that line they played from memory.",
+        "trying_to_work_out": "Why they were playing from memory. I had to work back to the page having been turned a line too soon, so the music for that line was out of sight.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "somewhat",
+    "why": "The rivalry turning into a secret duet pleased me, and the last line closes it neatly. It felt finished, so my curiosity was mostly about what the judges heard.",
+    "one_change": "Make it a little clearer what Clara missed and why, since her early page turn depends on it."
+  },
+  "passage-3": {
+    "what_happens": "In a ruined city, Olarc goes up from his bunker to meet a convoy, and a pale-haired man in a leather coat asks to buy gasoline and hire fighters. Olarc's torch dies before it reaches the man's face, a blinding white light comes on, and Olarc doubles his price.",
+    "stops": [
+      {
+        "quote": "hoping there might be a few good prospects for the pits among them. At forty-six he was getting sick of making up the numbers.",
+        "trying_to_work_out": "What the pits were, and what numbers he was making up. I guessed fighting pits, and only felt sure once fighters were mentioned.",
+        "severity": "minor"
+      },
+      {
+        "quote": "He could see the yellow circle on the underside of the bunk above his.",
+        "trying_to_work_out": "Where he was. It read for a moment as if he were in his bunk now, before I took it as a memory of testing the torch.",
+        "severity": "real"
+      },
+      {
+        "quote": "The only lamp Olarc had ever seen give a light like that had come all the way from Pretoria.",
+        "trying_to_work_out": "What Pretoria meant here: whether it marked the stranger as rich, as foreign, or as someone particular Olarc ought to recognise.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "I wanted to know who the stranger is, why he seems familiar, and whether he killed the torch. Olarc doubling the price while frightened made him good company.",
+    "one_change": "Mark the bunk sentence clearly as a memory, for example 'He could still see the yellow circle it had made'."
+  },
+  "passage-4": {
+    "what_happens": "The writer describes a library trial of longer opening hours in which visits rose, loans fell and staff time moved away from processing new books. They argue that the figures can't say whether it succeeded until someone decides what the library is for.",
+    "stops": [
+      {
+        "quote": "None of these observations explains the fall in loans.",
+        "trying_to_work_out": "Why the shift of staff time away from processing new books isn't at least a possible explanation, since fewer new books on the shelves could mean fewer loans.",
+        "severity": "real"
+      },
+      {
+        "quote": "It is made visible by recognising how much neither number can tell us.",
+        "trying_to_work_out": "What 'it' was and what the sentence added. I had to go back to find that it meant the question of the library's purpose.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "no",
+    "why": "The point is made in the first two sentences and then restated more abstractly. It ends by saying someone must decide what the library is for without offering a view or showing anyone who has to.",
+    "one_change": "Cut the last two sentences and say something concrete about what the library might choose between."
+  },
+  "passage-5": {
+    "what_happens": "On the stairs after her performance, a girl asks Clara where her left hand was too loud, and Clara, who is about to play, first hints at places and then says she made it up. The girl doesn't seem convinced, but offers to turn Clara's pages.",
+    "stops": [
+      {
+        "quote": "All through the slow movement they’d held hands.",
+        "trying_to_work_out": "Who had held hands, and why Clara would hold hands with the girl's mother: whether they were close or both simply moved or nervous.",
+        "severity": "minor"
+      },
+      {
+        "quote": "“I made it up,” Clara said.",
+        "trying_to_work_out": "Whether she really had invented the fault out of rivalry, or was now lying to get away or to spare the girl.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The girl is now going to sit beside Clara and turn her pages, just after Clara has either lied to her or owned up to a lie. I wanted to see whether the offer was kindness or something sharper.",
+    "one_change": "Cut or explain the hand-holding with the mother, which raises a question the scene doesn't use."
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "passage-1": {
+    "what_happens": "Emil tries to record his grandfather Onni talking about his first job and how he met his wife, while grandmother Helmi keeps correcting him from other rooms. Once she is brought in she goes quiet, so he tells a wilder and wilder false version until she laughs, corrects him, and sends the story back to a woman called Irma.",
+    "stops": [
+      {
+        "quote": "“Go and get her in here,” said Onni.",
+        "trying_to_work_out": "Who Onni was; he had only been 'his grandfather' until then. The rest of the line settled it.",
+        "severity": "minor"
+      },
+      {
+        "quote": "Then he tried Christmas.",
+        "trying_to_work_out": "Whether he really couldn't remember the month or was getting it wrong on purpose so that she would correct him. I decided on purpose, and enjoyed working it out.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "Helmi's silence with the toast turned her interrupting into something he needs, and then she reopened the Irma question herself. I wanted to hear what Irma had to do with how they met.",
+    "one_change": "Name Onni a little earlier, so the name doesn't arrive in the middle of the joke. Otherwise nothing."
+  },
+  "passage-2": {
+    "what_happens": "Clara plays in a competition while the girl who played before her, and played wonderfully, turns her pages and fingers the left-hand tune on her own knee. The page turn breaks up their shared playing, so next time Clara turns the page early herself and they both go on from memory for a line.",
+    "stops": [
+      {
+        "quote": "She let it come through a little more and they went up in thirds and came down in sixths and just as they came to the leap in the bass the girl stood up to turn the page and Clara missed it.",
+        "trying_to_work_out": "What Clara missed: the leap itself as a wrong note, or the sight of the girl's hand playing it. I also had to check whether 'they' was the two players or the notes.",
+        "severity": "real"
+      },
+      {
+        "quote": "The next time, a whole line early, Clara reached up and turned the page herself.",
+        "trying_to_work_out": "Why she would turn early. I had to work out that it kept the girl sitting with her hand on her knee, and that the last line of the old page was now out of sight. The final sentence confirmed it.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "somewhat",
+    "why": "The last line landed as an ending, a rival turned into a partner for a few seconds, so I felt satisfied more than pulled on. I was still a little curious what the judges made of it and whether Clara paid for it.",
+    "one_change": "Make plain what 'missed it' refers to, since the early page turn depends on it."
+  },
+  "passage-3": {
+    "what_happens": "In a ruined city, Olarc goes up from a bunker to meet a convoy and finds a striking stranger who wants to buy gasoline and hire fighters. Olarc's torch dies just before it shows the man's face, the stranger produces a blinding white light, and Olarc doubles his price.",
+    "stops": [
+      {
+        "quote": "At forty-six he was getting sick of making up the numbers.",
+        "trying_to_work_out": "What the pits were and what numbers he was making up. I guessed fighting pits where he has to fill in as a fighter himself.",
+        "severity": "minor"
+      },
+      {
+        "quote": "He could see the yellow circle on the underside of the bunk above his.",
+        "trying_to_work_out": "Whether he could see this now or was remembering it. For a moment I thought he was back in the bunker.",
+        "severity": "real"
+      },
+      {
+        "quote": "The only lamp Olarc had ever seen give a light like that had come all the way from Pretoria.",
+        "trying_to_work_out": "What Pretoria meant here: wealth, distance, or some particular power. The doubled price told me it at least meant money.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "I wanted to know who the stranger was, why he seemed familiar, and whether he had killed the torch. Olarc answering his unease by doubling the price made me like his company.",
+    "one_change": "Shorten the sentence about the tunnel wall and the rusty nail; it explains his care with batteries at length just when I wanted to see the man's face."
+  },
+  "passage-4": {
+    "what_happens": "The writer looks at a library trial of longer opening hours in which visits rose, loans fell and staff time was moved from new books to supervision. They argue that the figures can't say whether it succeeded until someone decides what the library is for.",
+    "stops": [
+      {
+        "quote": "None of these observations explains the fall in loans.",
+        "trying_to_work_out": "Why not, when I had just been told that less time was going into processing new books. That looked like a possible cause, and the passage dismissed it without saying it was only unproven.",
+        "severity": "real"
+      },
+      {
+        "quote": "It is made visible by recognising how much neither number can tell us.",
+        "trying_to_work_out": "What 'it' was and what the sentence added; I had to go back to the question about what the institution is for.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "no",
+    "why": "The point was clear in the first two sentences and the ending restated it instead of going further. The staff hours taken from new books were the one thing I wanted followed up, and they were left as a 'complication'.",
+    "one_change": "Cut the last two sentences and use the space to say what the lost twelve hours did to the supply of new books, or that nobody knows."
+  },
+  "passage-5": {
+    "what_happens": "On the stairs after her performance, a girl presses Clara to say where her left hand was too loud, and Clara, about to be called in to play, first says there were places and then says she made them up. The girl offers to turn Clara's pages anyway.",
+    "stops": [
+      {
+        "quote": "All through the slow movement they’d held hands.",
+        "trying_to_work_out": "Who 'they' were and why Clara would hold hands with the girl's mother: whether they were close, or strangers moved by the music or by nerves.",
+        "severity": "real"
+      },
+      {
+        "quote": "“I made it up,” Clara said.",
+        "trying_to_work_out": "Whether this was the truth or a quick lie to get away or spare the girl, and if she had made it up, whether it was out of spite.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "I couldn't tell whether 'wait for me' was kindness or a threat, and Clara is about to play with someone beside her whom she has just unsettled. I wanted to see that performance.",
+    "one_change": "Give a little more about why Clara and the mother held hands, or cut it; it raised a question the rest of the scene never touched."
+  }
+}

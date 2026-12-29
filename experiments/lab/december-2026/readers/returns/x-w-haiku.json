@@ -1,0 +1,117 @@
+{
+  "passage-1": {
+    "what_happens": "Emil tries to get his grandfather Onni to talk about his first job at a cinema, but his grandmother Helmi keeps interrupting from the next room, and the question of how Onni met her turns into a contest of stories. Helmi ends it by saying it was August and telling him to go back to Irma.",
+    "stops": [
+      {
+        "quote": "And Irma.",
+        "trying_to_work_out": "Who Irma is, and whether she is a rival, an earlier relationship, or a family joke. The name arrives before anything explains it.",
+        "severity": "minor"
+      },
+      {
+        "quote": "Christmas Eve. You know that hill behind the cinema? Snow up to here.",
+        "trying_to_work_out": "Whether this is a second meeting or a tall tale, since Onni had just said he met her in June.",
+        "severity": "minor"
+      },
+      {
+        "quote": "And you’ll have to go back to Irma.",
+        "trying_to_work_out": "Whether Irma is an earlier girlfriend or someone else entirely. The passage ends before the thread is explained, so I was still trying to place her.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The family's comic timing and Helmi's dry interruptions made me want the next exchange, and the unexplained Irma thread gave me a reason to keep reading.",
+    "one_change": "nothing"
+  },
+  "passage-2": {
+    "what_happens": "Clara, about to perform, is offered help turning pages by the girl who has just played the sonata. Clara plays the tune in thirds, misses a page turn, then turns the page herself, and for one line they play from memory.",
+    "stops": [
+      {
+        "quote": "Something stirred on the green velvet skirt beside her.",
+        "trying_to_work_out": "Whose skirt this is and what is stirring. The sentence lands a beat late, and it takes a moment to see that the girl is tapping the tune on her knee.",
+        "severity": "minor"
+      },
+      {
+        "quote": "Clara missed it.",
+        "trying_to_work_out": "Whether she missed the leap in the bass or the page turn. The sentence joins the two, so I had to look back to decide.",
+        "severity": "minor"
+      },
+      {
+        "quote": "For the length of that line they played from memory.",
+        "trying_to_work_out": "Who they are: Clara and the girl, or Clara and the tune. The subject has been shifting between the two, and the last line does not settle it.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "somewhat",
+    "why": "The opening wit and the line about wanting to hate the girl kept me reading, and the knee tune is vivid. But the closing image arrives as a pause rather than an ending, and I wanted to know what happens with the judges and with the girl.",
+    "one_change": "Make the they in the last line name Clara and the girl, so the closing image lands on one read."
+  },
+  "passage-3": {
+    "what_happens": "Olarc, a scavenger in a ruined city, meets a stranger who wants to buy gasoline and hire fighters. Olarc tests his torch, the stranger's light is unusually strong, and Olarc doubles his price.",
+    "stops": [
+      {
+        "quote": "He’d slipped away just as Ozymandias was getting into one of his fits.",
+        "trying_to_work_out": "Whether Ozymandias is a person in Olarc's group, a leader, or a nickname. The name is given without any frame.",
+        "severity": "minor"
+      },
+      {
+        "quote": "There was something familiar about the way he held his head tipped a little to one side.",
+        "trying_to_work_out": "Who the man is. The detail invites recognition, and I could not place him from what the passage gives me.",
+        "severity": "real"
+      },
+      {
+        "quote": "The only lamp Olarc had ever seen give a light like that had come all the way from Pretoria.",
+        "trying_to_work_out": "Where the lamp came from and how a light from Pretoria reached this city. The place name is a jolt, and I wanted the geography before I could take the light's strength at face value.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The bargaining tension and the arrival of the stranger's light pulled me forward, and the doubled price is a sharp ending. The battery-testing paragraph slowed the middle, since it repeats a check I had already understood.",
+    "one_change": "Shorten the battery-testing paragraph, which repeats the test and delays the arrival of the light."
+  },
+  "passage-4": {
+    "what_happens": "The passage argues that a library can gain visits while losing loans without contradiction, because visits and loans measure different things and the staff-time shift complicates any verdict on the trial. It ends by saying the institution's purpose must be defined before the trial can be judged.",
+    "stops": [
+      {
+        "quote": "Yet together they make the familiar question—was the trial successful?—harder than it first appears.",
+        "trying_to_work_out": "Why together makes the question harder: whether the staff-time shift is the reason, or whether the observations combine in a way I had not yet seen.",
+        "severity": "minor"
+      },
+      {
+        "quote": "The staff-time transfer adds a further complication: one public service may grow partly by taking resources from another",
+        "trying_to_work_out": "Whether this is a new point about the trial or a separate cost question. It reads as a turn in the argument, and I wanted to know which.",
+        "severity": "minor"
+      },
+      {
+        "quote": "It is made visible by recognising how much neither number can tell us.",
+        "trying_to_work_out": "What it refers to: the question, the trade-offs, or the institution's purpose. The sentence makes a general point, and I had to reach back to find its object.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "somewhat",
+    "why": "The argument is clear and well ordered, and the distinction between entry and transaction gave me a reason to read on. But the ending states a general recognition rather than a next move, so it did not pull me into a next sentence.",
+    "one_change": "Replace the closing general sentence with the specific trade-off the trial forced, so the last line has something concrete to act on."
+  },
+  "passage-5": {
+    "what_happens": "After a performance, the girl who played the sonata catches Clara on the stairs and asks about two passages Clara had called too loud. Clara admits she made the criticism up, is called away, and the girl asks who is turning her pages and says she will wait.",
+    "stops": [
+      {
+        "quote": "I made it up",
+        "trying_to_work_out": "Whether Clara is retracting only the criticism of the left hand, or admitting she invented the whole comment. The answer changes how I read the girl's next question.",
+        "severity": "real"
+      },
+      {
+        "quote": "Both places?",
+        "trying_to_work_out": "Whether the girl is accepting the admission or testing it. The line is short and I had to decide which.",
+        "severity": "minor"
+      },
+      {
+        "quote": "Who’s turning your pages?",
+        "trying_to_work_out": "Whether this continues on the stairs or jumps forward, and who is asking. I connected the page-turning to passage 2, which I read as the same girl and the same sonata. The passages were meant to be unrelated, so I should flag that this link came from my own reading, not from the text.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The admission I made it up changed the scene, and the girl's persistence (Clara, please; wait for me) made me want to see whether she follows her. The overlap with passage 2 pulled me toward a continuation I was not given.",
+    "one_change": "nothing"
+  }
+}

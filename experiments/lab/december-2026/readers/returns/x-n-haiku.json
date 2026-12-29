@@ -1,0 +1,117 @@
+{
+  "passage-1": {
+    "what_happens": "Emil tries to record his grandfather's memories of his first cinema job, but his grandparents keep needling each other. When Onni tells a snowy Christmas story about how they met, Helmi replies that it was August and that he has to go back to Irma.",
+    "stops": [
+      {
+        "quote": "And Irma.",
+        "trying_to_work_out": "Who Irma is, and whether she is a colleague from the cinema or a rival for Helmi's place in the story.",
+        "severity": "minor"
+      },
+      {
+        "quote": "“Mum,” said Emil’s mother",
+        "trying_to_work_out": "Who 'Mum' is. Emil's mother is addressing Helmi, and I had to work out that Helmi is the grandmother before the passage says so.",
+        "severity": "minor"
+      },
+      {
+        "quote": "“It was August,” she said when she could. “And you’ll have to go back to Irma.”",
+        "trying_to_work_out": "Whether Helmi is contesting Onni's story or joking, and which Irma is meant, since the name now has to carry both the cinema joke and the marriage joke.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "somewhat",
+    "why": "The exchanges are quick and funny, and the hat and the August reply make me curious about the real story of how they met. The scene closes on a finished joke, though, so I want more of the family's tangle rather than the next sentence.",
+    "one_change": "nothing"
+  },
+  "passage-2": {
+    "what_happens": "Clara, a pianist in a competition, follows the girl who has just played before her and who is turning pages for her. When the girl stands to turn a page at the leap in the bass, Clara misses it, then turns the next page herself and plays the following line from memory.",
+    "stops": [
+      {
+        "quote": "Something stirred on the green velvet skirt beside her.",
+        "trying_to_work_out": "Whether the girl is beside Clara on stage or in the audience, and what 'something stirred' refers to before the sentence explains it.",
+        "severity": "minor"
+      },
+      {
+        "quote": "Clara had never heard the tune so distinctly.",
+        "trying_to_work_out": "Whether Clara is performing or listening to the tune in her head. The passage moves between playing and imagining, and I had to decide which one this sentence is in.",
+        "severity": "minor"
+      },
+      {
+        "quote": "For the length of that line they played from memory.",
+        "trying_to_work_out": "Who 'they' are: Clara and the girl, who has been playing the thirds on her knee, or Clara and the music. I took it to mean Clara and the girl, but only after a pause.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "somewhat",
+    "why": "The scene is concrete and tightly built, and the close on playing from memory is satisfying. It finishes the moment, so I am more curious about the competition and the girl than about the next sentence of this scene.",
+    "one_change": "nothing"
+  },
+  "passage-3": {
+    "what_happens": "At the edge of a ruined city's crater, the scavenger Olarc meets a pale-haired stranger in a leather coat who wants gasoline and men to fight. When the stranger's torch throws a light like the one Olarc once saw from Pretoria, Olarc doubles his price.",
+    "stops": [
+      {
+        "quote": "He’d slipped away just as Ozymandias was getting into one of his fits.",
+        "trying_to_work_out": "Whether Ozymandias is a person in the bunker, a nickname, or a literary reference. I went with a person, but did not know which.",
+        "severity": "minor"
+      },
+      {
+        "quote": "A man who’d once spent six hours feeling his way along a tunnel wall in the dark",
+        "trying_to_work_out": "Who 'a man' is. The sentence shifts to a general description, and I had to work out that it describes Olarc himself.",
+        "severity": "minor"
+      },
+      {
+        "quote": "The only lamp Olarc had ever seen give a light like that had come all the way from Pretoria.",
+        "trying_to_work_out": "Where this world is. Pretoria is a real city name, and I was trying to place the invented ruins against a real map, which pulled me out of the setting.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The stranger's offer, the careful way he answers, and the sudden light make me want to know what he is and what Olarc will do. The price doubling leaves a clear hook for the next sentence.",
+    "one_change": "Cut or replace 'Pretoria' with a place inside this invented world, because the real city name breaks the setting for me."
+  },
+  "passage-4": {
+    "what_happens": "The writer argues that a library can gain visits and lose loans at once, because each figure records a different thing and neither records what people gained inside. Judging the trial therefore means first deciding what the institution is for and which trade-offs are acceptable.",
+    "stops": [
+      {
+        "quote": "Yet together they make the familiar question—was the trial successful?—harder than it first appears.",
+        "trying_to_work_out": "What 'together' gathers: the visit figures, the loan figures, the staff observations, or all three. I had to re-read the previous sentences to be sure.",
+        "severity": "minor"
+      },
+      {
+        "quote": "The staff-time transfer adds a further complication",
+        "trying_to_work_out": "Whether this is a separate finding or a caveat on the loan figures. I was not sure how much weight it carries in the argument.",
+        "severity": "minor"
+      },
+      {
+        "quote": "It is made visible by recognising how much neither number can tell us.",
+        "trying_to_work_out": "What 'It' refers to: the question, the trade-offs, or the institution's purpose. The abstract ending gave me no concrete referent, so I re-read the paragraph to decide.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "somewhat",
+    "why": "The argument is clear and the figures make the point concrete. The ending is abstract, though, and I want an example of what this library is actually for more than I want the next sentence of the argument.",
+    "one_change": "Replace the last sentence with a concrete statement of the question the library must answer, for example: 'Decide first what the library is for, then choose the measure that answers that.'"
+  },
+  "passage-5": {
+    "what_happens": "On the stairs after her performance, the girl asks Clara where the left hand was too loud. Clara admits she made the complaint up, and the girl, who insists on checking both places, asks who is turning Clara's pages and tells her to wait.",
+    "stops": [
+      {
+        "quote": "All through the slow movement they’d held hands.",
+        "trying_to_work_out": "Who 'they' are: Clara and the girl's mother, sitting together in the last row. The sentence follows a line about the mother, so I took the pronoun as Clara and the mother, but only after a pause.",
+        "severity": "minor"
+      },
+      {
+        "quote": "“I made it up,” Clara said.",
+        "trying_to_work_out": "What 'it' is, and whether Clara's earlier answers were a lie. The admission reverses the impression of 'Here?' and 'Clara shook her head', so I had to go back over the exchange.",
+        "severity": "real"
+      },
+      {
+        "quote": "“Who’s turning your pages?”",
+        "trying_to_work_out": "Why the girl asks this, and whether Clara has a page-turner at all. As a reader with nothing else, I had to infer that the question is about Clara's own music.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The clipped dialogue and the reversal of Clara's false criticism leave a question about what the girl will do next. The closing line 'Well, wait for me' makes me want the next sentence.",
+    "one_change": "Give Clara one beat of looking at the girl's finger on the bar before 'I made it up', so the admission is felt rather than announced."
+  }
+}

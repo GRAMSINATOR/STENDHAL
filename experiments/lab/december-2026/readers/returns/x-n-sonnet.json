@@ -1,0 +1,52 @@
+{
+  "passage-1": {
+    "what_happens": "Emil is trying to record his grandfather's memories, but his grandmother keeps correcting from other rooms until she is brought in. The grandfather tells a tall story about how they met, she laughs and corrects him, and sends him back to the subject of Irma.",
+    "stops": [
+      {"quote": "His mother put a finger on the next question on his list.", "trying_to_work_out": "Whether the mother was there helping and was steering him away from asking about Irma.", "severity": "minor"},
+      {"quote": "He waited for her.", "trying_to_work_out": "Who was waiting for whom, until I saw that Onni was expecting Helmi to correct June and she was deliberately not doing it.", "severity": "minor"}
+    ],
+    "want_more": "yes",
+    "why": "Irma is still unexplained and the grandmother has just put her back on the table. The two old people are good company.",
+    "one_change": "nothing"
+  },
+  "passage-2": {
+    "what_happens": "A girl who has just played brilliantly turns pages for Clara, and silently plays along with a hidden left-hand tune on her knee. Clara, drawn into it, misses a page turn and then turns the next one herself early so the two can share a line from memory.",
+    "stops": [
+      {"quote": "The next time, a whole line early, Clara reached up and turned the page herself.", "trying_to_work_out": "The next time what, and whether turning early was deliberate so that neither of them would need the page.", "severity": "minor"}
+    ],
+    "want_more": "somewhat",
+    "why": "The shift from rivalry to shared playing is lovely, but it feels complete where it ends.",
+    "one_change": "nothing"
+  },
+  "passage-3": {
+    "what_happens": "In a ruined city, Olarc goes up to meet a convoy and a tall, pale-haired stranger asks to buy gasoline and hire fighters. Olarc thinks his torch is failing, then the stranger shines an astonishingly powerful light, and Olarc doubles his price.",
+    "stops": [
+      {"quote": "He’d slipped away just as Ozymandias was getting into one of his fits. If these people wanted directions he’d be happy to walk them there himself.", "trying_to_work_out": "Who Ozymandias is, and where 'there' is that he would walk them to.", "severity": "real"},
+      {"quote": "It died just short of his chin.", "trying_to_work_out": "Whether 'it' was the torch beam failing, or the light falling short of the man's face for some other reason.", "severity": "minor"},
+      {"quote": "He put in his spares. Nothing. He took them out and put them in again.", "trying_to_work_out": "Spare what: batteries, or (after the gaps in his teeth) false teeth.", "severity": "real"}
+    ],
+    "want_more": "yes",
+    "why": "The world is vivid and I want to know who the familiar-looking stranger is and what he means to fight.",
+    "one_change": "Say 'batteries' where the spares are first put in."
+  },
+  "passage-4": {
+    "what_happens": "The writer describes a library trial in which visits rose and loans fell while staff time shifted. They argue that neither figure can show success until someone says what the library is for and what trade-offs are acceptable.",
+    "stops": [
+      {"quote": "At the same time, twelve staff-hours per week moved from processing new books to supervising the additional opening.", "trying_to_work_out": "Whether this was being offered as a possible cause of the lower loans, which the next sentence seems to deny.", "severity": "minor"},
+      {"quote": "It is made visible by recognising how much neither number can tell us.", "trying_to_work_out": "What 'how much neither number can tell us' means and how recognising it makes a question visible.", "severity": "real"}
+    ],
+    "want_more": "somewhat",
+    "why": "The library case is concrete enough to keep me interested, but the last paragraph mostly restates caution and seems to have finished its point.",
+    "one_change": "Cut the final sentence."
+  },
+  "passage-5": {
+    "what_happens": "A girl asks Clara, who is waiting to be called, for her opinion of her sonata, and Clara admits she invented the fault about the loud left hand. Clara goes up the stairs to perform with nobody to turn pages, and the girl says to wait for her.",
+    "stops": [
+      {"quote": "Clara had been sitting in the last row with the girl’s mother. All through the slow movement they’d held hands.", "trying_to_work_out": "What Clara's relationship to the girl and her mother is, and why they held hands.", "severity": "real"},
+      {"quote": "“I made it up,” Clara said.", "trying_to_work_out": "What she made up: the loud passages, or something larger, and why she invented it.", "severity": "minor"}
+    ],
+    "want_more": "yes",
+    "why": "The girl's quick acceptance and offer to turn pages made me want to see what happens between them at the piano.",
+    "one_change": "nothing"
+  }
+}

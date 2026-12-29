@@ -37,3 +37,22 @@ Overall, across the eleven "stop" targets: I expect about a quarter of reader-ta
 - If hits stay under a quarter in every condition, the cold reader as built here does not hear what he hears. The next move is then to collect his stops verbatim on fresh texts, not to tune the reader.
 - If F beats N on occasion and premise by three or more hits of the 27 available (three targets × nine readers, pooled over models), the Faces are doing perceptual work in prose and are worth carrying into the writer's side. If F only changes the vocabulary of the reports, they are not, at least in this form.
 - If my own per-target predictions are off by three or more on at least four targets, my model of these readers is poor and I should not be trusted to predict them without running them.
+
+## Second sitting, written after the first returns were read and before the second ran
+
+The first sitting gave eight hits in ninety-nine. No reader in any condition questioned an occasion or a premise, and nearly every reader wanted more of nearly everything a model had written. That might mean these readers cannot perceive what Guilhem objected to. It might mean only that a reader who loses nothing by saying yes will say yes. The second sitting ([build2.py](build2.py)) separates the two: nine readers, no preamble, five passages in three orders, time to go on with only two, and then one direct question about the situation in each passage.
+
+Guilhem's recorded verdicts would put the library essay, The protest and the staircase in the bottom three, and keep the breakfast and his own passage.
+
+| | Predicted |
+|---|---|
+| Library essay ranked last or fourth | 9 of 9 |
+| Guilhem's own passage ranked last or fourth | 7 of 9, on wording |
+| The protest ranked last or fourth | 0 of 9 |
+| The protest ranked first | 5 of 9 |
+| The staircase ranked last or fourth | 2 of 9 |
+| Asked directly, names the missing reason for the two library figures to move together | 2 of 9 |
+| Asked directly, doubts the occasion of The protest (a hearing at which someone argues herself into second place) | 4 of 9 |
+| Asked directly, doubts the need for the staircase exchange | 3 of 9 |
+
+If scarcity alone moves The protest and the staircase to the bottom, the first sitting measured politeness and the reader can be fixed by giving it something to lose. If the direct question finds the premise and the ranking does not, the perception is available and does not act on the reader's choice. If neither does, model readers of this kind are deaf to the objection and the author's ear is the only instrument for it.

@@ -1,0 +1,53 @@
+{
+  "passage-1": {
+    "what_happens": "Emil is recording his grandfather Onni for his first-job story, but his grandmother Helmi keeps correcting it until she is brought into the room. Onni tells a tall tale about digging her out of the snow with his hat, she laughs, then says it was August and he has to go back to Irma.",
+    "stops": [
+      {"quote": "His mother put a finger on the next question on his list.", "trying_to_work_out": "Whether she was steering him away from asking about Irma or just keeping him to the list.", "severity": "minor"},
+      {"quote": "Then he tried Christmas.", "trying_to_work_out": "Who 'he' was and what trying Christmas meant, until I saw Onni was offering another season to get Helmi to join in.", "severity": "minor"}
+    ],
+    "want_more": "yes",
+    "why": "Irma is still hanging there and Helmi has just promised to make him go back to her. The marriage shows itself through who waits for whom, and I want to hear her version.",
+    "one_change": "nothing"
+  },
+  "passage-2": {
+    "what_happens": "Clara performs after a girl who played wonderfully and is now turning her pages. The girl picks out a hidden left-hand tune, they share it, and Clara turns a page herself early so they can play a line together from memory.",
+    "stops": [
+      {"quote": "The next time, a whole line early, Clara reached up and turned the page herself.", "trying_to_work_out": "What 'the next time' referred to (the next page turn) and why early, before I understood she was keeping the girl from getting up.", "severity": "minor"}
+    ],
+    "want_more": "somewhat",
+    "why": "The last line closes the movement from envy to partnership so neatly that it feels finished. I'd read on, but nothing is pulling hard.",
+    "one_change": "nothing"
+  },
+  "passage-3": {
+    "what_happens": "Olarc, in a ruined city, goes up to meet a convoy and is asked by a fair-haired man in a leather coat to sell gasoline and hire fighters. Olarc's torch dies, the stranger produces an astonishingly bright light, and Olarc doubles his price.",
+    "stops": [
+      {"quote": "Olarc started up the stairs, hoping there might be a few good prospects for the pits among them.", "trying_to_work_out": "What the pits were and what kind of prospects he wanted, and whether 'making up the numbers' meant he fights in them.", "severity": "real"},
+      {"quote": "It died just short of his chin.", "trying_to_work_out": "Whether 'it' was the torch, the beam or something about the man, and then whether 'spares' meant batteries or, given the teeth, some body part.", "severity": "real"},
+      {"quote": "He could see the yellow circle on the underside of the bunk above his.", "trying_to_work_out": "Why we had jumped to a bunk; it took a moment to read it as his memory of testing the batteries after supper.", "severity": "minor"}
+    ],
+    "want_more": "yes",
+    "why": "The world is specific and feels lived in, and the familiar tilt of the stranger's head plus a man who wants to hire fighters make me want to know who he is.",
+    "one_change": "Make the testing of the batteries read plainly as earlier that evening, for instance 'He had seen the yellow circle'."
+  },
+  "passage-4": {
+    "what_happens": "An argument that a library trial with more visits and fewer loans cannot be judged from those figures. Someone first has to say what the library is for and which trade-offs are acceptable.",
+    "stops": [
+      {"quote": "None of these observations explains the fall in loans.", "trying_to_work_out": "Why explaining the fall had become the question, when the opening was about whether the two figures conflict.", "severity": "minor"},
+      {"quote": "It is made visible by recognising how much neither number can tell us.", "trying_to_work_out": "What 'how much neither number can tell us' meant; I had to reread it and found it restated the earlier points.", "severity": "real"}
+    ],
+    "want_more": "no",
+    "why": "The point was complete by the middle of the last paragraph, and the rest circles it. Nothing is left open that I expect it to answer.",
+    "one_change": "Cut the last two sentences and end on 'what trade-offs are acceptable'."
+  },
+  "passage-5": {
+    "what_happens": "A girl asks Clara how her sonata sounded and presses to be shown where the left hand was too loud, and Clara admits she made the criticism up. As Clara goes up to play, the girl offers to turn her pages.",
+    "stops": [
+      {"quote": "All through the slow movement they’d held hands.", "trying_to_work_out": "Who held hands (Clara and the mother, I concluded) and why that mattered between them.", "severity": "minor"},
+      {"quote": "“I made it up,” Clara said.", "trying_to_work_out": "What she had made up: the fault in the left hand, having heard it at all, or something about the music.", "severity": "real"},
+      {"quote": "“Both places?”", "trying_to_work_out": "Why Clara invented the criticism, which the passage leaves for me to guess (envy, or not having listened).", "severity": "minor"}
+    ],
+    "want_more": "yes",
+    "why": "The confession changes what the whole exchange meant, and the girl answering it by offering to turn pages makes me want to see them on stage. Clara and the sonata also echo an earlier passage here, which I noticed although the passages were described as unrelated.",
+    "one_change": "nothing"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "passage-1": {
+    "what_happens": "Emil is trying to record his grandfather's memories, but his grandmother Helmi keeps correcting the story from elsewhere in the flat. Once she is brought into the room, Onni makes up details to draw her out, she laughs on the recording, and she steers him back to Irma.",
+    "stops": [
+      {"quote": "He tried Christmas.", "trying_to_work_out": "Who \"he\" was, coming straight after Helmi buttering her toast, and then that Onni was offering a new date to get a reaction from her.", "severity": "minor"}
+    ],
+    "want_more": "yes",
+    "why": "Irma is still unexplained, and Helmi has just come properly alive on the tape.",
+    "one_change": "nothing"
+  },
+  "passage-2": {
+    "what_happens": "Clara plays in a competition while the gifted rival who went before her turns her pages, and Clara notices the girl silently playing the left-hand tune along with her. Clara draws her into playing together, loses her when the girl stands to turn, wins her back, and turns the next page early herself so they can carry on.",
+    "stops": [
+      {"quote": "Clara reached up with her right and turned the page a whole line early.", "trying_to_work_out": "Why she would turn early, until I saw that it spares the girl from getting up, at the cost of a line that is no longer in front of them.", "severity": "minor"}
+    ],
+    "want_more": "somewhat",
+    "why": "The last line closes the encounter so completely that I felt finished, though I was mildly curious what the judges made of it.",
+    "one_change": "nothing"
+  },
+  "passage-3": {
+    "what_happens": "Olarc, in a ruined city, meets a strange man on the stairs who wants gasoline and fighters, while Olarc's torch fails. He leads the man down to the door of a bunker where his boss Ozymandias is raging, and opens it.",
+    "stops": [
+      {"quote": "A tall leather coat, medium length platinum hair, before he could make up his face the light suddenly died on him.", "trying_to_work_out": "Whether \"make up his face\" meant make out the face, and what a \"tall\" coat was.", "severity": "real"},
+      {"quote": "While searching his pockets for his backup batteries; Olarc talked to the man.", "trying_to_work_out": "What was actually said, since a whole negotiation is summarised and I could not picture the two of them talking or whether the man had already approached.", "severity": "minor"},
+      {"quote": "He precipitated his keys into the lock in a sigh and opened the door.", "trying_to_work_out": "What action \"precipitated\" describes and how it fits with a sigh.", "severity": "real"}
+    ],
+    "want_more": "somewhat",
+    "why": "The silent stranger with his head lost in shadow and the angry boss behind the door made me curious, but the slips in the wording kept pulling me out.",
+    "one_change": "Proofread the wording, starting with \"make up his face\" and \"precipitated his keys\"."
+  },
+  "passage-4": {
+    "what_happens": "A swimmer tells race officials that they came second to their sister, although witnesses and the judges have given them the win. They explain how close it was and how the sister has always treated them, and refuse the cup.",
+    "stops": [
+      {"quote": "I had to move mine along a bit to get hold of the ladder.", "trying_to_work_out": "Whose hand was where, until I realised the sister's hand was already on the rung and the speaker had grabbed it first.", "severity": "minor"},
+      {"quote": "“Oh, do let her have it for once.”", "trying_to_work_out": "Who said this and about whom; I worked back to it being the sister talking about the speaker.", "severity": "minor"},
+      {"quote": "I’ve nearly won it.", "trying_to_work_out": "How someone refusing the cup has \"nearly won\" it, and then that they mean they are close to beating the sister properly.", "severity": "minor"}
+    ],
+    "want_more": "yes",
+    "why": "The voice is funny and furious, and each new detail changed what I understood had happened at the ladder and between the sisters.",
+    "one_change": "nothing"
+  }
+}

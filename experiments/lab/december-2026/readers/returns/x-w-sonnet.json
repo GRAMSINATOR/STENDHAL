@@ -1,0 +1,54 @@
+{
+  "passage-1": {
+    "what_happens": "Emil is trying to record his grandfather Onni's memories while his grandmother Helmi keeps correcting him, first through the doors and then in the room. Onni tells a wrong version of how they met until she laughs and takes it up, with Irma still to be explained.",
+    "stops": [
+      {"quote": "His mother put a finger on the next question on his list.", "trying_to_work_out": "Whether she was steering him away from asking about Irma. I decided she was.", "severity": "minor"},
+      {"quote": "Then he tried Christmas.", "trying_to_work_out": "Who 'he' was and what he was trying. It took a beat to see that Onni was feeding Helmi a false date so she would have to correct him.", "severity": "minor"}
+    ],
+    "want_more": "yes",
+    "why": "Irma is still open, and I now want to hear the true August story from Helmi.",
+    "one_change": "nothing"
+  },
+  "passage-2": {
+    "what_happens": "Clara performs a piece for judges while the previous competitor, whom she envies, turns her pages and silently plays the left-hand tune on her knee. Clara starts listening to it and playing for it, misses a page turn, then turns early herself so that the two of them play a line from memory.",
+    "stops": [
+      {"quote": "The girl who’d just played the sonata offered to stay and turn the pages for Clara.", "trying_to_work_out": "What the occasion was (competition or exam) and whether Clara was a rival. The next lines settled it.", "severity": "minor"},
+      {"quote": "The next time, a whole line early, Clara reached up and turned the page herself.", "trying_to_work_out": "The next time of what: the next page turn, a repeat, or the leap coming round again. Then why turning early mattered: so the girl would not have to stand and break off.", "severity": "real"}
+    ],
+    "want_more": "somewhat",
+    "why": "The ending feels complete and pleasing, so I am curious about the judges but not pulled hard.",
+    "one_change": "Make 'The next time' say a little more clearly that it means the next page turn."
+  },
+  "passage-3": {
+    "what_happens": "In a ruined city, Olarc goes up to meet a convoy whose leader wants to buy gasoline and hire fighters. Olarc's torch fails to reach the man's face, and when the man floods the street with a powerful light Olarc doubles his price.",
+    "stops": [
+      {"quote": "Olarc started up the stairs, hoping there might be a few good prospects for the pits among them.", "trying_to_work_out": "What the pits are and whether he wanted recruits to fight in them, and then what 'making up the numbers' meant.", "severity": "minor"},
+      {"quote": "It died just short of his chin.", "trying_to_work_out": "Whether 'It' was the torch beam, the battery going flat, or something strange about the man. The batteries paragraph only partly answered this.", "severity": "real"},
+      {"quote": "The only lamp Olarc had ever seen give a light like that had come all the way from Pretoria.", "trying_to_work_out": "What Pretoria signifies here. I took it to mean that such equipment is rare and the visitor is rich.", "severity": "minor"}
+    ],
+    "want_more": "yes",
+    "why": "The familiar tilt of the stranger's head and the unexplained failing light made me want to know who he is.",
+    "one_change": "Make it plainer at the first failure that the torch beam is falling short."
+  },
+  "passage-4": {
+    "what_happens": "An essay uses an eight-week trial of longer library hours, with more visits and fewer loans, to argue that neither figure can settle whether it succeeded. One must first decide what the library is for and which trade-offs are acceptable.",
+    "stops": [
+      {"quote": "At the same time, twelve staff-hours per week moved from processing new books to supervising the additional opening.", "trying_to_work_out": "Whether this was being offered as a cause of the fall in loans. The next sentences said no, or not provably.", "severity": "minor"},
+      {"quote": "It is made visible by recognising how much neither number can tell us.", "trying_to_work_out": "What 'It' is: the question, the answer, or the purpose of the institution. The sentence sounded conclusive but I had to reconstruct it.", "severity": "real"}
+    ],
+    "want_more": "no",
+    "why": "The argument had arrived and repeated itself, and nothing concrete was left pending.",
+    "one_change": "Cut the last sentence."
+  },
+  "passage-5": {
+    "what_happens": "On the stairs, a girl who has just played asks Clara whether the left hand was too loud, and when pressed to show where, Clara admits she invented the fault. Clara goes up for her own turn and the girl follows to turn her pages.",
+    "stops": [
+      {"quote": "All through the slow movement they’d held hands.", "trying_to_work_out": "Why Clara was holding hands with the girl's mother and what their relationship is.", "severity": "real"},
+      {"quote": "“I made it up,” Clara said.", "trying_to_work_out": "Whether she meant the loud places, and why she had invented them (envy, or not wanting to seem to give empty praise).", "severity": "minor"},
+      {"quote": "“Well, wait for me.”", "trying_to_work_out": "Who was speaking in the last three lines. It is the girl offering to turn pages, but no one is named.", "severity": "minor"}
+    ],
+    "want_more": "yes",
+    "why": "The confession and the girl's immediate offer to come anyway made me want to see the two of them at the piano.",
+    "one_change": "Give a small hint of why Clara and the girl's mother held hands."
+  }
+}

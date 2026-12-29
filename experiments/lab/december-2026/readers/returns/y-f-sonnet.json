@@ -1,0 +1,46 @@
+{
+  "passage-1": {
+    "what_happens": "Emil tries to record his grandfather Onni's memories while his grandmother Helmi keeps correcting him, until she is brought into the room. Onni tells a tall tale about meeting her, and she laughs and corrects the month, pointing him back to Irma.",
+    "stops": [
+      {"quote": "Emil had several questions about Irma. His mother put a finger on the next question on his list.", "trying_to_work_out": "Where the mother had come from, and that she was steering him off Irma by pointing at the list.", "severity": "minor"},
+      {"quote": "He tried Christmas.", "trying_to_work_out": "Whether 'He' was Onni trying a new date because June had got no reaction, or Emil trying a new question.", "severity": "real"},
+      {"quote": "“My hat.”", "trying_to_work_out": "Whether this was a joke the two of them shared, given Onni's look and Helmi's bite before it.", "severity": "minor"}
+    ],
+    "want_more": "yes",
+    "why": "Irma is left hanging and Helmi has just insisted on returning to her. The marriage shows through the interruptions and I wanted to hear her version.",
+    "one_change": "Make 'He tried Christmas' say Onni, so the trial of dates reads at once."
+  },
+  "passage-2": {
+    "what_happens": "Clara, playing for judges, has a rival girl turning her pages, and the girl starts playing the left-hand tune on her knee. Clara plays to and with her, and turns a page early so they can share the left hand's solo line.",
+    "stops": [
+      {"quote": "Clara would have liked a little longer to hate her.", "trying_to_work_out": "What the sentence meant; after a second I took it that the girl's kindness came too soon for Clara to stay resentful.", "severity": "minor"},
+      {"quote": "Clara, quite unprepared to finish the tune by herself, came down between two keys and got them both.", "trying_to_work_out": "That the girl's absence had thrown her and she had hit a wrong note.", "severity": "minor"},
+      {"quote": "Clara reached up with her right and turned the page a whole line early.", "trying_to_work_out": "Why turning early left them playing from memory, and whether the free right hand meant the girl could no longer see the line or did not need to.", "severity": "minor"}
+    ],
+    "want_more": "somewhat",
+    "why": "The silent duet held me closely all the way. The last line feels like an ending, so my curiosity about the judges is mild.",
+    "one_change": "nothing"
+  },
+  "passage-3": {
+    "what_happens": "Olarc meets a mysterious stranger outside a bunker who wants gasoline and fighters. He leads the man down the stairs to a door behind which his boss Ozymandias is raging, and opens it.",
+    "stops": [
+      {"quote": "Olarc climbed up the stairs lazily, there would surely be fresh blood for the fighting pits.", "trying_to_work_out": "How climbing the stairs connected to fresh blood, since the two clauses are joined by only a comma.", "severity": "real"},
+      {"quote": "A tall leather coat, medium length platinum hair, before he could make up his face the light suddenly died on him.", "trying_to_work_out": "Whether 'make up his face' meant 'make out', and whose light and whose face.", "severity": "real"},
+      {"quote": "He precipitated his keys into the lock in a sigh and opened the door.", "trying_to_work_out": "What 'precipitated his keys' was supposed to mean.", "severity": "real"}
+    ],
+    "want_more": "somewhat",
+    "why": "The stranger and the boss's frenzy raise a question about what happens when they meet. The errors and explanatory prose kept pulling me out and flattened the menace.",
+    "one_change": "Proofread it and cut the explanations of what Olarc is thinking, so the man's silence on the stairs carries the threat."
+  },
+  "passage-4": {
+    "what_happens": "A swimmer tells race officials that their sister actually touched first and should get the cup, though the judges and even the sister would let the speaker have it. They explain how the finish looked from below and recall the years the sister beat them.",
+    "stops": [
+      {"quote": "I want it down in the minutes that I came second.", "trying_to_work_out": "Who was speaking, to whom, and about what contest.", "severity": "minor"},
+      {"quote": "I got a good firm grip on my sister’s hand. I had to move mine along a bit to get hold of the ladder.", "trying_to_work_out": "That this meant the sister's hand was already on the rung first, so the speaker's hand landed on hers.", "severity": "minor"},
+      {"quote": "Don’t you bloody dare give it to me now. I’ve nearly won it.", "trying_to_work_out": "What 'it' was that had nearly been won: a real win next year, or the argument.", "severity": "minor"}
+    ],
+    "want_more": "yes",
+    "why": "The voice is vivid and the reversal of someone fighting to lose is gripping. Details like the cream suit and the rowing boat made me trust and like the speaker.",
+    "one_change": "nothing"
+  }
+}

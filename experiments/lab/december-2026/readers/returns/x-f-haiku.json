@@ -1,0 +1,97 @@
+{
+  "passage-1": {
+    "what_happens": "Emil is trying to get his grandfather to talk about his first job at a cinema, but the grandparents keep interrupting and contradicting each other, and Irma keeps coming up. The grandmother finally says they met in August, not at Christmas, and sends the grandfather back to Irma.",
+    "stops": [
+      {
+        "quote": "And Irma.",
+        "trying_to_work_out": "Who Irma is, and why the projection box matters to the argument between Helmi and Onni.",
+        "severity": "minor"
+      },
+      {
+        "quote": "Then he tried Christmas.",
+        "trying_to_work_out": "Whether the Christmas story is a second, different version of how they met or just another story he is making up for Emil.",
+        "severity": "minor"
+      },
+      {
+        "quote": "And you’ll have to go back to Irma.",
+        "trying_to_work_out": "Whether Irma is a rival or someone who was simply there in August, and what the grandmother is pointing at with the line.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The bickering is funny and the hat joke lands, and the ending leaves Irma open in a way I want resolved. I would read on to find out who she is.",
+    "one_change": "Give Irma one clear line of context before the Christmas story, so the last line lands on something I already know."
+  },
+  "passage-2": {
+    "what_happens": "Clara listens to the girl who played the sonata, notices a tune in thirds, and then turns the page herself a line early. For one line the two of them play from memory.",
+    "stops": [
+      {
+        "quote": "The girl was playing the thirds on her knee.",
+        "trying_to_work_out": "Whether this is literally the girl tapping, or Clara hearing the music in her own head as she imagines it.",
+        "severity": "minor"
+      },
+      {
+        "quote": "For the length of that line they played from memory.",
+        "trying_to_work_out": "Who “they” are at this point, since the girl had offered to turn pages and Clara has just done it herself.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "somewhat",
+    "why": "The scene is tight and the musical detail is specific enough to picture. It closes on a clean image, so I am curious about the girl and the hatred line but do not feel I was left hanging.",
+    "one_change": "nothing"
+  },
+  "passage-3": {
+    "what_happens": "Olarc, a man near the crater, meets a stranger with pale hair and a long leather coat who wants to buy petrol and hire fighters. Olarc, who has been testing his own batteries, is shown a bright lamp and decides to double the price.",
+    "stops": [
+      {
+        "quote": "There was something familiar about the way he held his head tipped a little to one side.",
+        "trying_to_work_out": "Whether I am meant to recognise this man from earlier in the story, and who he might be.",
+        "severity": "minor"
+      },
+      {
+        "quote": "He could see the yellow circle on the underside of the bunk above his.",
+        "trying_to_work_out": "What the bunk and the yellow circle have to do with the batteries and the torch, and where Olarc is looking from.",
+        "severity": "real"
+      },
+      {
+        "quote": "The only lamp Olarc had ever seen give a light like that had come all the way from Pretoria.",
+        "trying_to_work_out": "Whether Pretoria is our world, so that this is a real place in a ruined future, or whether the story has moved onto a different map.",
+        "severity": "real"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The tension between a bargaining man and a stranger whose lamp looks impossible makes me want the next line. The confusing batteries passage slowed me, but the price turn at the end is a good hook.",
+    "one_change": "Clarify or cut the bunk and yellow-circle sentence, so the battery test reads as one clear act."
+  },
+  "passage-4": {
+    "what_happens": "A library gained visits and lost loans during an extended-opening trial, while staff time moved from processing books to supervising. The writer argues that the two numbers are not rival accounts and that the trial cannot be judged until someone says what the library is for.",
+    "stops": [
+      {
+        "quote": "The staff-time transfer adds a further complication",
+        "trying_to_work_out": "How moving staff time from one service to another changes what the loan figure means, and whether it is a cause of the fall or just a second problem.",
+        "severity": "minor"
+      },
+      {
+        "quote": "It is made visible by recognising how much neither number can tell us.",
+        "trying_to_work_out": "What the closing point asks me to do with the trial, since the passage has just said the numbers cannot settle the question.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "somewhat",
+    "why": "The argument is clear and the distinction between a visit and a loan is useful. It is an essay, so I wanted its next move, namely what the institution is for, rather than a scene, and the ending felt slightly abstract.",
+    "one_change": "Say early what the institution is for, so the closing question arrives as a consequence rather than a conclusion."
+  },
+  "passage-5": {
+    "what_happens": "Clara meets the girl on the stairs and is asked where the left hand was too loud. Clara admits she invented the two places, the girl keeps her finger on the bar, and Clara goes up the stairs while the girl asks who is turning her pages.",
+    "stops": [
+      {
+        "quote": "“I made it up,” Clara said.",
+        "trying_to_work_out": "Whether Clara is confessing she never heard a problem at all, or admitting she invented the specific places but still heard something real.",
+        "severity": "minor"
+      }
+    ],
+    "want_more": "yes",
+    "why": "The exchange has a real ache: the girl's persistence, the lie, and the unanswered question about who turns the pages. I want to know whether the girl follows Clara up the stairs.",
+    "one_change": "nothing"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "ranking": [5, 4, 1, 2, 3],
+  "least": "Passage 3 is an argument about how to read a library trial rather than a situation with people in it, and its central point (that visits and loans measure different things) is stated plainly in its first paragraph, so I am willing to lose the rest of it.",
+  "fourth": "Passage 2 has a good hook, a stranger with a light that outshines Olarc's torch, but the prose is rough enough (dropped words, 'tripled checked', 'precipitated his keys') that I would have to push through the sentences to care about the scene.",
+  "first": "In passage 5 I would be sorry to lose the voice itself: the bitter, competitive narrator who wants the cup put in her sister's name, and the final turn where she realises her sister has put her face back in the water rather than take air.",
+  "situation": {
+    "passage-1": "Nothing; a grandfather's recorded memory of his first job, interrupted by his wife, is a plausible premise.",
+    "passage-2": "The idea that a fight-pit scavenger would bargain over gasoline and fighters with an unknown man in a city of wandering gangs, when his boss is in a frenzy upstairs, is one I see no need for.",
+    "passage-3": "The claim that a trial's success cannot be judged once the institution's purpose and acceptable trade-offs are stated, since visits and loans could then be weighed against each other.",
+    "passage-4": "I cannot see why Clara invents two corrections to the girl's playing, since nothing in the scene requires the lie beyond the moment itself.",
+    "passage-5": "I least see the need for the formal protest about the ladder and the three witnesses, since the narrator's real grievance is about the sister and the cup rather than the finish."
+  }
+}

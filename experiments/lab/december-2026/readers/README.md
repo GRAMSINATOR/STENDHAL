@@ -33,7 +33,7 @@ The Faces summary is drawn from an unpublished manuscript in a private repositor
 
 **The task**, identical in every condition: say what happens; give up to three places where the reading stopped, each with the exact words, what the reader was trying to work out, and a severity; say whether they wanted the next sentence and why; name one change. "Nothing stopped me" and "change nothing" are allowed answers.
 
-**The editor** (the model session that designed this) had read CORRECTIONS.md and both of Guilhem's repositories. It wrote the Faces summary, fixed [targets.json](targets.json) and wrote [PREDICTIONS.md](PREDICTIONS.md) before any reader ran. Those three files and this one were committed first so that the commit history shows the order.
+**The editor** (the model session that designed this) had read CORRECTIONS.md and both of Guilhem's repositories. It wrote the Faces summary, fixed [targets.json](targets.json) and wrote [PREDICTIONS.md](PREDICTIONS.md) before any reader ran. Those three files and this one were committed first so that the commit history shows the order. A second sitting was added after the first returns were read: nine readers, no preamble, a forced ranking and a direct question about each situation ([build2.py](build2.py)). Its predictions were committed before it ran. Results are in [RESULTS.md](RESULTS.md).
 
 **The author** has not seen this design. His objections are used as recorded, in paraphrase, in CORRECTIONS.md. That is thin ground: about a dozen locatable objections from one reader, some of them reported at second hand.
 

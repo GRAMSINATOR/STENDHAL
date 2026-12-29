@@ -6,7 +6,7 @@
 | October 2026 | [Recovered programs and writing](october-2026/README.md) | The larger prototypes, cases, all nine writing samples from the scaled pilot, perceptual returns, both versions of the decision configuration and the four-case restraint rehearsal. |
 | December 2026 | [Writing, reading and revision](december-2026/README.md) | Three studios, 132 indexed text files, two set-aside variants, five reading editions, two responses to a common Olarc brief, manuscript comparisons, criticism and an unrun proposal. |
 
-[Research map](../../RESEARCH.md) · [The author’s corrections](december-2026/CORRECTIONS.md) · [Do cold readers stop where the author stopped?](december-2026/readers/README.md) · [What the tools missed](december-2026/RESULTS.md) · [Open questions about judgement](december-2026/JUDGEMENT.md)
+[Research map](../../RESEARCH.md) · [The author’s corrections](december-2026/CORRECTIONS.md) · [Do cold readers stop where the author stopped?](december-2026/readers/RESULTS.md) · [Where the research stands, one editor's reading](december-2026/STATE.md) · [What the tools missed](december-2026/RESULTS.md) · [Open questions about judgement](december-2026/JUDGEMENT.md)
 
 ## Reproduce the records
 

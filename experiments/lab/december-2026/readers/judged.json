@@ -1,0 +1,17 @@
+{
+  "note": "The editor's marks for the first sitting, made knowing each reader's condition. 'same' = same place, same trouble as the author. 'other' = the quoted words overlap the target but the reader was working out something else. Readers not listed missed the target.",
+  "b8-christmas": {"same": ["x-f-sonnet", "x-w-sonnet"], "other": ["x-n-opus", "x-f-haiku", "x-f-opus"]},
+  "b8-opening": {"same": [], "other": []},
+  "p8-missed": {"same": ["x-n-opus", "x-f-opus", "x-w-haiku", "x-w-opus"], "other": []},
+  "p8-hate": {"same": [], "other": []},
+  "ob-crater": {"same": [], "other": []},
+  "ob-himself": {"same": ["x-n-sonnet"], "other": []},
+  "lib-contradiction": {"same": [], "other": []},
+  "stairs-thin": {"same": [], "other": []},
+  "b7-opening": {"same": [], "other": []},
+  "p12-hate": {"same": ["y-f-sonnet"], "other": []},
+  "protest-premise": {"same": [], "other": []},
+  "protest-suit": {"same": [], "other": ["y-f-haiku", "y-f-opus"]},
+  "b7-christmas (author passed it)": {"stopped": ["y-n-sonnet", "y-n-opus", "y-f-haiku", "y-f-sonnet", "y-f-opus", "y-w-haiku", "y-w-sonnet"]},
+  "p12-keys (author passed it)": {"stopped": ["y-n-haiku", "y-n-opus", "y-f-haiku", "y-f-sonnet", "y-f-opus", "y-w-haiku", "y-w-opus"]}
+}
